@@ -1,0 +1,1631 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云大887宏观经济学专项背诵手册</title><style>
+:root{
+  --bg:#f4f6f9;--paper:#ffffff;--ink:#1d2430;--sub:#5d6978;--line:#e2e7ee;
+  --blue:#185FA5;--blue-bg:#eaf2fb;--teal:#0F6E56;--teal-bg:#e8f5f0;
+  --amber:#96600d;--amber-bg:#fdf4e3;--red:#b3261e;--red-bg:#fdeceb;
+  --purple:#5b3fa8;--purple-bg:#f0ecfa;--mark:#fff1a8;--mark-ink:#5a4700;
+  --left:#f7faff;--right:#fffdf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.layout{display:flex;max-width:1500px;margin:0 auto;align-items:flex-start}
+
+/* ---------- 侧边目录 ---------- */
+aside{width:250px;flex:none;position:sticky;top:0;height:100vh;overflow-y:auto;
+  background:#fff;border-right:1px solid var(--line);padding:20px 0 40px}
+.logo{padding:0 18px 14px;border-bottom:1px solid var(--line);font-size:17px;font-weight:700;
+  color:var(--blue);line-height:1.35}
+.logo small{display:block;font-size:11px;font-weight:400;color:var(--sub);margin-top:4px}
+.searchbox{padding:14px 16px 8px}
+.searchbox input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;
+  font-size:13px;outline:none;background:#fafbfd}
+.searchbox input:focus{border-color:var(--blue)}
+aside h3{font-size:12px;color:var(--sub);margin:16px 18px 6px;letter-spacing:.06em}
+aside a{display:block;padding:6px 18px 6px 20px;color:var(--ink);text-decoration:none;
+  font-size:13px;border-left:3px solid transparent}
+aside a:hover,aside a.active{background:var(--blue-bg);color:var(--blue);border-left-color:var(--blue)}
+.progress-wrap{padding:10px 18px;border-top:1px solid var(--line);margin-top:14px}
+.progress-wrap .lbl{font-size:12px;color:var(--sub);display:flex;justify-content:space-between}
+.bar{height:6px;background:#e8ecf2;border-radius:4px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+
+/* ---------- 主区 ---------- */
+main{flex:1;min-width:0;padding:0 38px 90px;max-width:1160px;display:block;overflow-wrap:anywhere}
+.hero{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.hero h1{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
+.hero .sub{color:var(--sub);font-size:14px;margin:0 0 18px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:var(--blue-bg);border-radius:9px;padding:10px 17px;min-width:110px}
+.stat b{display:block;font-size:22px;color:var(--blue);line-height:1.2}
+.stat span{font-size:11.5px;color:var(--sub)}
+.howto{background:var(--amber-bg);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;
+  padding:15px 20px;margin:18px 0;font-size:14px}
+.howto b{color:var(--amber)}
+.howto ol{margin:8px 0 0;padding-left:20px}
+.howto li{margin:4px 0}
+
+h2.sec{font-size:22px;margin:42px 0 6px;padding-left:13px;border-left:5px solid var(--blue);width:100%;box-sizing:border-box;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h2.sec .cnt{font-size:12px;font-weight:400;color:var(--sub);background:#fff;
+  border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.sec-desc{color:var(--sub);font-size:13.5px;margin:0 0 16px;padding-left:13px}
+
+/* ---------- 双栏条目 ---------- */
+.entry{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  margin:14px 0;overflow:hidden;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+.entry.done{opacity:.55}
+.entry-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:12px 18px;background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:1px solid var(--line)}
+.entry-head h3{font-size:16.5px;margin:0;flex:1;min-width:180px}
+.badge{font-size:11px;padding:2px 9px;border-radius:20px;font-weight:600;white-space:nowrap}
+.b-red{background:var(--red-bg);color:var(--red)}
+.b-blue{background:var(--blue-bg);color:var(--blue)}
+.b-teal{background:var(--teal-bg);color:var(--teal)}
+.b-gray{background:#eef0f3;color:var(--sub)}
+.b-purple{background:var(--purple-bg);color:var(--purple)}
+.freq{font-size:11.5px;color:var(--sub);white-space:nowrap}
+.chk-done{margin-left:auto;display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--sub);cursor:pointer;user-select:none}
+.chk-done input{width:15px;height:15px;accent-color:var(--teal);cursor:pointer}
+.dual{display:grid;grid-template-columns:1fr 1fr}
+.col-left,.col-right{padding:16px 20px}
+.col-left{background:var(--left);border-right:1px solid var(--line)}
+.col-right{background:var(--right)}
+.col-label{font-size:11px;font-weight:700;letter-spacing:.04em;margin-bottom:9px;
+  display:inline-block;padding:2px 9px;border-radius:5px}
+.col-left .col-label{background:var(--blue-bg);color:var(--blue)}
+.col-right .col-label{background:var(--teal-bg);color:var(--teal)}
+.answer{margin:0;font-size:14.5px;line-height:1.9}
+mark{background:var(--mark);color:var(--mark-ink);padding:1px 3px;border-radius:3px;font-weight:600}
+.score{margin:11px 0 0;padding:9px 12px;background:#fff;border:1px dashed #d8b45c;
+  border-radius:7px;font-size:12.5px;color:#7a5a12}
+.score b{color:#96600d}
+.explain{margin:0;font-size:13.5px;line-height:1.85;color:#3c4654}
+.memory{margin:10px 0 0;padding:9px 12px;background:var(--purple-bg);
+  border-radius:7px;font-size:12.5px;color:var(--purple)}
+.memory b{color:var(--purple)}
+.warn{margin:10px 0 0;padding:9px 12px;background:var(--red-bg);
+  border-radius:7px;font-size:12.5px;color:var(--red)}
+.warn b{color:var(--red)}
+
+/* 卷面完整答案 */
+.full-ans{margin:11px 0 0;padding:11px 13px;background:#fff;border:1px solid #bfe3d2;
+  border-left:4px solid var(--teal);border-radius:0 8px 8px 0;font-size:13.5px;
+  line-height:1.9;color:#164a38}
+.full-ans b{color:var(--teal)}
+
+/* 框架定位条 */
+.frame-loc{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:8px 18px;
+  background:#fafbfd;border-bottom:1px solid var(--line);font-size:12px;color:var(--sub)}
+.frame-loc .path{color:var(--ink)}
+.frame-loc .path b{color:var(--blue)}
+.frame-loc .why{color:var(--sub);font-size:11.5px}
+.sub-tag{font-size:10.5px;padding:2px 8px;border-radius:20px;font-weight:700;white-space:nowrap}
+.s-micro{background:var(--blue-bg);color:var(--blue)}
+.s-macro{background:var(--teal-bg);color:var(--teal)}
+.s-zz{background:var(--purple-bg);color:var(--purple)}
+.s-cross{background:var(--amber-bg);color:var(--amber)}
+
+/* 经济学总框架知识树 */
+.frame-intro{background:linear-gradient(135deg,#eef4fc,#f6f0ff);border:1px solid #d9e2f2;
+  border-radius:11px;padding:15px 19px;margin:14px 0;font-size:13.5px;line-height:1.85}
+.frame-intro b{color:var(--blue)}
+.frame-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.frame-col{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:0 1px 3px rgba(20,30,50,.04)}
+.frame-col>.fc-h{padding:12px 15px;font-weight:700;font-size:14.5px;color:#fff}
+.fc-micro>.fc-h{background:var(--blue)}
+.fc-macro>.fc-h{background:var(--teal)}
+.fc-zz>.fc-h{background:var(--purple)}
+.fc-h small{display:block;font-weight:400;font-size:11px;opacity:.9;margin-top:2px}
+.frame-col .fc-b{padding:8px 13px 14px}
+.fnode{margin:9px 0 3px;font-size:12px;font-weight:700;color:var(--ink);
+  padding-left:8px;border-left:3px solid var(--line)}
+.fc-micro .fnode{border-left-color:var(--blue)}
+.fc-macro .fnode{border-left-color:var(--teal)}
+.fc-zz .fnode{border-left-color:var(--purple)}
+.fpts{margin:2px 0 0;padding:0;list-style:none}
+.fpts li{font-size:12px;color:#465163;padding:2px 0 2px 10px;position:relative;line-height:1.6}
+.fpts li:before{content:"›";position:absolute;left:0;color:#aab4c2}
+.fpts a{color:var(--blue);text-decoration:none;border-bottom:1px dotted #b9cde3}
+.fpts a:hover{background:var(--blue-bg)}
+.fpts .hot{background:var(--mark);color:var(--mark-ink);padding:0 4px;border-radius:3px;font-weight:600}
+.frame-flow{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 18px;margin:14px 0;font-size:13.5px}
+.frame-flow b{color:var(--purple)}
+.flow-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+.flow-box{background:#eef2f7;border-radius:7px;padding:6px 12px;font-size:12.5px}
+.flow-arrow{color:#9aa6b6;font-weight:700}
+
+/* 名词扫盲词典 */
+.gloss-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.gloss-tools input{flex:1;min-width:180px;padding:8px 11px;border:1px solid var(--line);border-radius:7px;font-size:13px;outline:none;background:#fafbfd}
+.gloss-tools input:focus{border-color:var(--blue)}
+.gfilter{font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;background:#fff;cursor:pointer;color:var(--sub)}
+.gfilter.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.gloss-grid{columns:3;column-gap:16px;margin-top:12px}
+.g-item{break-inside:avoid;padding:8px 12px;margin:0 0 8px;background:#fff;border:1px solid var(--line);
+  border-left:3px solid var(--amber);border-radius:0 7px 7px 0;font-size:12.8px;line-height:1.7}
+.g-item b{color:var(--amber)}
+.g-item span{color:#415066}
+.g-item.hide{display:none}
+@media(max-width:900px){.gloss-grid{columns:1}}
+@media print{.gloss-grid{columns:2}.g-item{break-inside:avoid}}
+
+/* 时政与思辨（了解即可） */
+.insight{background:#fff;border:1px solid var(--line);border-radius:11px;margin:13px 0;overflow:hidden}
+.ins-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 17px;background:linear-gradient(90deg,#faf8ff,#fff);border-bottom:1px solid var(--line)}
+.ins-head h3{font-size:15px;margin:0;flex:1;min-width:160px}
+.ins-tag{font-size:11px;color:var(--amber);white-space:nowrap}
+.ins-body{padding:13px 18px;font-size:13px;line-height:1.85}
+.ins-body p{margin:6px 0}
+.ins-body b{color:var(--purple)}
+.ins-what{color:#33404f}
+.ins-link{background:var(--blue-bg);border-radius:7px;padding:8px 12px}
+.ins-link b{color:var(--blue)}
+.ins-use{background:var(--teal-bg);border-radius:7px;padding:8px 12px;color:#1c5442}
+.ins-use b{color:var(--teal)}
+.ins-why{color:var(--sub)}
+.ins-intro{background:var(--amber-bg);border-left:4px solid var(--amber);border-radius:0 9px 9px 0;
+  padding:13px 18px;margin:14px 0;font-size:13.5px;line-height:1.85}
+.ins-intro b{color:var(--amber)}
+
+/* 零基础名词扫盲 */
+.newbie{margin-top:10px;background:var(--amber-bg);border-left:3px solid var(--amber);
+  border-radius:0 7px 7px 0;padding:8px 12px;font-size:12.5px;color:#7a5a12;line-height:1.75}
+.newbie b{color:var(--amber)}
+
+/* 经济学图形速查 */
+.fig{background:#fff;border:1px solid var(--line);border-radius:12px;margin:16px 0;overflow:hidden;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+.fig-head{display:flex;align-items:center;gap:10px;padding:11px 17px;background:linear-gradient(90deg,#f8fafc,#fff);border-bottom:1px solid var(--line)}
+.fig-head h3{font-size:15.5px;margin:0;flex:1}
+.fig-body{display:grid;grid-template-columns:1.05fr 1fr}
+.fig-svg{padding:12px 14px;border-right:1px solid var(--line);background:#fcfdff}
+.fig-svg svg{width:100%;height:auto;display:block}
+.fig-note{padding:14px 17px;font-size:13px;line-height:1.85}
+.kp{margin-bottom:11px;color:#33404f}
+.kp b{color:var(--blue)}
+.how{background:var(--teal-bg);border-radius:7px;padding:9px 12px;color:#215c49}
+.how b{color:var(--teal)}
+@media(max-width:900px){.fig-body{grid-template-columns:1fr}.fig-svg{border-right:none;border-bottom:1px solid var(--line)}}
+@media print{.fig{break-inside:avoid;box-shadow:none}.fig-svg{background:#fff}}
+
+.formula{background:#eef4fc;border:1px solid #d3e3f6;border-radius:8px;
+  padding:11px 14px;margin:0 0 12px;font-family:Consolas,Monaco,monospace;
+  font-size:13px;line-height:1.95;color:#12365c;overflow-x:auto}
+.formula .cm{color:#6a7b8f;font-family:inherit;font-size:11.5px}
+.step{background:var(--teal-bg);border-radius:7px;padding:9px 12px;margin-top:10px;font-size:13px}
+
+/* ---------- 真题块 ---------- */
+.q{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:0 10px 10px 0;padding:15px 20px;margin:12px 0 18px}
+.q .qt{font-weight:700;color:var(--blue);margin-bottom:8px;font-size:14.5px}
+.q p{margin:6px 0;font-size:13.5px}
+.ans{background:#f1faf5;border-radius:7px;padding:12px 15px;margin-top:10px;
+  font-size:13.5px;line-height:1.9;color:#164a38}
+
+/* ---------- 表格/卡片 ---------- */
+.card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:20px 23px;margin:14px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px;background:#fff}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f2f5f9;font-weight:600}
+code{font-family:Consolas,monospace;background:#eff2f6;padding:1px 5px;border-radius:4px;font-size:.92em}
+.small{font-size:12px;color:var(--sub)}
+.warnbox{background:var(--red-bg);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13.5px;color:var(--red)}
+.notebox{background:var(--blue-bg);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13.5px}
+
+/* 政经原词卡 */
+.wordcard{background:#fff;border:1px solid var(--line);border-radius:11px;padding:0;margin:13px 0;overflow:hidden}
+.wordcard h4{margin:0;padding:11px 17px;background:var(--purple-bg);color:var(--purple);font-size:15px}
+.wordcard .body{padding:14px 18px}
+.orig{background:#faf8ff;border-left:3px solid var(--purple);padding:10px 13px;
+  border-radius:0 6px 6px 0;font-size:13.5px;line-height:1.85}
+.orig b{color:var(--purple)}
+.split{margin-top:10px;font-size:13px}
+.split span{display:inline-block;background:#eef2f7;border-radius:5px;padding:3px 9px;margin:3px 4px 0 0}
+.example{margin-top:10px;background:var(--teal-bg);border-radius:7px;padding:9px 13px;font-size:13px;color:#215c49}
+
+/* 日程 */
+.day{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 17px;margin:10px 0}
+.day b{color:var(--blue)}
+.day ul{margin:6px 0 0;padding-left:20px;font-size:13.5px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);color:var(--sub);font-size:12.5px}
+.hidden{display:none!important}
+.tip-float{position:fixed;bottom:18px;right:18px;background:var(--blue);color:#fff;
+  border-radius:22px;padding:9px 16px;font-size:12.5px;box-shadow:0 3px 12px rgba(24,95,165,.28);
+  cursor:pointer;z-index:9}
+
+@media(max-width:900px){
+  aside{display:none}
+  main{padding:0 15px 70px}
+  .frame-grid{grid-template-columns:1fr}
+  .frame-loc{padding:8px 14px}
+  .dual{grid-template-columns:1fr}
+  .col-left{border-right:none;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:24px}
+  .entry-head{padding:10px 13px}
+  .col-left,.col-right{padding:14px 15px}
+  .tip-float{display:none}
+  table{font-size:12px}
+  th,td{padding:7px 8px}
+}
+@media print{
+  aside,.tip-float,.chk-done{display:none}
+  main{padding:0;max-width:none}
+  .entry,.card,.q{break-inside:avoid;box-shadow:none}
+  body{background:#fff;font-size:11.5px}
+  .col-left,.col-right{background:#fff}
+}
+
+.mini-fig{margin:12px 0 2px;border:1px solid #d9e3f0;border-left:3px solid var(--blue);
+  border-radius:8px;background:#fbfdff;padding:8px 10px 9px;break-inside:avoid}
+.mf-t{font-size:12px;font-weight:700;color:var(--blue);line-height:1.5;margin-bottom:4px}
+.mf-t:before{content:"📈 "}
+.mini-fig svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}
+.mf-cap{font-size:11.5px;line-height:1.65;color:#3f4d60;background:#f2f6fb;
+  border-radius:5px;padding:5px 8px;margin-top:5px}
+.mf-cap b{color:var(--red)}
+
+/* svg 文字白描边，压在曲线上的短标签靠它保持可读 */
+svg text{paint-order:stroke;stroke:#fff;stroke-width:2.2px;stroke-linejoin:round;stroke-linecap:round;}
+/* ---------- 题型解剖 / 图形拆解 / 符号表 ---------- */
+.qt-table td:first-child{font-weight:700;color:var(--blue)}
+.qbox{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:0 10px 10px 0;padding:14px 19px;margin:13px 0}
+.qbox h3{font-size:15.5px;margin:0 0 8px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.qbox .num{background:var(--blue);color:#fff;font-size:11.5px;padding:2px 9px;border-radius:20px;font-weight:600}
+.qbox p{margin:6px 0;font-size:13.4px;line-height:1.85}
+.qbox .lbl2{font-weight:700;color:var(--blue)}
+.qbox .grid2{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px}
+.qbox .rescue{background:var(--amber-bg);border-radius:7px;padding:9px 13px;
+  font-size:13px;line-height:1.85;color:#7a5a12;margin-top:9px}
+.qbox .rescue b{color:var(--amber)}
+.qbox .norm{background:var(--teal-bg);border-radius:7px;padding:9px 13px;
+  font-size:13px;line-height:1.85;color:#215c49;margin-top:8px}
+.qbox .norm b{color:var(--teal)}
+@media(max-width:900px){.qbox .grid2{grid-template-columns:1fr}}
+
+.fig-deep{padding:14px 18px 16px;background:linear-gradient(180deg,#fbfdff,#fff);border-top:1px dashed var(--line)}
+.fd-top{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:11px;
+  padding-bottom:9px;border-bottom:1px solid #eef2f7}
+.fd-star{color:#d97706;font-size:15px;letter-spacing:1.5px}
+.fd-lv{font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:20px;
+  background:var(--red-bg);color:var(--red)}
+.fd-lv.lv2{background:var(--amber-bg);color:var(--amber)}
+.fd-lv.lv3{background:var(--teal-bg);color:var(--teal)}
+.fd-hit{font-size:11.5px;color:var(--sub);margin-left:auto}
+.fd-steps{display:grid;grid-template-columns:1fr 1fr;gap:7px 20px;margin-bottom:11px}
+.fd-step{font-size:12.9px;line-height:1.82;color:#33404f}
+.fd-step b{color:var(--blue);font-weight:700;margin-right:2px}
+.fd-step b::before{content:"【"}.fd-step b::after{content:"】"}
+.fd-key{background:var(--red-bg);border-radius:7px;padding:9px 13px;
+  font-size:12.9px;line-height:1.82;color:#8c1d18}
+.fd-key b{color:var(--red)}
+.fd-trap{background:var(--amber-bg);border-radius:7px;padding:9px 13px;
+  font-size:12.9px;line-height:1.82;color:#7a5a12;margin-top:7px}
+.fd-trap b{color:var(--amber)}
+@media(max-width:900px){.fd-steps{grid-template-columns:1fr}}
+
+.sym td:nth-child(1){font-family:Consolas,Monaco,monospace;font-weight:700;color:var(--blue);
+  white-space:nowrap;font-size:13.5px}
+.sym td:nth-child(2){color:var(--sub);white-space:nowrap;font-size:12.5px}
+.sym tr.grp td{background:#eef4fc;font-weight:700;color:#12365c;font-size:12.5px}
+.readbox{background:#eef4fc;border:1px solid #d3e3f6;border-radius:8px;padding:11px 15px;
+  font-size:13px;line-height:2;color:#12365c;margin:10px 0}
+.readbox b{color:#0b2c4d}
+
+/* ===== 字数标注 ===== */
+.qwc{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin:6px 2px 0;font-size:11px;line-height:1.6}
+.qwc span{padding:1px 9px;border-radius:20px;border:1px solid var(--line);background:#f6f8fb;color:var(--sub);white-space:nowrap}
+.qwc .wcr{background:#fff;border-style:dashed}
+.qwc .wcn{background:var(--blue-bg);border-color:#d3e3f6;color:#12365c;font-weight:700}
+.qwc .wcs.ok{background:var(--teal-bg);border-color:#bfe3d2;color:var(--teal);font-weight:700}
+.qwc .wcs.more{background:#f2f5f9;border-color:var(--line);color:#41505f}
+.qwc .wcs.less{background:#f2f5f9;border-color:var(--line);color:#41505f;font-weight:400}
+
+/* ===== 拆开讲 · 简答深度解说 ===== */
+.deep{margin:13px 0 2px;border-top:1px dashed #dfe5ee;padding-top:12px}
+.dp-hd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:9px}
+.dp-hd b{font-size:14.5px;color:var(--purple)}
+.dp-hd span{font-size:11.5px;color:var(--sub)}
+.dp-sec{margin:8px 0;font-size:13.2px;line-height:1.95;color:#33404f}
+.dp-sec>b{color:var(--blue)}
+.dp-term{background:#fbfcfe;border:1px solid #e6ebf2;border-radius:8px;padding:9px 13px;margin:7px 0}
+.dp-term p{margin:4px 0;font-size:12.9px;line-height:1.88;color:#3a4655}
+.dp-term p>b{color:#0F6E56;font-weight:700}
+.dp-chain{background:var(--blue-bg);border:1px solid #d3e3f6;border-radius:8px;padding:10px 14px;
+  font-size:13px;line-height:2;color:#12365c;margin:8px 0}
+.dp-chain b{color:var(--blue)}
+.dp-trap{background:var(--amber-bg);border:1px solid #f0dcb4;border-radius:8px;padding:10px 14px;
+  font-size:12.9px;line-height:1.88;color:#7a5a12;margin-top:8px}
+.dp-trap b{color:var(--amber)}
+.dp-q{font-size:13.2px;line-height:1.95;color:#33404f;margin:6px 0}
+.dp-q>b{color:var(--blue)}
+
+/* ===== 母题换皮表 ===== */
+.hp-intro{background:#f6f3ff;border:1px solid #ded4f5;border-radius:10px;padding:13px 17px;
+  font-size:13.4px;line-height:2;color:#3b2f5e;margin:12px 0}
+.hp-intro b{color:#5b3fa8}
+.hp3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:12px 0}
+.hp3 div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--purple);
+  border-radius:0 9px 9px 0;padding:11px 14px;font-size:12.9px;line-height:1.9;color:#33404f}
+.hp3 div b{color:var(--purple);display:block;margin-bottom:3px}
+table.hpt{width:100%;border-collapse:collapse;font-size:12.7px;margin:12px 0;table-layout:fixed}
+table.hpt th{background:#f2eefc;color:#3b2f5e;font-weight:700;padding:9px 10px;text-align:left;
+  border-bottom:2px solid #ded4f5;font-size:12.4px;white-space:nowrap}
+table.hpt td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top;line-height:1.85;color:#33404f}
+table.hpt td:first-child{font-weight:700;color:var(--purple)}
+table.hpt .hpy{font-weight:400;color:var(--sub);font-size:11px;margin-top:3px;line-height:1.6}
+table.hpt tr:nth-child(even) td{background:#fdfcff}
+table.hpt .sig{color:#0F6E56;font-weight:600}
+table.hpt .chg{color:#7a5a12}
+@media(max-width:900px){table.hpt{font-size:12px}table.hpt td,table.hpt th{padding:7px 6px}}
+
+/* ===== 地基 12 讲 ===== */
+.base-wrap{display:grid;grid-template-columns:1fr;gap:11px;margin:12px 0}
+.bcard{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 10px 10px 0;padding:13px 17px}
+.bcard h4{margin:0 0 6px;font-size:14px;color:var(--blue);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.bcard h4 em{font-style:normal;font-size:11.5px;color:var(--sub);font-weight:400}
+.bcard p{margin:6px 0;font-size:13.2px;line-height:1.95;color:#33404f}
+.bcard p b{color:#0F6E56}
+.bcard .bq{background:var(--blue-bg);border-radius:7px;padding:8px 12px;font-size:12.8px;line-height:1.9;color:#12365c;margin-top:7px}
+.bcard .bq b{color:var(--blue)}
+.bcard.warn{border-left-color:var(--amber)}
+.bcard.warn h4{color:var(--amber)}
+.bcard.warn .bq{background:var(--amber-bg);color:#7a5a12}
+.bcard.warn .bq b{color:var(--amber)}
+
+/* ===== 能达到什么水平 ===== */
+.goal{background:linear-gradient(135deg,#f7faff,#fffdf7);border:1px solid #d9e4f3;border-radius:12px;
+  padding:15px 19px;margin:14px 0}
+.goal h4{margin:0 0 9px;font-size:15px;color:var(--blue);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.goal h4 span{font-size:11.5px;color:var(--sub);font-weight:400}
+.goal ul{margin:0;padding-left:19px}
+.goal li{font-size:13.2px;line-height:2;color:#33404f;margin:3px 0}
+.goal li b{color:var(--teal)}
+.goal .gsum{background:#fff;border:1px dashed #cfdcee;border-radius:8px;padding:10px 13px;margin-top:10px;
+  font-size:13px;line-height:1.95;color:#12365c}
+.goal .gsum b{color:var(--blue)}
+
+/* ===== 别名对照 ===== */
+table.alt{width:100%;border-collapse:collapse;font-size:12.8px;margin:12px 0;table-layout:fixed}
+table.alt th{background:#eef7f3;color:#164a38;font-weight:700;padding:9px 10px;text-align:left;
+  border-bottom:2px solid #bfe3d2;font-size:12.5px}
+table.alt td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top;line-height:1.8;color:#33404f}
+table.alt td:first-child{font-weight:700;color:#0F6E56}
+table.alt td:nth-child(2){color:#5b3fa8}
+table.alt tr:nth-child(even) td{background:#fbfdfc}
+@media(max-width:900px){table.alt{font-size:12px}table.alt td,table.alt th{padding:7px 6px}}
+
+/* ===== 教材章节地图 ===== */
+.chapmap{width:100%;border-collapse:collapse;font-size:12.6px;margin:12px 0;table-layout:fixed}
+.chapmap th{background:#eef3fa;color:#12365c;padding:9px 10px;text-align:left;border-bottom:2px solid #cfdcee;font-size:12.4px}
+.chapmap td{border-bottom:1px solid var(--line);padding:8px 10px;line-height:1.8;color:#33404f;vertical-align:top}
+.chapmap td.ok{color:#0F6E56;font-weight:700}
+.chapmap td.half{color:#96600d;font-weight:700}
+.chapmap td.no{color:#b3261e;font-weight:700}
+.chapmap tr:nth-child(even) td{background:#fbfcfe}
+@media(max-width:900px){.chapmap{font-size:12px}.chapmap td,.chapmap th{padding:6px 5px}}
+
+.es{width:100%;border-collapse:collapse;font-size:12.7px;margin:12px 0;table-layout:fixed}
+.es th{background:#fdf3e7;color:#7a4a12;padding:9px 10px;text-align:left;border-bottom:2px solid #f0dcb4;font-size:12.4px}
+.es td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top;line-height:1.85;color:#33404f}
+.es td:first-child{font-weight:700;color:#96600d}
+.es tr:nth-child(even) td{background:#fffdf9}
+
+.tri{width:100%;border-collapse:collapse;font-size:12.6px;margin:12px 0;table-layout:fixed}
+.tri th{background:#eef4fc;color:#12365c;padding:9px 10px;text-align:left;border-bottom:2px solid #cfdcee;font-size:12.4px}
+.tri td{border-bottom:1px solid var(--line);padding:8px 10px;line-height:1.8;color:#33404f;vertical-align:top}
+.tri td:first-child{font-weight:700;color:var(--blue)}
+.tri .n{font-weight:700;color:#0F6E56;text-align:center}
+.tri tr:nth-child(even) td{background:#fbfcfe}
+.tri .hot td{background:#fff8e6}
+/* 本轮阅读优化：公式与释义分层，不改变正文顺序与背诵进度 */
+.formula{font-family:"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.9;overflow-wrap:anywhere}
+.formula-line{padding:9px 0;border-bottom:1px solid #d7e3f1}
+.formula-line:last-child{border-bottom:0}
+.formula .cm{display:block;margin-top:4px;padding-left:10px;border-left:2px solid #b8cde3;color:#425871;font-family:"Microsoft YaHei",sans-serif;font-size:12.5px;line-height:1.8}
+.block-guide{margin:10px 0 14px;padding:11px 14px;background:#f5f8fc;border:1px solid #dbe4ef;border-radius:8px;font-size:13px;line-height:1.85;color:#34465c}
+.block-guide b{color:#185FA5}
+h2[id],h3[id],.entry[id]{scroll-margin-top:18px}
+.col-left,.col-right,.fig-note{min-width:0}
+.answer,.explain,.full-ans,.kp,td{overflow-wrap:break-word}
+.answer,.explain,.full-ans{text-align:left}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #185FA5;outline-offset:3px}
+.table-scroll{max-width:100%;overflow-x:auto;margin:12px 0;border-radius:6px}
+.table-scroll>table{margin:0}
+@media(min-width:901px) and (max-width:1180px){aside{width:220px}main{padding-left:22px;padding-right:22px}.dual{grid-template-columns:1fr}.col-left{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.table-scroll>table{min-width:580px}.formula{font-size:13.5px}.formula .cm{font-size:12.5px}.card{padding:15px}.qbox .grid2{grid-template-columns:1fr}}
+@media print{.table-scroll{overflow:visible}.table-scroll>table{min-width:0}thead{display:table-header-group}.formula{overflow:visible;background:#fff;border-color:#9ba9ba}.formula-line{break-inside:avoid}.entry.done{opacity:1}.entry,.card,.q{break-inside:auto}.entry-head,h2,h3{break-after:avoid}tr,.block-guide{break-inside:avoid}}
+
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.legend span{padding:4px 10px;border-radius:6px;font-size:12px;font-weight:600}.kw-key{background:#fff1a8;color:#5a4700}.kw-cause{background:#eadcff;color:#5b3fa8}.kw-result{background:#d8f3e7;color:#0f6e56}.kw-formula{background:#dceeff;color:#185fa5}.intro{margin-bottom:20px}.intro table{width:100%;border-collapse:collapse}.intro th,.intro td{border:1px solid var(--line);padding:8px;vertical-align:top}.intro th{background:#f4f7fb}.priority-guide{margin-top:12px}.priority-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}.priority-table th,.priority-table td{border:1px solid var(--line);padding:9px 10px;vertical-align:top;line-height:1.7}.priority-table th{background:#eef4fc;color:#173b63}.priority-table tr:nth-child(even) td{background:#fbfcfe}.priority-table td:first-child{width:105px}.priority-table td:nth-child(2){width:155px;font-weight:600}.priority-legend{margin-bottom:6px}.difficulty-list{padding-left:24px}.difficulty-list li{margin:8px 0}.priority-guide .memory{margin-top:14px}
+
+/* 独立题库样式；右栏不用全局aside，显式覆盖以免继承侧栏定位。 */
+.bank-intro{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin:24px 0}
+.bank-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0}.bank-controls select,.bank-controls input{padding:8px;border:1px solid #ccd6e3;border-radius:6px;max-width:100%;font:inherit}.bank-controls input{flex:1;min-width:180px}.bank-count{font-size:12px;color:#53657d}
+.bank-map{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}.bank-map td,.bank-map th{padding:7px;border:1px solid var(--line);overflow-wrap:anywhere}.bank-map th{background:#f0f5fb}.bank-map td:first-child{width:35%}.bank-map a{display:inline-block;margin:2px 8px 2px 0;color:#185a95}
+.bank-question{scroll-margin-top:25px;background:#fff;border:1px solid #dce3ec;border-radius:12px;margin:20px 0;overflow:hidden;break-inside:avoid}.bank-head{padding:16px 20px 10px;background:#f8faff}.bank-head h3{font-size:18px;margin:9px 0;line-height:1.65}.bank-priority,.bank-difficulty,.bank-source{display:inline-block;font-size:12px;padding:3px 8px;margin:2px 7px 2px 0;border-radius:5px}.level-1{background:#fee3df;color:#a12620}.level-2{background:#e3efff;color:#245c94}.level-3{background:#edf0f4;color:#596475}.bank-difficulty{background:#efe8fa;color:#7044a4}.bank-source{background:#fff2d7;color:#805d20}.bank-meta{font-size:12px;color:#667489;margin:10px 20px}.bank-terms{padding:9px 20px;background:#f3f7fc;font-size:13px}.bank-dual{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.bank-answer{padding:18px 22px}.bank-answer p{font-size:14px;line-height:1.95;margin:10px 0}.bank-notes{position:static!important;width:auto!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:18px!important;display:block!important;border:0!important;border-left:1px dashed #d7e1ee!important;background:#fbfcfe!important;box-sizing:border-box}.bank-notes p{font-size:13px;line-height:1.9;margin:12px 0}.bank-label{font-size:12px;font-weight:bold;color:#255b8e;margin-bottom:10px}.bank-question[hidden]{display:none!important}
+@media(max-width:900px){.bank-dual{grid-template-columns:1fr}.bank-notes{border-left:0!important;border-top:1px dashed #d7e1ee!important}.bank-map{font-size:11px}.bank-answer{padding:15px}}
+@media print{.bank-controls{display:none}.bank-question[hidden]{display:block!important}.bank-dual{grid-template-columns:1.6fr 1fr}.bank-notes{display:block!important}}
+
+
+/* 名解补充卡，使用独立类名，避免与旧版 .card/.entry 冲突 */
+.tsup-intro{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+.tsup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.tsup-card{background:#fff;border:1px solid #dce3ec;border-radius:11px;padding:15px 17px;min-width:0;overflow-wrap:anywhere;break-inside:avoid}
+.tsup-card h3{font-size:16px;margin:6px 0 8px;line-height:1.5}
+.tsup-card p{font-size:13.5px;line-height:1.9;margin:7px 0}
+.tsup-plain{background:#f7fafc;border-left:3px solid #9fc3e8;padding:7px 10px;color:#43566d;font-size:12.5px}
+.tsup-badge{display:inline-block;font-size:11.5px;padding:2px 7px;border-radius:5px;margin:0 6px 0 0}
+.tsup-p1{background:#fee3df;color:#a12620}.tsup-p2{background:#e3efff;color:#245c94}.tsup-p3{background:#edf0f4;color:#596475}
+.tsup-diff{background:#efe8fa;color:#7044a4}.tsup-topic{background:#f1f5f9;color:#53657d}
+.tsup-path{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}.tsup-path th,.tsup-path td{border:1px solid var(--line);padding:8px;vertical-align:top}.tsup-path th{background:#f0f5fb}
+@media(max-width:820px){.tsup-grid{grid-template-columns:1fr}}
+@media print{.tsup-grid{grid-template-columns:1fr 1fr}.tsup-card{break-inside:avoid}}
+
+
+/* 完整答案/提示分离 */
+.bank-answer{background:#fff}
+.bank-answer .bank-label{color:#124a86;font-size:13px;letter-spacing:.5px}
+.bank-answer p{font-size:15px;line-height:2.05}
+.bank-notes .bank-label{color:#8a5a12}
+.bank-hint-note{background:#fff7e8;border:1px dashed #e7c98f;border-radius:6px;padding:7px 9px;color:#7a5a1a;font-size:12px!important}
+.hint-toggle{padding:8px 12px;border:1px solid #b9cde3;border-radius:6px;background:#eef5ff;color:#1b5590;font:inherit;font-size:13px;cursor:pointer}
+.hint-toggle:hover{background:#e2eefe}
+#syllabus-bank.hide-hints .bank-notes{display:none!important}
+#syllabus-bank.hide-hints .bank-dual{grid-template-columns:1fr!important}
+.tsup-card>p:first-of-type{font-size:14px;line-height:2}
+
+/* ===== 提示词2：打印分页与手机窄屏统一补丁（后定义覆盖旧规则） ===== */
+.table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-wrap>table{min-width:640px;border-collapse:collapse}
+a,button,select,input{min-height:40px}
+img,svg,.formula,.fig-svg{max-width:100%}
+.formula,.fig-body,pre{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:900px){
+  .layout{display:block}
+  aside{position:static;display:block;width:auto;height:auto;max-height:44vh;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px 15px}
+  main{padding:0 14px 70px;width:auto;max-width:100%}
+  .bank-dual,.tsup-grid,.dual,.frame-grid{grid-template-columns:1fr!important}
+  .bank-dual>.bank-notes,.bank-notes{border-left:0!important;border-top:1px dashed #d7e1ee!important;margin-top:8px;padding-top:8px}
+  .table-wrap{overflow-x:auto}
+  .table-wrap>table{min-width:600px}
+  .formula,.formula-line{white-space:normal;overflow-wrap:anywhere}
+  .bank-controls,.bank-filters,.filters{display:flex;flex-wrap:wrap;gap:8px}
+  .bank-controls label,.bank-controls select,.bank-controls button,.bank-controls input,.level-tag,.priority-tag{flex-wrap:wrap;min-height:40px;line-height:1.8}
+  body{font-size:14px;line-height:1.85}
+  p,li,td,th{line-height:1.8}
+}
+@page{size:A4;margin:12mm}
+@media print{
+  @page{size:A4;margin:12mm}
+  aside,.tip-float,.chk-done,.bank-controls,.bank-filters,.filters,button,select,.no-print,.screen-only{display:none!important}
+  .layout{display:block}
+  main{width:100%;max-width:none;padding:0;margin:0}
+  .table-wrap{overflow:visible!important;margin:8px 0}
+  .table-wrap>table,.table-scroll>table{min-width:0!important;width:100%}
+  table,th,td{font-size:9.5pt;line-height:1.4}
+  thead{display:table-header-group}
+  tr,table{break-inside:avoid;page-break-inside:avoid}
+  .bank-dual,.tsup-grid{grid-template-columns:1fr!important;display:block}
+  .bank-question,.tsup-card,.entry,.card,.q,.fig{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
+  h2,h3,h4{break-after:avoid;page-break-after:avoid;break-inside:avoid}
+  p,li{orphans:2;widows:2}
+  body{background:#fff!important;color:#000!important;font-size:10.5pt}
+  *{background-image:none!important;-webkit-print-color-adjust:economy;print-color-adjust:economy}
+  .col-left,.col-right,.bank-answer,.bank-notes,.card,.entry,.tsup-card,.fig,.formula{background:#fff!important;color:#000!important;border-color:#bbb!important}
+  a{color:#000!important;text-decoration:none}
+  a[href^="http"]::after,a[href^="file"]::after{content:""!important}
+  .bank-question[hidden]{display:block!important}
+  .bank-notes{display:block!important}
+}
+</style><style>
+/* ===== 提示词2：打印分页与手机窄屏统一补丁（后定义覆盖旧规则） ===== */
+.table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.table-wrap>table{min-width:640px;border-collapse:collapse}
+a,button,select,input{min-height:40px}
+img,svg,.formula,.fig-svg{max-width:100%}
+.formula,.fig-body,pre{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:900px){
+  .layout{display:block}
+  aside{position:static;display:block;width:auto;height:auto;max-height:44vh;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px 15px}
+  main{padding:0 14px 70px;width:auto;max-width:100%}
+  .bank-dual,.tsup-grid,.dual,.frame-grid{grid-template-columns:1fr!important}
+  .bank-dual>.bank-notes,.bank-notes{border-left:0!important;border-top:1px dashed #d7e1ee!important;margin-top:8px;padding-top:8px}
+  .table-wrap{overflow-x:auto}
+  .table-wrap>table{min-width:600px}
+  .formula,.formula-line{white-space:normal;overflow-wrap:anywhere}
+  .bank-controls,.bank-filters,.filters{display:flex;flex-wrap:wrap;gap:8px}
+  .bank-controls label,.bank-controls select,.bank-controls button,.bank-controls input,.level-tag,.priority-tag{flex-wrap:wrap;min-height:40px;line-height:1.8}
+  body{font-size:14px;line-height:1.85}
+  p,li,td,th{line-height:1.8}
+}
+@page{size:A4;margin:12mm}
+@media print{
+  @page{size:A4;margin:12mm}
+  aside,.tip-float,.chk-done,.bank-controls,.bank-filters,.filters,button,select,.no-print,.screen-only{display:none!important}
+  .layout{display:block}
+  main{width:100%;max-width:none;padding:0;margin:0}
+  .table-wrap{overflow:visible!important;margin:8px 0}
+  .table-wrap>table,.table-scroll>table{min-width:0!important;width:100%}
+  table,th,td{font-size:9.5pt;line-height:1.4}
+  thead{display:table-header-group}
+  tr,table{break-inside:avoid;page-break-inside:avoid}
+  .bank-dual,.tsup-grid{grid-template-columns:1fr!important;display:block}
+  .bank-question,.tsup-card,.entry,.card,.q,.fig{break-inside:avoid;page-break-inside:avoid;box-shadow:none}
+  h2,h3,h4{break-after:avoid;page-break-after:avoid;break-inside:avoid}
+  p,li{orphans:2;widows:2}
+  body{background:#fff!important;color:#000!important;font-size:10.5pt}
+  *{background-image:none!important;-webkit-print-color-adjust:economy;print-color-adjust:economy}
+  .col-left,.col-right,.bank-answer,.bank-notes,.card,.entry,.tsup-card,.fig,.formula{background:#fff!important;color:#000!important;border-color:#bbb!important}
+  a{color:#000!important;text-decoration:none}
+  a[href^="http"]::after,a[href^="file"]::after{content:""!important}
+  .bank-question[hidden]{display:block!important}
+  .bank-notes{display:block!important}
+}
+
+.freq,.entry-head span{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.5}
+.entry-head{flex-wrap:wrap;gap:4px}
+svg text{max-width:none}</style></head><body><div class="layout"><aside><div class="logo">云大887<br>宏观经济学<small>题型导向 · 关键词背诵 · 离线可打印</small></div><h3>目录</h3><a href="#intro">使用说明</a><a href="#tier">复习分层</a><a href="#ma-terms">名词解释30</a><a href="#ma-short">简答4</a><a href="#ma-sup">补漏12</a><a href="#ma-essay">论述思路</a><a href="#ma-zhenti">真题对照</a><div class="progress-wrap"><div class="lbl">背诵进度</div><div class="bar"><i></i></div></div></aside><main><div class="hero"><h1>云大887宏观经济学专项背诵手册</h1><p class="sub">名解＋简答为主 · 计算见计算专项册 · 关键词勾画版</p><div class="stats"><div class="stat"><b>30</b><span>宏观名词解释</span></div><div class="stat"><b>4</b><span>高频简答</span></div><div class="stat"><b>12</b><span>补漏考点</span></div><div class="stat"><b>40分</b><span>宏观占分</span></div></div></div><section id="intro"><h2 class="sec">宏观经济学专项使用说明</h2><div class="bank-intro"><p><b>为什么宏观重名解＋简答：</b>887 卷面宏观约 <b>40 分</b>——2 道名词解释（10 分）＋ 1 道简答（10 分）＋ 计算（20 分，宏观为主）。计算题已单独成《计算专项册》，本册主攻名解与简答，计算册配合刷。</p><p><b>计算去哪背：</b>宏观计算（IS—LM、索洛增长、货币需求、乘数）全部收进《计算题专项册》，含公式、16 张图与 17 道真题解析，本册不再重复。</p></div></section><section id="tier"><h2 class="sec">宏观复习分层 · 先背什么</h2><div class="bank-intro"><p><b>S 级</b>：887 2022—2026 已考名解（潜在产出、基础货币、托宾 q、边际消费倾向、挤出效应、实际汇率、卢卡斯批判）＋已考简答（菲利普斯曲线）。<b>A 级</b>：考纲主干或旧题高频、但 887 未直接考（流动性陷阱、自然失业率、经济周期、通货膨胀等）。<b>B 级</b>：边缘或重复条目（基钦周期、窗口指导、实际余额效应、再贴现等）。</p></div></section><section id="ma-terms"><h2 class="sec">宏观名词解释 · 30 条</h2><p class="sec-desc">看到词能立刻说出那句；左栏背高亮词，右栏看理解。</p><div class="entry" id="ma-term-1">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>3. 流动性陷阱（凯恩斯陷阱）</h3><span class="freq">5次 · 2010/2014/2016/2019/2021</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>货币理论与政策 · 流动性偏好</b></span><span class="why">· 货币政策失效的极端情形，属于「货币—利率—产出」传导链</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">当利率降到极低，人们预期利率不会再降、债券价格不会再涨，因而<mark>宁可持有货币也不持有债券</mark>，货币需求的<mark>利率弹性趋于无穷大</mark>。此时增加货币供给<mark>无法再压低利率</mark>、无法刺激投资，<mark>货币政策失效</mark>，LM 曲线呈<mark>水平状</mark>（凯恩斯区域）。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>流动性陷阱（凯恩斯陷阱），指的是利率降到极低时，大家预期利率不会再降、债券价格也不会再涨，于是<mark>宁可持有货币也不持有债券</mark>，货币需求的<mark>利率弹性趋于无穷大</mark>。这时候央行无论投放多少货币供给，都会被公众以现金形式持有，<mark>无法再压低利率</mark>，自然也刺激不了投资，结果就是<mark>货币政策失效</mark>。在 IS—LM 模型里，LM 曲线呈<mark>水平状</mark>，这段区间叫作“凯恩斯区域”，此时主要得靠财政政策来拉动总需求。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 183 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋货币需求弹性无穷大2分＋政策失效、LM水平1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">利率低到像地板，大家都觉得"债券不会再涨了"，就都攥着现金不买债券。这时央行再多发钱也没人借去投资，货币政策就像打在棉花上。</p>
+      <p class="memory"><b>记忆钩子：</b>"低到不想买债券"——利率见底、只抱现金、货币失灵、LM躺平</p>
+      <div class="newbie"><b>零基础扫盲：</b>利率＝借钱的价钱，越高借钱越贵；债券＝一张“借条”，买了等于把钱借出去、到期还本付息；流动性＝一项资产变成现金有多容易，现金本身流动性最强。</div>
+      <div class="newbie"><b>货币需求：</b>大家愿意把多少钱留在手里，收入和利率高低都会影响它。</div><div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>货币供给：</b>一个经济体里流通的钱有多少，由央行和银行共同决定。</div><div class="newbie"><b>财政政策：</b>政府靠税收和支出调节经济，减税增支就是在刺激。</div>
+    
+    
+      <div class="mini-fig"><div class="mf-t">流动性陷阱：LM 曲线左端呈水平状（凯恩斯区域）</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><path d="M60,150 L205,150 C265,148 300,110 322,72 L338,40" fill="none" stroke="#185FA5" stroke-width="2.6"/><line x1="60" y1="150" x2="205" y2="150" stroke="#b3261e" stroke-width="4" stroke-opacity="0.85"/><text x="74" y="140" font-size="11" fill="#b3261e" text-anchor="start" font-weight="bold" font-style="normal">水平段＝凯恩斯区域</text><text x="74" y="168" font-size="10.5" fill="#2a3441" text-anchor="start" font-weight="normal" font-style="normal">货币需求利率弹性无穷大</text><text x="342" y="36" font-size="13" fill="#185FA5" text-anchor="start" font-weight="normal" font-style="italic">LM</text><text x="74" y="104" font-size="10.5" fill="#2a3441" text-anchor="start" font-weight="normal" font-style="normal">增加货币供给，利率不再下降</text><line x1="60" y1="118" x2="205" y2="118" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><text x="30" y="122" font-size="12" fill="#b3261e" text-anchor="start" font-weight="normal" font-style="normal">r₀</text><text x="430" y="195" font-size="12" fill="#2a3441" text-anchor="end" font-weight="normal" font-style="normal">收入 Y</text><text x="38" y="14" font-size="12" fill="#2a3441" text-anchor="start" font-weight="normal" font-style="italic">利率 r</text></svg><div class="mf-cap"><b>图上 LM 曲线左端那段水平线就是流动性陷阱。</b>利率已低到地板，人们宁可持币也不买债券，所以央行再怎么增加货币供给，也压不下利率——<b>这一段货币政策失效，只能靠财政政策</b>。</div></div>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-2">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>6. 自然失业率</h3><span class="freq">4次 · 2008/2011/2016/2018</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>失业理论 · 自然失业率</b></span><span class="why">· 长期失业问题的核心，连接菲利普斯曲线</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">在没有货币因素干扰、劳动力市场与商品市场<mark>自发供求力量充分发挥作用</mark>时，经济处于均衡状态<mark>仍然存在的失业率</mark>。等于<mark>摩擦性失业＋结构性失业</mark>，即<mark>充分就业</mark>状态下的失业率（通常<mark>4%—6%</mark>）。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>自然失业率，指的是在没有货币因素干扰、劳动力市场和商品市场<mark>自发供求力量充分发挥作用</mark>的情况下，经济达到均衡时<mark>仍然存在的失业率</mark>。它等于<mark>摩擦性失业＋结构性失业</mark>，也就是实现<mark>充分就业</mark>时的失业率，现实中通常是<mark>4%—6%</mark>。摩擦性失业来自劳动者换工作、找第一份工作这类正常流动；结构性失业来自技能和岗位对不上号。这两种失业都是经济运行中难以避免的，所以自然失业率是宏观政策判断就业状况的重要参照。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 190 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋构成（摩擦＋结构）2分＋充分就业、数值1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">就算经济很好，也总有人在换工作、在找第一份工作——这部分"躲不掉"的失业就是自然失业率，不代表经济出了问题。</p>
+      <p class="memory"><b>记忆钩子：</b>"摩擦＋结构＝自然"——换工作的加找不到工作的，就是充分就业也有的失业</p>
+      <div class="newbie"><b>结构性失业：</b>技能与岗位不匹配造成的失业，产业转型时常出现。</div><div class="newbie"><b>摩擦性失业：</b>换工作、找工作期间的短暂失业，属于正常流动。</div><div class="newbie"><b>充分就业：</b>除自然失业外人人有活干的状态，并不等于零失业。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-3">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>11. 结构性失业</h3><span class="freq">3次 · 2009×2/2015</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>失业理论 · 失业分类</b></span><span class="why">· 失业的三种类型之一，结构性=技能不匹配</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">因<mark>经济结构变化</mark>（产业、产品、地区结构），劳动力<mark>供给结构与需求结构不匹配</mark>造成的失业。特点是"<mark>失业与职位空缺并存</mark>"，<mark>持续较久</mark>，需靠<mark>职业培训、再教育</mark>解决。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>结构性失业，是指由于<mark>经济结构变化</mark>（产业结构、产品结构、地区结构发生变化），劳动力的<mark>供给结构与需求结构不匹配</mark>而造成的失业。它的特点是“<mark>失业与职位空缺并存</mark>”：一部分劳动者找不到工作，同时有些岗位却招不到合适的人。这种失业<mark>持续较久</mark>，多半由技术进步和产业升级引起，得靠<mark>职业培训、再教育</mark>以及劳动力流动来缓解。它和摩擦性失业一起构成自然失业率，是经济结构调整中难以完全避免的现象。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 184 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋特点1分＋解决途径1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">工厂都换成机器人了，原来的装配工找不到活，而机器人维修工却招不到人——人还在、岗位变了，就是结构性失业。</p>
+      <p class="memory"><b>记忆钩子：</b>"人有剩、岗有空"——结构不对口，培训来补救</p>
+      <div class="newbie"><b>自然失业率：</b>经济正常时也存在的失业率，等于摩擦加结构性失业之和。</div><div class="newbie"><b>摩擦性失业：</b>换工作、找工作期间的短暂失业，属于正常流动。</div><div class="newbie"><b>失业率：</b>想工作却没找到工作的人占劳动力的比例，衡量就业冷暖。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-4">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>12. 国民生产总值 GNP</h3><span class="freq">3次 · 2009/2010/2019</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>国民收入核算 · 总量指标</b></span><span class="why">· 宏观的「记账口径」，GDP/GNP 那一组概念</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">国民生产总值（GNP）是一定时期内（通常一年）归属于一国<mark>常住单位</mark>的最终生产成果的<mark>市场价值</mark>总和，教材常概括为“国民原则”。数值上，<mark>GNP＝GDP＋来自国外的要素收入净额</mark>；净额是从国外取得的要素收入减向国外支付的要素收入。GDP 侧重经济领土内的生产，GNP 侧重要素收入归属，不能把“国民”机械地理解为国籍或护照。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>国民生产总值（GNP）是一定时期内（通常一年）归属于一国<mark>常住单位</mark>的最终生产成果的<mark>市场价值</mark>总和。教材将其概括为“<mark>国民</mark>”属性，核算时应理解为常住单位的要素收入归属，而不是公民国籍；境外产出也不能仅凭经营者国籍全部计入。相比之下，国内生产总值（GDP）强调的是“<mark>地域</mark>”属性，按国土原则统计，只要发生在本国境内，不管生产者是哪国人，都算进来。两者关系是：GNP＝GDP＋本国居民来自国外的要素收入－外国居民在本国取得的要素收入，它是衡量一国国民总收入的重要指标。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 227 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋国民属性2分（与GDP区分）</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">例如，境内一家外资企业的当期增加值计入本国 GDP；其中归境外投资者的要素收入，在从 GDP 转为 GNP 时扣除。本国常住单位从境外取得的要素收入则加回。不能仅凭经营者国籍，把整家企业的产出全部划入或划出 GNP。</p>
+      <p class="memory"><b>记忆钩子：</b>“GDP 看境内生产，GNP 加境外要素净收入”——先记核算关系，再判断收入归属</p>
+      <div class="newbie"><b>GDP：</b>一国一年内生产的最终产品和服务的总价值，量经济总量的尺子。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-5">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>13. 边际消费倾向 MPC</h3><span class="freq">2009/2016/2023/2024</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>消费函数 · 边际消费倾向</b></span><span class="why">· 凯恩斯消费理论的核心参数，乘数的源头</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">增加的消费与增加的收入之比，<mark>MPC = ΔC/ΔY</mark>。凯恩斯认为 <mark>0 &lt; MPC &lt; 1 且递减</mark>，是<mark>有效需求不足</mark>的理论基础之一。投资乘数 <mark>k = 1/(1−MPC)</mark>，MPC 越大乘数越大。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>边际消费倾向（MPC），就是增加的消费与增加的收入之比，也就是 <mark>MPC = ΔC/ΔY</mark>。凯恩斯认为 <mark>0 &lt; MPC &lt; 1 且递减</mark>：收入增加了，消费也会增加，但消费增量占收入增量的比重会慢慢下降，富人的边际消费倾向比穷人低。这条“心智规律”是<mark>有效需求不足</mark>的理论基础之一。在乘数理论里，投资乘数 <mark>k = 1/(1−MPC)</mark>，MPC 越大，乘数就越大，增加投资对国民收入的放大作用就越强；反过来就越弱。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 186 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>公式2分＋递减与有效需求不足1分＋乘数关系1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">多发100块工资，你花掉80、存起20——80%就是边际消费倾向。穷人拿到钱更舍得花，富人更多存起来，所以穷人的 MPC 更高。</p>
+      <p class="memory"><b>记忆钩子：</b>"花掉的比例"——每多一元收入里花掉的那部分；越大，乘数越猛</p>
+      <div class="newbie"><b>零基础扫盲：</b>边际＝“新增的那一单位”，边际消费倾向就是每多赚一元钱里拿去花掉的那部分所占的比例（比如多发 100 元花掉 80 元，就是 0.8）。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-6">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>16. 经济周期</h3><span class="freq">3次 · 2010/2015/2017</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>经济周期 · 波动</b></span><span class="why">· 长期增长的短期波动，与增长理论相对</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">经济活动沿长期趋势出现的<mark>周期性波动</mark>，分<mark>繁荣、衰退、萧条、复苏</mark>四阶段。按长度：<mark>基钦周期</mark>（短，3—4年）、<mark>朱格拉周期</mark>（中，8—10年）、<mark>库兹涅茨周期</mark>（中长，15—25年）、<mark>康德拉季耶夫周期</mark>（长，50—60年）。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>经济周期，就是经济活动沿着长期趋势出现的<mark>周期性波动</mark>，一般会经历<mark>繁荣、衰退、萧条、复苏</mark>四个阶段：繁荣时产出和就业达到高点，接着转入衰退，谷底是萧条，然后再慢慢复苏，走向新一轮繁荣。按周期长短可分为：<mark>基钦周期</mark>（短周期，约3—4年，跟库存变动有关）、<mark>朱格拉周期</mark>（中周期，约8—10年，跟设备投资有关）、<mark>库兹涅茨周期</mark>（中长周期，约15—25年，跟建筑有关）、<mark>康德拉季耶夫周期</mark>（长周期，约50—60年，跟技术创新有关）。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 205 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义1分＋四阶段2分＋四种周期名称各1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">经济像坐过山车：热一阵、冷一阵、再热一阵。短的三四年一趟，长的一两代人一趟，谷底就是萧条。</p>
+      <p class="memory"><b>记忆钩子：</b>"基朱库康，短中中长"——3-4／8-10／15-25／50-60年，次数越往后越长</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-7">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>17. 公开市场业务</h3><span class="freq">3次 · 2011/2019/2020</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>货币政策工具 · 三大法宝</b></span><span class="why">· 央行怎么调控货币量，与流动性陷阱同一板块</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">中央银行在金融市场<mark>公开买卖政府债券</mark>以调节货币供应量和利率的政策工具。买进债券→<mark>投放货币</mark>→利率下降→刺激经济；卖出则反。优点是<mark>主动、灵活、可逆、可微调</mark>，是<mark>最常用的货币政策工具</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>公开市场业务，就是中央银行在金融市场上<mark>公开买卖政府债券</mark>，用来调节货币供应量和利率的政策工具，是央行三大传统货币政策工具之一。买进债券→<mark>投放货币</mark>→货币供给增加→利率下降→刺激投资和总需求；卖出债券则是回笼货币、利率上升、抑制经济。它的优点是<mark>主动、灵活、可逆、可微调</mark>：央行可以自己决定买卖的时机、规模和方向，而且随时能反过来操作，所以它成了<mark>最常用的货币政策工具</mark>，弥补了再贴现政策被动、法定准备金率过于猛烈的缺点。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 204 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋买进／卖出方向2分＋优点1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">央行拿着钱去市场"买国债"，等于往市场撒钱；卖国债则是从市场抽钱。像调水龙头，想放就放、想收就收。</p>
+      <p class="memory"><b>记忆钩子：</b>"买债放水、卖债抽水"——央行三大法宝里最灵活的一个</p>
+      <div class="newbie"><b>零基础扫盲：</b>政府债券＝国家打的“借条”；法定准备金率＝银行必须存在央行、不能拿去放贷的钱的比例；再贴现率＝银行拿票据找央行换钱时付的利息率。买债券就是央行往市场撒钱，卖债券就是抽钱。</div>
+      <div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>货币供给：</b>一个经济体里流通的钱有多少，由央行和银行共同决定。</div><div class="newbie"><b>总需求：</b>全社会想买的东西总量，包括消费、投资、政府支出和净出口。</div>
+    
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-8">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>18. 菲利普斯曲线</h3><span class="freq">2012/2015/2019/2020，另简答多次</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>失业与通胀 · 菲利普斯曲线</b></span><span class="why">· 把失业和通胀连起来的核心曲线，简答也反复考</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">表示<mark>失业率与货币工资增长率（通胀率）反向关系</mark>的曲线。<mark>短期</mark>向右下方倾斜——通胀与失业存在替代，可用一定通胀换取就业；<mark>长期</mark>为位于<mark>自然失业率</mark>的<mark>垂直线</mark>——二者无替代关系，需求管理政策只推高通胀。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>菲利普斯曲线，是表示<mark>失业率与货币工资增长率（通胀率）反向关系</mark>的曲线。<mark>短期</mark>曲线向右下方倾斜：通胀和失业之间存在替代关系，可以用较高的通胀换取较低的失业，给需求管理政策留出了选择空间；<mark>长期</mark>曲线则是一条位于<mark>自然失业率</mark>处的<mark>垂直线</mark>，说明二者不存在替代关系，扩张性政策只会推高通胀，却降不下失业。这个区分以理性预期和自然率假说为基础，说明货币政策只能影响短期的产出和就业。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 180 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋短期替代关系2分＋长期垂直1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">想让失业少一点，就得忍受物价涨一点——短期内是这样。但长期大家把涨价预期调过来了，再多发钱也只涨物价、不降失业。</p>
+      <p class="memory"><b>记忆钩子：</b>"短期斜、长期竖"——斜线拿通胀换就业，竖线卡在自然失业率</p>
+      <div class="newbie"><b>自然失业率：</b>经济正常时也存在的失业率，等于摩擦加结构性失业之和。</div><div class="newbie"><b>扩张性政策：</b>往经济里加钱来刺激，政府多花钱、央行多放水。</div><div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>理性预期：</b>人们会利用所有信息做预测，不会反复犯同样的错。</div>
+    
+      <div class="mini-fig"><div class="mf-t">菲利普斯曲线：短期向右下倾斜，长期在自然失业率处垂直</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="132" y1="44" x2="132" y2="176" stroke="#b3261e" stroke-width="2.4"/><text x="132" y="36" font-size="11.5" fill="#b3261e" text-anchor="middle" font-weight="bold">LRPC</text><line x1="110" y1="50" x2="370" y2="152" stroke="#185FA5" stroke-width="2.4"/><text x="374" y="156" font-size="12" fill="#185FA5" font-style="italic">SRPC</text><circle cx="132" cy="59" r="4" fill="#2a3441"/><text x="141" y="52" font-size="11" fill="#2a3441" font-weight="bold">E</text><text x="132" y="196" font-size="11" fill="#b3261e" text-anchor="middle" font-weight="bold">u*</text><text x="186" y="36" font-size="11" fill="#185FA5" font-weight="bold">短期：向右下倾斜</text><text x="186" y="54" font-size="10.5" fill="#185FA5">通胀↓ 失业↑，可替代</text><text x="144" y="172" font-size="10.5" fill="#b3261e" font-weight="bold">长期：垂直线，无替代</text><text x="424" y="196" font-size="11" fill="#2a3441" text-anchor="end">失业率 u</text><text x="38" y="14" font-size="11" fill="#2a3441" font-style="italic">通胀率 π</text></svg><div class="mf-cap"><b>图上短期曲线 SRPC 向右下方倾斜</b>——想降失业就得容忍高通胀（用通胀换就业）；<b>长期曲线 LRPC 是位于自然失业率 u* 处的垂直线</b>——预期调整后，多发钱只涨物价、降不了失业。</div></div>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-9">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>21. 挤出效应</h3><span class="freq">2015/2016/2024，多次</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>财政政策 · 挤出效应</b></span><span class="why">· 政府借钱抬高利率挤掉私人投资，IS-LM 的直接应用</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">政府支出增加引起<mark>利率上升</mark>，从而<mark>抑制私人投资</mark>，使财政政策效果被削弱。支出乘数越大、投资对利率越敏感、货币需求对收入越敏感、货币需求对利率越不敏感，挤出越大；<mark>流动性陷阱时为零</mark>，<mark>古典区域时完全挤出</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>挤出效应，就是政府支出增加引起<mark>利率上升</mark>，从而<mark>抑制私人投资</mark>，导致财政政策效果被削弱的现象。它的大小取决于几个因素：支出乘数越大、投资对利率越敏感、货币需求对收入越敏感、货币需求对利率越不敏感，挤出效应就越大；在<mark>流动性陷阱</mark>里利率不上升，挤出效应<mark>为零</mark>；到了<mark>古典区域</mark>（LM 垂直），就会发生<mark>完全挤出</mark>，财政政策失效。挤出效应说明，财政政策和货币政策得配合着用，它是 IS—LM 模型分析政策效果的重要内容。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 195 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋四个影响因素1分＋两个极端（陷阱为零／古典全挤）1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">政府大量借钱花钱，把利率抬高了，私人老板一看贷款太贵就不投了——政府的"大手笔"把民间的投资"挤"出去了。</p>
+      <p class="memory"><b>记忆钩子：</b>"政府一借、利率一涨、私人退场"——陷阱里挤不动，古典区全挤光</p>
+      <div class="newbie"><b>零基础扫盲：</b>利率＝借钱的价钱；货币需求＝大家想手里握多少现金；流动性陷阱＝利率低到没人愿意买债券、都攥着现金的状态。政府借钱多会抬高利率，私人觉得贷款贵就不投资，这就是“挤出”。</div>
+      <div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>财政政策：</b>政府靠税收和支出调节经济，减税增支就是在刺激。</div>
+    
+    
+      <div class="mini-fig"><div class="mf-t">挤出效应：IS 右移推高利率，私人投资被挤掉</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="86" y1="44" x2="330" y2="166" stroke="#185FA5" stroke-width="2.3"/><line x1="146" y1="44" x2="390" y2="166" stroke="#185FA5" stroke-width="2.1" stroke-dasharray="6 4"/><line x1="150" y1="152" x2="366" y2="46" stroke="#0F6E56" stroke-width="2.3"/><line x1="46" y1="114" x2="227" y2="114" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="46" y1="100" x2="257" y2="100" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="227" y1="114" x2="227" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="257" y1="100" x2="257" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="227" cy="114" r="3.6" fill="#2a3441"/><circle cx="257" cy="100" r="3.6" fill="#b3261e"/><text x="334" y="170" font-size="12" fill="#185FA5" font-style="italic">IS</text><text x="396" y="170" font-size="12" fill="#185FA5" font-style="italic">IS′</text><text x="372" y="40" font-size="12" fill="#0F6E56" font-style="italic">LM</text><text x="42" y="118" font-size="12" fill="#2a3441" text-anchor="end">r₀</text><text x="42" y="104" font-size="12" fill="#b3261e" text-anchor="end">r₁</text><text x="227" y="196" font-size="11" fill="#2a3441" text-anchor="middle">Y₀</text><text x="257" y="196" font-size="11" fill="#b3261e" text-anchor="middle">Y₁</text><text x="62" y="34" font-size="10.5" fill="#b3261e" font-weight="bold">r↑ → 私人投资被挤出</text><text x="424" y="196" font-size="12" fill="#2a3441" text-anchor="end">收入 Y</text><text x="38" y="14" font-size="12" fill="#2a3441" font-style="italic">利率 r</text></svg><div class="mf-cap"><b>图上政府扩张使 IS 右移到 IS′，与新交点相比利率从 r₀ 升到 r₁。</b>利率一升，私人投资就被挤掉一部分，所以收入只从 Y₀ 增到 Y₁、没能按乘数全额增加——<b>流动性陷阱时 LM 水平，利率不升，挤出为零；古典区域 LM 垂直，则完全挤出</b>。</div></div>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-10">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>30. 卢卡斯批判</h3><span class="freq">2026<span class="badge b-gray">2026 已考</span></span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>宏观经济政策 · 理性预期</b></span><span class="why">· 政策无效论，卢卡斯对传统计量模型的批评</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">传统宏观计量模型据<mark>历史数据</mark>估计的经济关系，在<mark>政策改变后会失效</mark>，因为人们的<mark>预期会随政策调整而改变</mark>。因此<mark>不能用过去的模型</mark>去评价从未实施过的政策。是<mark>理性预期学派</mark>的重要贡献。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>卢卡斯批判说的是：传统宏观计量模型根据<mark>历史数据</mark>估出来的经济关系，在<mark>政策改变后会失效</mark>，因为人们的<mark>预期会随政策调整而改变</mark>，经济主体的行为规则并不是固定不变的。所以<mark>不能用过去的模型</mark>去评价从来没实施过的政策，不然会得出错误结论。这是<mark>理性预期学派</mark>的重要贡献，它强调宏观模型应该建立在有微观基础、能随政策环境变化而调整的行为方程之上，推动了宏观经济学的发展。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 173 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>核心观点2分＋原因（预期随政策改变）2分＋所属学派1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">按老经验"多发钱就能刺激经济"——可一旦大家知道你要多发钱、提前涨价，老办法就失灵了。所以不能拿旧地图找新路。</p>
+      <p class="memory"><b>记忆钩子：</b>"政策一变、预期跟着变、老模型就废"——理性预期学派的一记当头棒喝</p>
+      <div class="newbie"><b>理性预期：</b>人们会利用所有信息做预测，不会反复犯同样的错。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-11">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>32. 实际汇率</h3><span class="freq">2026<span class="badge b-gray">2026 已考</span></span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>开放经济 · 汇率</b></span><span class="why">· 对外部门的相对价格，名义与实际之分</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">名义汇率经两国<mark>价格水平调整</mark>后的汇率，<mark>ε＝eP*/P</mark>（e 为一单位外币折合的本币数，P*、P 分别为外国、本国价格水平）。反映两国商品的<mark>相对价格</mark>，是决定<mark>净出口</mark>的重要因素。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>实际汇率，就是名义汇率经过两国<mark>价格水平调整</mark>之后的汇率，公式是 <mark>ε＝eP*/P</mark>（e 为一单位外币折合的本币数，P*、P 分别为外国、本国价格水平）。它反映的是两国商品的<mark>相对价格</mark>，剔除了物价差异的影响，能真实衡量本国商品相对外国商品到底贵还是便宜，是决定<mark>净出口</mark>的重要因素：当实际汇率让本国商品相对便宜时，出口增加、进口减少，净出口就上升。实际汇率是研究国际收支、汇率与贸易差额关系的核心概念。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 174 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋公式1分＋相对价格与净出口1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">名义汇率只是"钱换钱"的比价；再把两国物价算进去，才知道谁的东西真的更贵——这决定了外国人爱不爱买你的货。</p>
+      <p class="memory"><b>记忆钩子：</b>直接标价法下“名义汇率乘外国物价、除本国物价”；ε 越大，本国商品相对越便宜</p>
+      <div class="newbie"><b>零基础扫盲：</b>汇率＝一国货币换另一国货币的比价（比如 1 美元换 7 元人民币）；名义汇率就是当面看到的换钱比价，实际汇率把两国物价也算进去，才真正反映谁家东西更贵、更影响出口。</div>
+      <div class="newbie"><b>国际收支：</b>一国与其他国家全部经济往来的记录账本。</div>
+    
+    
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-12">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>77. 潜在产出</h3><span class="freq">2022 · 权4</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>潜在产出</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 418 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>潜在产出 Y*</mark>：在现有<mark>资本、劳动和技术条件</mark>下，资源正常利用、<mark>充分就业</mark>时可持续实现的产出，不是超负荷运转的最大产量。②可写为<mark>Y*＝A·F(K,L*)</mark>，L* 为充分就业劳动投入。③<mark>产出缺口＝Y－Y*</mark>；正缺口通常伴随通胀压力，负缺口表明资源闲置。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>潜在产出是在既定资本存量、劳动供给与技术条件下，资源正常利用、达到充分就业时能够持续实现的实际产出，又称充分就业产出。它不是机器和劳动超负荷运转时的最大产量，充分就业也不意味着零失业。用生产函数表示为 Y*＝A·F(K,L*)，其中 A 为技术水平，K 为资本存量，L* 为充分就业劳动投入。资本积累、劳动供给和技术进步会改变潜在产出。实际产出 Y 可暂时高于或低于 Y*；产出缺口为 Y－Y*，相对缺口为 (Y－Y*)/Y*×100%，正缺口通常意味着需求偏强及通胀压力，负缺口意味着资源闲置。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 148 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>充分就业、资源正常利用下的可持续产出；不是物理最大产量；资本、劳动和技术决定；Y*＝A·F(K,L*) 的符号含义；实际产出可偏离潜在产出；产出缺口及正负含义。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">机器正常开、劳动者正常工作时，经济能够长期维持的产量就是潜在产出。加班赶工可以暂时超过它，所以它不是绝对上限；低于它通常说明还有闲置资源。</p>
+      <p class="memory"><b>记忆钩子：</b>正常利用可持续，充分就业非零失业；实际减潜在＝缺口</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-13">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>78. 托宾 q</h3><span class="freq">2023 · 权3</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>托宾 q</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 434 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>托宾 q＝已安装资本的市场价值／资本重置成本</mark>；企业层面常以<mark>（股权市值＋债务市值）／资本重置成本</mark>近似，不能一般地只用股票市值。②<mark>q＞1</mark> 时新增资本的市场估值高于购置成本，投资意愿增强；<mark>q＜1</mark> 时投资意愿减弱。③严格决定新增投资的是<mark>边际 q</mark>，平均 q 是常用近似。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>托宾 q 是已安装资本的市场价值与其重置成本之比，重置成本指按现行价格重新购置同等资本的成本。企业层面的平均 q 常近似为（股权市值＋债务市值）／资本重置成本；仅在无债务等简化条件下，分子才可只用股权市值。q＞1 时，市场对资本的估值高于重置成本，新增投资较有利，投资意愿增强；q＜1 时，购入现有资本相对便宜，新投资意愿减弱。其他条件不变时，股价上涨可提高 q 并刺激投资。严格决定新增投资的是边际 q，即新增一单位资本带来的企业价值增量与其重置成本之比；用平均 q 判断投资需将其视为边际 q 的近似，不能断言 q＜1 时所有投资都停止。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 149 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>市场价值与重置成本之比；分子包括股权和债务市值，单用股权须有无债务等简化前提；q＞1／q＜1 对投资意愿的方向；其他条件不变时股价与 q 的关系；平均 q 与边际 q 的区别。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">比较市场给现有资本的估价与重买这些资本的成本。企业不只属于股东，还对债权人负债，因此不能只拿股票市值比较全部资本。市场估价更高时，新增投资通常更有吸引力。</p>
+      <p class="memory"><b>记忆钩子：</b>股权加债务比重置；q 高增投、q 低少投，边际 q 才管新增</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-14">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>79. 基础货币</h3><span class="freq">2022 · 权3</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>基础货币</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 423 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①又称<mark>高能货币</mark>，是中央银行直接控制的货币基数。②构成：<mark>B＝C＋R</mark>，即流通中现金加银行体系准备金（法定加超额）。③它是商业银行<mark>创造派生存款</mark>的基础，与货币乘数共同决定货币供给：<mark>M＝B·m</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>基础货币又称高能货币，是中央银行直接控制的货币基数，等于流通中的现金C与银行体系准备金R（法定准备金加超额准备金）之和，即 B＝C＋R。它是商业银行创造派生存款、扩大货币供应量的基础，故称高能货币。基础货币与货币乘数m共同决定货币供应量，即 M＝B·m；货币乘数取决于法定准备金率、现金漏损率、超额准备金率等因素。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 155 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>基础货币又称高能货币1分＋构成（流通中现金加银行体系准备金，准备金含法定与超额）2分＋B＝C＋R公式2分＋货币创造的基础、派生存款2分＋货币供应量M＝B·m 2分＋货币乘数影响因素1分，合计约10分。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">央行亲手发出去的那部分钱——老百姓手里的现金加银行存进央行的准备金。它是种子钱，能被银行放贷滚出好几倍存款。</p>
+      <p class="memory"><b>记忆钩子：</b>B＝现金＋准备金，种子钱靠乘数放大</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-15">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>80. 名义 GDP</h3><span class="freq">2021 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>名义 GDP</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 387 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①按<mark>当期价格</mark>计算的一国境内一定时期内<mark>当期生产的最终产品和服务</mark>的市场价值总和。②<mark>未剔除物价变动</mark>，故既随产量变、也随价格变。③<mark>名义 GDP＝Σpₜqₜ</mark>；<mark>GDP 平减指数＝名义 GDP／实际 GDP×100</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>名义 GDP 是按当期市场价格计算的一国（地区）境内一定时期内当期生产的最终产品和服务的市场价值总和，公式为名义 GDP＝Σpₜqₜ，其中 pₜ、qₜ 分别为当期价格和产量。它未剔除价格变动，数值变化既可能来自实际产量变化，也可能来自物价变化。实际 GDP 按基期价格计算；GDP 平减指数＝名义 GDP／实际 GDP×100，据此可将名义 GDP 折算为实际 GDP。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 172 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>当期价格；境内、一定时期、当期生产的最终产品和服务；Σpₜqₜ；未剔除价格变动；与实际 GDP 及平减指数的关系。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">用今年的标价，算今年全国生产的全部东西值多少钱。东西没多、只是都涨价了，这个数也会变大，所以不能直接拿来比富。</p>
+      <p class="memory"><b>记忆钩子：</b>当年价、含涨价；名比实＝平减指数</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-16">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>81. 充分就业</h3><span class="freq">2021 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>充分就业</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 403 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>充分就业</mark>是消除了需求不足所致的<mark>周期性失业</mark>、但仍存在<mark>摩擦性和结构性失业</mark>的就业状态。②此时<mark>实际失业率 u＝自然失业率 u*</mark>，并非零失业，也不存在适用于所有经济体的固定充分就业失业率。③在其他生产条件既定时，对应的产出为<mark>潜在产出</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>充分就业是不存在由总需求不足引起的周期性失业，但仍允许摩擦性失业和结构性失业存在的就业状态。摩擦性失业来自求职、换工作等正常流动，结构性失业来自劳动者技能、地区等与岗位需求不匹配。因此，充分就业不是人人都有工作，也不是失业率为零。在自然失业率框架下，充分就业时实际失业率 u 等于自然失业率 u*，周期性失业率 u－u*＝0；在资本、技术等生产条件既定且资源正常利用时，其产出对应潜在产出。自然失业率会随劳动力市场结构和制度变化，不能将某个固定失业率普遍作为充分就业标准。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 148 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>充分就业是一种就业状态；周期性失业消除；摩擦性和结构性失业仍存在；u＝u*、并非零失业；对应潜在产出；没有普遍固定的失业率数值标准。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">充分就业不等于每个人都有工作，而是经济整体不再因需求不足而缺少岗位；有人仍会因为正在换工作、找工作或技能不匹配而暂时失业。</p>
+      <p class="memory"><b>记忆钩子：</b>只留摩擦和结构，周期失业为零＝充分</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-17">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>82. GDP 平减指数</h3><span class="freq">2020 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>GDP 平减指数</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 371 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>GDP 平减指数＝名义 GDP／实际 GDP×100</mark>，衡量<mark>境内当期生产的最终产品和服务</mark>的总体价格水平。②包括消费品、资本品等及<mark>出口品</mark>，<mark>不直接包含进口品</mark>。③在固定基期核算下是以<mark>当期产量为权数</mark>的帕氏价格指数，故与 CPI 有差异。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>GDP 平减指数是名义 GDP 与实际 GDP 之比乘以100，用于衡量一国（地区）境内当期生产的最终产品和服务的总体价格水平，基期指数为100。在固定基期核算下，其公式为Σpₜqₜ／Σp₀qₜ×100，是以当期产量为权数的帕氏价格指数。它覆盖 GDP 中的消费品、资本品等及出口品，不直接包含进口品，与消费篮子口径的 CPI 不同。实际 GDP＝名义 GDP／GDP 平减指数×100。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 182 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>名义 GDP／实际 GDP×100；基期为100；衡量境内生产的最终产品和服务价格；当期产量权数；含出口、不直接含进口；与 CPI 的范围及权数差异。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">拿按今年价算的 GDP 除以按基年价算的 GDP，看全国物价整体涨了几倍。它把国内生产的东西全算进去，比 CPI 管得宽。</p>
+      <p class="memory"><b>记忆钩子：</b>名除实、乘一百；全产品、无进口</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-18">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>83. 平衡预算乘数</h3><span class="freq">2020 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>平衡预算乘数</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 373 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指政府<mark>购买支出与税收等额变动</mark>时，均衡收入变动与该共同变动额之比。②封闭经济、定额税、价格和利率不变时，<mark>k_B＝ΔY/ΔG＝k_G＋k_T＝1</mark>（ΔG＝ΔT）。③令 c＝MPC，<mark>1/(1－c)－c/(1－c)＝1</mark>；不能无条件套用。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>平衡预算乘数指政府购买支出与税收等额变动时，均衡国民收入变动与该共同变动额之比。设 Y 为收入、G 为政府购买、T 为定额税，c＝MPC，且 0＜c＜1。在封闭经济、存在闲置资源、价格和利率不变、投资及转移支付不变时，由 Y＝C₀＋c(Y－T)＋I＋G，得 ΔY＝(ΔG－cΔT)/(1－c)。当 ΔG＝ΔT 时，k_B＝ΔY/ΔG＝1，等额增支增税使收入增加同额。政府购买直接全额增加需求，增税仅按 c 减少消费。比例税、进口漏出或挤出效应存在时，应按模型重新计算。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 154 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>等额变动及乘数定义；G、T、Y、c 的含义；定额税等模型前提；ΔY＝(ΔG－cΔT)/(1－c)；代入 ΔG＝ΔT 得 k_B＝1；购买与税收的初始需求效应不同。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">在定额税、价格和利率不变且有闲置资源的简单模型里，政府多买一块、同时多收一块税：购买先增加一块需求，税收只使消费减少 c 块，净增的 1－c 块再经乘数放大，最终收入增加一块。不是任何模型中都等于 1。</p>
+      <p class="memory"><b>记忆钩子：</b>支出一块、收税一块，产出仍增一块</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-19">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>84. 滞涨</h3><span class="freq">2020 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>滞涨</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 374 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指<mark>经济停滞或低增长、较高失业</mark>与<mark>通货膨胀</mark>并存的现象。②典型成因是<mark>不利供给冲击</mark>：成本上升使<mark>短期 AS 左移</mark>，产出下降而物价上升。③表现为通胀与失业同时恶化，不能用沿既定短期菲利普斯曲线的移动解释。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>滞涨（滞胀）是经济停滞或增长缓慢、失业处于较高水平与物价总水平持续上涨并存的现象。典型成因是不利供给冲击，如能源、原材料成本上升，使短期总供给曲线左移，在总需求不变时导致均衡产出下降、价格水平上升。它说明通胀与失业可能同时恶化，不能简单理解为沿既定短期菲利普斯曲线的替代关系。应区分供给冲击这一成因与产出、就业和物价变化这些表现。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 165 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>停滞或低增长、较高失业与通胀并存；不利供给冲击；短期 AS 左移；产出下降而价格上升；不等于沿既定短期菲利普斯曲线移动。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">经济不增长、失业还变多，物价却照样涨。就像又冷又旱，收成差、东西还贵——想靠放水救经济，只会让物价更疯。</p>
+      <p class="memory"><b>记忆钩子：</b>停滞加通胀，AS 左移惹的祸</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-20">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>85. 实际余额效应</h3><span class="freq">2017 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>实际余额效应</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 289 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>实际余额效应（庇古效应）</mark>：<mark>名义货币余额 M 不变</mark>时，物价 P 下降使<mark>实际余额 M/P 上升</mark>，通过实际财富增加带动消费。②链条：<mark>P↓→M/P↑→实际财富↑→C↑→总需求量↑</mark>；反向亦然。③这是 AD 向右下倾斜的原因之一，<mark>不是经由利率下降刺激投资的利率效应</mark>；AD 其余决定因素不变时表现为沿曲线移动。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>实际余额效应又称庇古效应，指在名义货币余额 M 不变时，价格水平 P 下降提高实际货币余额 M/P 的购买力，使持有者实际财富增加，进而增加消费 C 和总需求量；价格上升则产生相反作用。其传导链为 P↓→M/P↑→实际财富↑→C↑→总需求量↑。这是一条直接的财富—消费渠道，区别于实际货币供给增加、利率下降后刺激投资的利率效应。在名义货币余额及其他总需求决定因素不变时，它解释了总需求曲线向右下倾斜，价格变化引起的是沿既定 AD 曲线移动。严格说，社会净财富效应需考虑资产负债抵消，私人部门内部债权债务不能不加区分地算作全社会净财富。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 147 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>名义余额 M 不变的前提；实际余额 M/P；价格下降提高实际财富并增加消费的完整链条；与利率效应区分；解释 AD 负斜率、沿曲线移动；社会净财富需扣除内部债权债务抵消。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">手里的钱数没变，但东西便宜了，同样的钱能买更多，实际财富增加，于是可能多消费。这条机制不需要先靠利率下降来刺激投资；也不能把一个人的债权直接当成全社会新增财富。</p>
+      <p class="memory"><b>记忆钩子：</b>价格跌、钱值钱、人变富、多消费</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-21">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>86. 政府支出乘数</h3><span class="freq">2017 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>政府支出乘数</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 293 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指<mark>政府购买支出</mark>变动引起的均衡收入变动与该支出变动之比。②封闭经济、定额税不变、价格和利率不变时，<mark>k_G＝ΔY/ΔG＝1/(1－c)</mark>；Y 为收入，G 为购买，c＝MPC，0＜c＜1。③购买直接形成需求，经<mark>消费—收入连锁</mark>放大；c 越大乘数越大，转移支付不能混作 G。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>政府支出乘数通常指政府购买支出乘数，即政府购买变动引起的均衡国民收入变动与购买变动之比。设 Y 为收入、G 为政府购买，c＝MPC，0＜c＜1。在封闭经济、存在闲置资源、价格和利率不变，且定额税、转移支付和自发投资不变时，由 Y＝C₀＋c(Y－T)＋I＋G，得 ΔY＝cΔY＋ΔG，故 k_G＝ΔY/ΔG＝1/(1－c)＞1。政府购买全额形成初始需求，再引起多轮消费和收入增加；c 越大，乘数越大。转移支付不是直接购买；若存在比例税、进口漏出或利率挤出，应相应修正公式。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 154 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>政府购买乘数定义；Y、G、c 的含义；定额税等模型前提；ΔY＝cΔY＋ΔG 及 k_G＝1/(1－c)；消费—收入连锁效应；与 MPC 正相关；区别购买与转移支付。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">政府多买一块钱东西，拿到钱的商家和工人又花掉一部分，一层层传下去，最后总收入涨的不止一块钱。</p>
+      <p class="memory"><b>记忆钩子：</b>一除以边际储蓄倾向；越敢花、倍数越大</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-22">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>87. 投资乘数</h3><span class="freq">2016 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>投资乘数</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 260 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指<mark>自发投资变动</mark>引起的均衡收入变动与该投资变动之比。②在简单两部门、价格不变且有闲置资源的模型中，<mark>k_I＝ΔY/ΔI＝1/(1－c)＝1/s</mark>；Y 为收入，I 为投资，c＝MPC，s＝MPS＝1－c，0＜c＜1。③经<mark>收入—消费连锁</mark>放大；c 越大乘数越大，投资减少也有反向乘数效应。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>投资乘数指自发投资变动所引起的均衡国民收入变动与该投资变动之比。设两部门经济中消费 C＝C₀＋cY，Y 为收入、I 为自发投资，c＝MPC，0＜c＜1，s＝MPS＝1－c。在存在闲置资源、价格不变且投资为外生变量时，由 Y＝C＋I 得 ΔY＝cΔY＋ΔI，故 k_I＝ΔY/ΔI＝1/(1－c)＝1/s。新增投资先形成收入，收入的一部分转为消费，再形成他人的收入，逐轮传递；c 越大、s 越小，乘数越大。投资减少同样使收入成倍减少；税收、进口等漏出会改变简单公式。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 154 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>自发投资乘数定义；Y、I、MPC、MPS 的含义；两部门、价格不变及闲置资源前提；均衡式推导 k_I＝1/(1－c)＝1/s；收入—消费连锁机制；与 MPC 正相关、与 MPS 负相关；双向作用。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">有人投资建厂，工人拿到工资又去消费，商家再进货雇人……一笔钱被反复花出去，总收入就像滚雪球一样变大。</p>
+      <p class="memory"><b>记忆钩子：</b>投资一笔、收入滚雪球；k＝1/MPS</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-23">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>88. 再贴现率</h3><span class="freq">2014 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>再贴现率</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 197 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①商业银行将<mark>未到期票据</mark>向央行贴现融资时，央行收取的<mark>利率</mark>。②提高再贴现率→借入<mark>准备金成本上升</mark>→准备金减少→<mark>货币供给收缩</mark>。③属<mark>一般性货币政策工具</mark>，作用温和，央行处被动地位。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>货币政策三大工具（一般性政策工具）是中央银行调节货币供应量、进而影响利率与总需求的手段。①法定存款准备金率：央行规定商业银行存款中必须缴存的比例，提高→可贷资金减少→货币乘数变小、货币供给收缩（紧缩），降低则相反；③公开市场业务：央行在金融市场买卖政府债券，买入债券＝投放货币（扩张），卖出＝回笼货币（紧缩）；<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 155 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>三大工具名称各0.5分（共1.5分）＋每工具作用方向与机制各1分（共3分）＋公开市场业务优点0.5分＋宣示效应0.5分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">银行缺钱时拿票据找央行这个当铺换现金，央行收的利息就是再贴现率。利息定高，银行就少来借，市面上的钱就变少。</p>
+      <p class="memory"><b>记忆钩子：</b>银行找央行当票据，利率一高钱就紧</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-24">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>89. 基钦周期</h3><span class="freq">2014 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>基钦周期</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 210 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>基钦周期</mark>是由基钦提出的<mark>短周期</mark>，典型长度约<mark>40 个月（3—4 年）</mark>，又称<mark>存货周期</mark>。②企业对需求变化的识别和生产调整存在<mark>时滞</mark>，库存积累促使减产去库，库存偏低又促使增产补库，形成波动。③它主要联系<mark>存货投资</mark>，不同于以固定资本设备投资为主的朱格拉周期；周期长度并非固定不变。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>基钦周期是经济学家约瑟夫·基钦提出的短期经济波动，典型长度约40个月，即3—4年，主要与企业存货投资的调整有关，故又称存货周期。由于市场信息传递、需求判断及生产调整存在时滞，需求转弱时企业来不及减产，库存被动积累，随后通过减产去库存；需求恢复时库存下降，企业又增产补库存，从而带动产出和就业的短期波动。其重点是存货调整机制，不同于主要联系固定资本设备投资的朱格拉周期。3—4年只是典型经验长度，并非每次波动都严格按固定年数重复。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 155 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义1分＋四阶段2分＋四种周期名称各1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">经济像潮水一样有涨有落，最短那一波大约三四年一轮，主要是企业货多了就减产、货少了就补产折腾出来的。</p>
+      <p class="memory"><b>记忆钩子：</b>基钦短、看库存，三到四年一轮回</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-25">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>90. 流动性约束（信贷约束）</h3><span class="freq">2014 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>流动性约束（信贷约束）</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 213 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指消费者或企业受<mark>借款额度或融资可得性限制</mark>，不能按意愿借入资金。②常与<mark>信息不对称、抵押不足及信贷配给</mark>有关。③约束生效时，支出更多受<mark>当期收入、可变现资产及可借额度</mark>限制，削弱<mark>跨期消费平滑</mark>；不同于流动性陷阱。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>流动性约束又称信贷约束，指消费者或企业即使愿意按现行利率借款，也因借款额度或融资可得性限制而不能取得所需资金。其成因包括信息不对称、抵押品不足和信贷配给等。约束生效时，消费者不能充分以未来收入为担保借款，消费受当期收入、可变现资产及可借额度限制，难以按终身收入安排消费，因而对当期收入变化更敏感；企业也可能无法实施有利可图的投资。它不是低利率下公众偏好持币的流动性陷阱。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 185 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>借款额度或融资可得性限制；信息不对称、抵押不足、信贷配给；约束生效时支出受当期可用资金限制；跨期消费平滑受阻；与流动性陷阱区别。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">想借钱消费却借不到，只能这月工资多少就花多少。收入一降，消费立刻跟着降，经济波动就被放大了。</p>
+      <p class="memory"><b>记忆钩子：</b>想借借不到，花多少全看工资</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-26">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>91. 窗口指导</h3><span class="freq">2013 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>窗口指导</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 164 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指央行凭借<mark>权威与信息优势</mark>，以劝告、打招呼等方式引导商业银行的<mark>信贷规模与投向</mark>。②属<mark>选择性（补充性）政策工具</mark>，不具法律强制力。③优点是<mark>灵活温和</mark>，缺点是约束力弱、依赖银行配合。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>货币政策三大工具（一般性政策工具）是中央银行调节货币供应量、进而影响利率与总需求的手段。①法定存款准备金率：央行规定商业银行存款中必须缴存的比例，提高→可贷资金减少→货币乘数变小、货币供给收缩（紧缩），降低则相反；③公开市场业务：央行在金融市场买卖政府债券，买入债券＝投放货币（扩张），卖出＝回笼货币（紧缩）；<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 155 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>三大工具名称各0.5分（共1.5分）＋每工具作用方向与机制各1分（共3分）＋公开市场业务优点0.5分＋宣示效应0.5分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">央行不发文、不下命令，只把银行叫来聊一聊：今年贷款别放太猛。银行碍于面子听话，政策就落地了。</p>
+      <p class="memory"><b>记忆钩子：</b>不发文、只打招呼；劝告式、软约束</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-27">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>92. 通货膨胀</h3><span class="freq">2012 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>通货膨胀</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 129 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指<mark>物价总水平</mark>持续、普遍上涨，而非个别商品一次性涨价。②常用 <mark>CPI、GDP 平减指数</mark>衡量总体价格变化，<mark>PPI</mark>反映生产环节价格变化。③按成因分<mark>需求拉动型</mark>（需求扩张超过供给能力）、<mark>成本推动型</mark>与<mark>结构性</mark>通胀。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>通货膨胀是物价总水平持续、普遍上涨的现象，不是个别商品的一次性涨价，意味着货币购买力下降。常用 CPI、GDP 平减指数衡量总体价格变化，PPI 反映生产环节价格变化。按成因可分为：①需求拉动型，总需求扩张超过供给能力，推动价格上涨；②成本推动型，工资或原材料等成本上升，使短期总供给左移、价格上涨；③结构性，部门生产率、供求变化及工资调整差异推动总体价格上涨。价格信号失真、资源配置扭曲属于影响，不是成因分类。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 203 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>物价总水平持续、普遍上涨；货币购买力下降；价格指数衡量；需求拉动、成本推动、结构性三类成因及机制；不把经济影响列为成因。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">不是某样东西贵了，而是几乎所有东西一起、并且一直变贵，手里的钱越来越不值钱。</p>
+      <p class="memory"><b>记忆钩子：</b>总水平、持续性；需求拉、成本推、结构型</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-28">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>93. 再贴现</h3><span class="freq">2012 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>再贴现</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 149 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指商业银行将<mark>未到期的商业票据</mark>转让给中央银行以<mark>取得资金</mark>的行为。②本质是央行向商业银行发放<mark>以票据为抵押的贷款</mark>，其利率即再贴现率。③是<mark>一般性货币政策工具</mark>之一，可调节准备金与货币供给。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>货币政策三大工具（一般性政策工具）是中央银行调节货币供应量、进而影响利率与总需求的手段。①法定存款准备金率：央行规定商业银行存款中必须缴存的比例，提高→可贷资金减少→货币乘数变小、货币供给收缩（紧缩），降低则相反；③公开市场业务：央行在金融市场买卖政府债券，买入债券＝投放货币（扩张），卖出＝回笼货币（紧缩）；<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 155 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>三大工具名称各0.5分（共1.5分）＋每工具作用方向与机制各1分（共3分）＋公开市场业务优点0.5分＋宣示效应0.5分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">银行手里有客户押的、还没到期的票据，一时缺现金，就把它打折卖给央行换钱，这个动作就叫再贴现。</p>
+      <p class="memory"><b>记忆钩子：</b>票据卖给央行换现金，利率就是再贴现率</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-29">
+  <div class="entry-head"><span class="badge b-gray">B级防新题</span><h3>94. 见流动性陷阱（原凯恩斯陷阱）</h3><span class="freq">2010 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>见流动性陷阱（ma-term-1）</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 69 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指利率降至<mark>极低水平</mark>时，公众预期利率不会再降、债券价格不会再涨，宁愿<mark>持有货币</mark>。②货币需求的<mark>利率弹性趋于无穷大</mark>，LM 曲线<mark>水平</mark>。③增发货币全被窖藏，<mark>利率不再下降</mark>，<mark>货币政策失效</mark>，只有财政政策有效。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>流动性陷阱（凯恩斯陷阱），指的是利率降到极低时，大家预期利率不会再降、债券价格也不会再涨，于是宁可持有货币也不持有债券，货币需求的利率弹性趋于无穷大。这时候央行无论投放多少货币供给，都会被公众以现金形式持有，无法再压低利率，自然也刺激不了投资，结果就是货币政策失效。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 133 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋货币需求弹性无穷大2分＋政策失效、LM水平1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">利息已低到不能再低，大家觉得买债券只会亏，干脆把钱攥在手里。央行再怎么印钱，也压不动利率、拉不动投资。</p>
+      <p class="memory"><b>记忆钩子：</b>利率见底、钱被攥住；LM 水平、货币失灵</p>
+    </div>
+  </div>
+</div><div class="entry" id="ma-term-30">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>95. 国内生产总值</h3><span class="freq">2009 · 权5</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>国内生产总值</b></span><span class="why">· 887 缺口补充条目，原始整理参考真题解析第 35 题</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①指一国（地区）<mark>一定时期内</mark>在<mark>境内</mark>生产的<mark>最终产品和服务</mark>的市场价值总和。②是<mark>流量</mark>，中间产品不重复计入，旧产品转售本身不计入，但当期交易服务计入。③核算有<mark>生产法、收入法、支出法</mark>；支出法为<mark>GDP＝C＋I＋G＋(X−M)</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>国内生产总值（GDP）是一国（地区）境内一定时期内生产的最终产品和服务的市场价值总和，按地域原则核算，是流量而非存量。中间产品不重复计入，旧产品转售本身不计入，当期提供的交易服务计入。核算三法：①生产法，各部门增加值之和，增加值＝总产出－中间投入；②收入法，劳动者报酬＋生产税净额＋固定资产折旧＋营业盈余；③支出法，GDP＝C＋I＋G＋(X−M)，分别为消费、投资、政府购买和净出口。三种方法从生产、收入和最终支出角度核算同一总量。<div class="qwc"><span class="wcr">篇幅参考 100—160 字</span><span class="wcn">本篇 216 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>境内、一定时期、当期生产的最终产品和服务的市场价值；流量与地域原则；避免重复计算；生产法增加值；收入法各项；支出法公式及构成。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">一年里在这片土地上生产出来的所有最终东西，按市场价加起来一共值多少钱。它是衡量一国经济块头的总尺子。</p>
+      <p class="memory"><b>记忆钩子：</b>境内、期内、最终品；C＋I＋G＋净出口</p>
+    </div>
+  </div>
+</div></section><section id="ma-short"><h2 class="sec">宏观简答题 · 5 条</h2><p class="sec-desc">887 宏观简答稳定 1 道，重点背菲利普斯曲线、IS—LM 与凯恩斯三大心理规律。</p><div class="entry" id="ma-short-1">
+  <div class="entry-head"><span class="badge b-red">最高频</span><h3>1. 菲利普斯曲线的含义及短长期区别</h3><span class="freq">2009两次/2020/2024/2026</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>失业与通胀 · 菲利普斯曲线</b></span><span class="why">· 最高频简答，短长期区别是必写点</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>定义</mark>：失业率与通胀率<mark>反向关系</mark>。②<mark>短期</mark>：向右下倾斜，二者可<mark>替代</mark>（价格黏性＋预期滞后），用通胀换就业。③<mark>长期</mark>：预期调整后为<mark>自然失业率</mark>处的垂直线，无替代，只推高物价。④<mark>政策</mark>：短期有效、长期无效，应着眼降低自然失业率。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b><mark>菲利普斯曲线</mark>反映的是<mark>失业率与通货膨胀率</mark>之间的关系。短期里，因为存在<mark>价格黏性</mark>和<mark>预期滞后</mark>，这条曲线向右下方倾斜，失业与通胀之间存在<mark>反向替代关系</mark>——牺牲一点物价稳定，就能换来更低的失业率。可到了长期，人们会把通胀预期充分算进工资谈判，失业率最终回到<mark>自然失业率</mark>水平，曲线就成了一条<mark>垂直线</mark>。这时通胀和失业之间不再有替代关系，扩张性政策只会把物价推得更高，却降不下失业。所以说，需求管理政策短期有效、长期无效，政府真正该做的，是改革结构、降低自然失业率。<div class="qwc"><span class="wcr">篇幅参考 250—400 字</span><span class="wcn">本篇 221 字</span><span class="wcs less">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义2分＋短期2分＋长期2分＋政策含义，分点写满</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">短期里想让失业少一点，就得容忍物价涨快一点——像用"通胀"买"就业"。但长期大家会把涨价预期算进工资，失业回到自然水平，只剩物价涨了，所以长期曲线是竖直的。</p>
+      <p class="memory"><b>记忆钩子：</b>"短换长不换"——短期拿通胀换就业，长期换不动</p>
+      <div class="newbie"><b>零基础扫盲：</b>“通胀”就是物价普遍上涨、钱变毛了；“失业率”就是想找工作却没找到的人占劳动力的比例。菲利普斯曲线讲的就是这两者怎么此消彼长。</div>
+      <div class="newbie"><b>自然失业率：</b>经济正常时也存在的失业率，等于摩擦加结构性失业之和。</div><div class="newbie"><b>扩张性政策：</b>往经济里加钱来刺激，政府多花钱、央行多放水。</div><div class="newbie"><b>通货膨胀：</b>物价普遍持续上涨，同样100元能买到的东西变少了。</div><div class="newbie"><b>通胀率：</b>物价上涨的速度，比如CPI涨2%就是一年贵了约2%。</div>
+    
+    
+      <div class="mini-fig"><div class="mf-t">菲利普斯曲线：短期向右下倾斜，长期在自然失业率处垂直</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="132" y1="44" x2="132" y2="176" stroke="#b3261e" stroke-width="2.4"/><text x="132" y="36" font-size="11.5" fill="#b3261e" text-anchor="middle" font-weight="bold">LRPC</text><line x1="110" y1="50" x2="370" y2="152" stroke="#185FA5" stroke-width="2.4"/><text x="374" y="156" font-size="12" fill="#185FA5" font-style="italic">SRPC</text><circle cx="132" cy="59" r="4" fill="#2a3441"/><text x="141" y="52" font-size="11" fill="#2a3441" font-weight="bold">E</text><text x="132" y="196" font-size="11" fill="#b3261e" text-anchor="middle" font-weight="bold">u*</text><text x="186" y="36" font-size="11" fill="#185FA5" font-weight="bold">短期：向右下倾斜</text><text x="186" y="54" font-size="10.5" fill="#185FA5">通胀↓ 失业↑，可替代</text><text x="144" y="172" font-size="10.5" fill="#b3261e" font-weight="bold">长期：垂直线，无替代</text><text x="424" y="196" font-size="11" fill="#2a3441" text-anchor="end">失业率 u</text><text x="38" y="14" font-size="11" fill="#2a3441" font-style="italic">通胀率 π</text></svg><div class="mf-cap"><b>图上短期曲线 SRPC 向右下方倾斜</b>——想降失业就得容忍高通胀（用通胀换就业）；<b>长期曲线 LRPC 是位于自然失业率 u* 处的垂直线</b>——预期调整后，多发钱只涨物价、降不了失业。</div></div>
+    </div>
+  </div>
+<div class="deep">
+<div class="dp-hd"><b>拆开讲 · 先看懂，再背</b><span>这一段不背，只帮你把上面那份答案看明白</span></div>
+<div class="dp-q"><b>这题在问什么：</b>物价上涨和失业，能不能互相换？短期换得动多少，长期还换不换得动。</div>
+<div class="dp-term">
+<p><b>失业率</b>　想工作、也正在找工作却找不到的人，占劳动力总数的比例。不想上班的人不算失业。</p>
+<p><b>通货膨胀率</b>　物价总水平一年涨了百分之几，不是某一件商品涨价。</p>
+<p><b>自然失业率</b>　经济正常运转时也躲不掉的那部分失业：有人刚毕业在找工作（摩擦性），有人技能对不上岗位（结构性）。它跟政府刺激不刺激没关系。</p>
+<p><b>预期通胀</b>　人心里估计明年物价会涨多少。你签劳动合同、谈工资的时候，会把这个估计写进要价里。</p>
+<p><b>价格黏性</b>　工资和价格不会立刻跟着市场变，因为要签合同、要重新谈价、菜单要重印，所以短期调不动。</p>
+</div>
+<div class="dp-chain"><b>因果链（短期为什么向右下倾斜）：</b>总需求↑ → 企业订单多、多招人 → 失业率↓ → 劳动力变紧、企业为抢人涨工资 → 成本↑ → 企业提价 → 通胀↑。所以失业低的时候，通胀往往高，两个数在短期此消彼长。</div>
+<div class="dp-sec"><b>长期为什么变成一条垂直线：</b>因为预期会追上现实。工人发现物价真的涨了，下次谈工资就要求更高；企业成本跟着涨，雇人的意愿回到原样，失业率退回自然失业率，唯一留下的是更高的通胀。也就是说，长期里你能换到的只有物价上涨，换不到失业下降。曲线是被"预期"一级一级往上推的。</div>
+<div class="dp-trap"><b>最容易写错：</b>①长期曲线不是"稍微倾斜一点"，是垂直；②只说"长期无效"不够，必须写出"预期调整→工资上涨→就业回到自然率"这一步；③政策含义要落到"想降失业只能靠降低自然失业率"，比如培训、改善信息、减少摩擦。</div>
+</div>
+</div><div class="entry" id="ma-short-2">
+  <div class="entry-head"><span class="badge b-blue">高频</span><h3>4. 简述 IS—LM 模型的基本含义</h3><span class="freq">2023</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>IS-LM 模型</b></span><span class="why">· 宏观核心模型，产品市场与货币市场同时均衡</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>IS曲线</mark>：产品市场均衡（I=S）时r与Y的组合，向<mark>右下</mark>倾斜。②<mark>LM曲线</mark>：货币市场均衡（L=M）时r与Y的组合，向<mark>右上</mark>倾斜。③<mark>交点</mark>：产品与货币市场<mark>同时均衡</mark>的利率与收入。④<mark>政策</mark>：扩张财政使IS右移、扩张货币使LM右移，均提高收入，但有<mark>挤出效应</mark>，效果看斜率。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b><mark>IS—LM模型</mark>是用来分析产品市场和货币市场同时均衡的宏观经济模型。先说两条曲线。<mark>IS曲线</mark>表示产品市场均衡（投资等于储蓄，I=S）时利率与国民收入的组合，它向<mark>右下方倾斜</mark>；<mark>LM曲线</mark>表示货币市场均衡（货币需求等于供给，L=M）时利率与收入的组合，它向<mark>右上方倾斜</mark>。两条线的<mark>交点</mark>，就是产品市场和货币市场<mark>同时均衡</mark>时的利率与收入水平。再看政策：扩张性财政政策让IS曲线右移，扩张性货币政策让LM曲线右移，两者都能提高收入；不过财政扩张会带来<mark>挤出效应</mark>，政策效果还要看两条曲线的斜率。所以，财政政策和货币政策要搭配着用，才能实现总量平衡。<div class="qwc"><span class="wcr">篇幅参考 250—400 字</span><span class="wcn">本篇 260 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>IS曲线2分＋LM曲线2分＋交点2分＋政策含义，能画图加分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">想象两条线：一条（IS）说"利率越低、投资越多、经济越好"，所以往右下走；另一条（LM）说"收入越高、需要的钱越多、利率越高"，所以往右上走。两条线交叉的那一点，就是产品市场和货币市场都恰好平衡的状态。政府花钱或央行放水，就是把相应的线往右推。</p>
+      <p class="memory"><b>记忆钩子：</b>"IS右下、LM右上，交点双均衡"——一撇一捺交叉处就是平衡点</p>
+      <div class="newbie"><b>零基础扫盲：</b>“产品市场”就是买卖实实在在的商品和服务（买衣服、下馆子），“货币市场”就是资金借贷、决定利率的市场（存钱、贷款）。IS—LM就是把这两个市场放一起看怎么同时平衡。</div>
+      <div class="newbie"><b>货币需求：</b>大家愿意把多少钱留在手里，收入和利率高低都会影响它。</div><div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>财政政策：</b>政府靠税收和支出调节经济，减税增支就是在刺激。</div><div class="newbie"><b>挤出效应：</b>政府借钱多推高了利率，把私人投资给&quot;挤&quot;出去了。</div>
+    
+    
+      <div class="mini-fig"><div class="mf-t">IS—LM 模型：两条曲线的交点＝产品市场与货币市场同时均衡</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="90" y1="50" x2="370" y2="170" stroke="#185FA5" stroke-width="2.4"/><text x="374" y="174" font-size="12" fill="#185FA5" font-style="italic">IS</text><line x1="100" y1="168" x2="370" y2="44" stroke="#0F6E56" stroke-width="2.4"/><text x="374" y="42" font-size="12" fill="#0F6E56" font-style="italic">LM</text><line x1="228" y1="109" x2="46" y2="109" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="228" y1="109" x2="228" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="228" cy="109" r="4" fill="#b3261e"/><text x="234" y="102" font-size="11" fill="#2a3441" font-weight="bold">E</text><text x="40" y="113" font-size="11" fill="#2a3441" text-anchor="end">r*</text><text x="228" y="196" font-size="11" fill="#2a3441" text-anchor="middle">Y*</text><text x="58" y="32" font-size="10" fill="#2a3441">IS：产品市场均衡　LM：货币市场均衡</text><text x="424" y="196" font-size="11" fill="#2a3441" text-anchor="end">国民收入 Y</text><text x="38" y="14" font-size="11" fill="#2a3441" font-style="italic">利率 r</text></svg><div class="mf-cap"><b>图上 IS 向右下方倾斜、LM 向右上方倾斜，交点 E 就是两市场同时均衡。</b>扩张财政让 IS 右移、扩张货币让 LM 右移，都会提高收入 Y；具体效果要看两条曲线的斜率（陡峭还是平缓）。</div></div>
+    </div>
+  </div>
+<div class="deep">
+<div class="dp-hd"><b>拆开讲 · 先看懂，再背</b><span>这一段不背，只帮你把上面那份答案看明白</span></div>
+<div class="dp-q"><b>这题在问什么：</b>整个经济里，产出（Y）和利率（r）要同时满足两个条件，才能算稳定下来。IS 管前一个条件，LM 管后一个。</div>
+<div class="dp-term">
+<p><b>IS 曲线</b>　产品市场均衡：生产出来的东西正好被买走，也就是投资＝储蓄（I＝S）。它画的是"能让产品市场平衡的（Y，r）组合"。</p>
+<p><b>LM 曲线</b>　货币市场均衡：大家想持有的钱，正好等于央行投放的钱（L＝M/P）。</p>
+<p><b>为什么 IS 向右下倾斜</b>　收入 Y 越高，储蓄越多；要把多出来的储蓄变成投资，利率 r 必须更低（利率低企业才肯借钱投资）。所以 Y 高对应 r 低，曲线往下走。</p>
+<p><b>为什么 LM 向右上倾斜</b>　收入 Y 越高，人们日常交易要备的现金越多；货币供给是给定的，钱不够用，大家只能卖债券换钱，债券价格跌、利率上升。所以 Y 高对应 r 高，曲线往上走。</p>
+</div>
+<div class="dp-chain"><b>为什么必须是交点：</b>IS 上的点只保证东西卖得掉，LM 上的点只保证钱够用。只有交点同时满足两件事，经济才真正稳下来。偏离交点时，要么产品积压、要么货币市场失衡，利率和产出会继续调整。</div>
+<div class="dp-sec"><b>政策含义怎么推：</b>政府多花钱，产品市场在那个利率下需求变大，IS 往右移，交点右上方 → 收入涨、利率也涨（利率涨就是挤出效应的来源）。央行多放钱，货币市场在同样收入下利率变低，LM 往右下移 → 利率降、收入涨。效果大小全看两条曲线的斜率：LM 越陡（货币需求对利率越不敏感），财政政策越容易被挤出。</div>
+<div class="dp-trap"><b>最容易写错：</b>①只写"IS 右下、LM 右上"这种形状描述，不写机制，最多给一半分；②把 IS 说成"投资＝储蓄恒等式"，其实它是均衡条件；③能画图一定要画，两条线加交点，比写一百字管用。</div>
+</div>
+</div><div class="entry" id="ma-short-3">
+  <div class="entry-head"><span class="badge b-blue">高频</span><h3>6. 决定挤出效应大小的因素</h3><span class="freq">2008/2014相关</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>财政政策 · 挤出效应</b></span><span class="why">· IS-LM 的应用，影响政策效果的关键因素</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①机制：政府支出↑→货币需求↑→<mark>利率↑</mark>→私人投资被<mark>挤出</mark>。②投资对利率<mark>越敏感</mark>，挤出越大。③货币需求对收入越敏感，挤出越大。④货币需求对利率<mark>越不敏感</mark>，挤出越大。⑤<mark>支出乘数</mark>越大，挤出越大。⑥极端：流动性陷阱挤出为<mark>零</mark>，古典区域<mark>完全挤出</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>什么是<mark>挤出效应</mark>？政府支出增加会推高利率，从而抑制私人投资，这就是挤出效应。它的传导链条是：政府支出增加→货币需求增加→<mark>利率上升</mark>→私人投资被<mark>挤出</mark>。那什么情况下挤得更厉害呢？主要有四点：投资对利率<mark>越敏感</mark>，挤出越大；货币需求对收入越敏感，挤出越大；货币需求对利率<mark>越不敏感</mark>，挤出越大；<mark>支出乘数</mark>越大，挤出也越大。还有两种极端：在<mark>流动性陷阱</mark>里，利率已经低到不再上升，挤出效应为<mark>零</mark>；在古典区域，资源已经充分就业，政府多花钱只会导致<mark>完全挤出</mark>。所以说，财政政策的效果，要看利率弹性和经济处在什么状态。<div class="qwc"><span class="wcr">篇幅参考 250—400 字</span><span class="wcn">本篇 241 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>机制2分＋四个影响因素各1分＋两种极端2分；"流动性陷阱为零、古典区域完全挤出"是加分点</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">政府大举借钱花钱，会把市场上的钱"抢"得紧张，利率抬高，私企贷款变贵就不投了——这就是挤出。什么时候挤得狠？企业对利率特别敏感（一贵就不投）、政府的钱花得乘数大。反之在流动性陷阱里，利率已经贴地、大家宁愿攥着现金，政府花钱就挤不到私人投资。</p>
+      <p class="memory"><b>记忆钩子：</b>"敏感就挤、陷阱不挤、古典全挤"</p>
+      <div class="newbie"><b>零基础扫盲：</b>“财政扩张”就是政府多花钱、搞基建或减税，给经济添把火；“利率”就是借钱的代价。政府一扩张，市场上抢钱的人多、利率升高，企业贷款变贵就少投资——这就是被“挤出”了。</div>
+      <div class="newbie"><b>流动性陷阱：</b>利率低到没人愿意借钱，货币政策失灵的尴尬处境。</div><div class="newbie"><b>货币需求：</b>大家愿意把多少钱留在手里，收入和利率高低都会影响它。</div><div class="newbie"><b>财政政策：</b>政府靠税收和支出调节经济，减税增支就是在刺激。</div><div class="newbie"><b>充分就业：</b>除自然失业外人人有活干的状态，并不等于零失业。</div>
+    
+    
+      <div class="mini-fig"><div class="mf-t">挤出效应：IS 右移推高利率，私人投资被挤掉</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="86" y1="44" x2="330" y2="166" stroke="#185FA5" stroke-width="2.3"/><line x1="146" y1="44" x2="390" y2="166" stroke="#185FA5" stroke-width="2.1" stroke-dasharray="6 4"/><line x1="150" y1="152" x2="366" y2="46" stroke="#0F6E56" stroke-width="2.3"/><line x1="46" y1="114" x2="227" y2="114" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="46" y1="100" x2="257" y2="100" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="227" y1="114" x2="227" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="257" y1="100" x2="257" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="227" cy="114" r="3.6" fill="#2a3441"/><circle cx="257" cy="100" r="3.6" fill="#b3261e"/><text x="334" y="170" font-size="12" fill="#185FA5" font-style="italic">IS</text><text x="396" y="170" font-size="12" fill="#185FA5" font-style="italic">IS′</text><text x="372" y="40" font-size="12" fill="#0F6E56" font-style="italic">LM</text><text x="42" y="118" font-size="12" fill="#2a3441" text-anchor="end">r₀</text><text x="42" y="104" font-size="12" fill="#b3261e" text-anchor="end">r₁</text><text x="227" y="196" font-size="11" fill="#2a3441" text-anchor="middle">Y₀</text><text x="257" y="196" font-size="11" fill="#b3261e" text-anchor="middle">Y₁</text><text x="62" y="34" font-size="10.5" fill="#b3261e" font-weight="bold">r↑ → 私人投资被挤出</text><text x="424" y="196" font-size="12" fill="#2a3441" text-anchor="end">收入 Y</text><text x="38" y="14" font-size="12" fill="#2a3441" font-style="italic">利率 r</text></svg><div class="mf-cap"><b>图上政府扩张使 IS 右移到 IS′，与新交点相比利率从 r₀ 升到 r₁。</b>利率一升，私人投资就被挤掉一部分，所以收入只从 Y₀ 增到 Y₁、没能按乘数全额增加——<b>流动性陷阱时 LM 水平，利率不升，挤出为零；古典区域 LM 垂直，则完全挤出</b>。</div></div>
+    </div>
+  </div>
+<div class="deep">
+<div class="dp-hd"><b>拆开讲 · 先看懂，再背</b><span>这一段不背，只帮你把上面那份答案看明白</span></div>
+<div class="dp-q"><b>这题在问什么：</b>政府花钱刺激经济，效果为什么常常打折？什么情况下打得狠，什么情况下一点不打。</div>
+<div class="dp-term">
+<p><b>挤出效应</b>　政府增加支出，把利率推高了，私人投资因此减少一部分。政府花的钱有一部分只是"顶替"了私人本来要花的钱，总需求没有增加那么多，财政政策的效果就打折了。</p>
+<p><b>货币需求</b>　人们愿意以货币形式（现金＋活期存款）把钱留在手里的数量。凯恩斯把它拆成三种动机：<b>交易动机</b>——买东西总得备点零钱，收入越高备得越多；<b>预防动机</b>——留一笔应急的钱，也随收入增加；<b>投机动机</b>——手里攥着钱等债券跌了再买，利率越高越不愿意攥钱。前两种合起来是 L₁＝kY，第三种是 L₂＝−hr，货币需求 L＝kY−hr。</p>
+<p><b>为什么政府花钱会让货币需求变大</b>　政府修路，工人和包工头拿到钱，收入变多，日常交易要备的现金也跟着变多（kY 上升）。钱还是那么多，要用的地方变多了，就只能靠利率上涨来"劝退"一部分人。</p>
+<p><b>k</b>　收入每增加 1 元，人们想多留多少货币。k 大＝收入一涨就得备很多现金。</p>
+<p><b>h</b>　利率每上升 1 个百分点，人们愿意少留多少货币。h 大＝大家对利息很敏感，利率一升就把钱拿去买债券。</p>
+<p><b>d</b>　利率每上升 1 个百分点，投资减少多少。d 大＝企业投资对借钱成本很敏感。</p>
+<p><b>流动性陷阱</b>　利率已经低到不能再低，大家认定债券只会跌、不愿买，于是给多少钱都攥在手里（h 趋于无穷大），利率不再下降，货币政策失灵。</p>
+<p><b>古典区域</b>　LM 垂直（h＝0），货币需求只为交易，利率由货币供给单独决定，产出被资源锁死。</p>
+</div>
+<div class="dp-chain"><b>完整因果链（背这一条就够）：</b>政府支出 G↑ → 收入 Y↑ → 交易性货币需求 kY↑ → 货币供给不变、钱不够用 → 大家卖债券换现金 → 债券价格↓、利率 r↑ → 投资 I＝e−dr 减少 → Y 又被拉回一部分。<br>挤出量 ＝ 投资减少量 ＝ d×Δr，而 Δr ＝（k/h）×ΔY。这个式子解释了下面前四条因素。</div>
+<div class="dp-sec"><b>四个因素为什么是这个方向：</b></div>
+<div class="dp-term">
+<p><b>①投资对利率越敏感（d 大），挤出越大</b>　同样的利率上升，投资掉得更多，挤掉的量自然更大。</p>
+<p><b>②货币需求对收入越敏感（k 大），挤出越大</b>　收入一涨，大家要备的现金涨得更多，钱更紧，利率得涨得更高才够用。</p>
+<p><b>③货币需求对利率越不敏感（h 小），挤出越大</b>　利率涨了，人们也不肯少持币（不拿去买债券），那只能靠利率继续涨、涨到足够高才挤出钱来，利率涨得多，投资掉得多。这是最容易写反的一条，记成一句话：<b>h 小，利率得涨更狠才挤得动</b>。</p>
+<p><b>④支出乘数越大，挤出越大</b>　同样一笔政府支出，把收入推得更高，货币需求涨得更多，利率涨得更多。</p>
+</div>
+<div class="dp-sec"><b>两个极端怎么理解：</b>h 无穷大（流动性陷阱）时，利率涨不上去，Δr 为零，投资一点没被挤掉，财政政策效果最大；h＝0（古典区域）时，LM 垂直，给定实际货币供给与交易性货币需求参数，货币市场均衡把收入固定；这一本身不证明充分就业，政府增加购买只能把利率推高、把私人投资一比一挤掉，完全挤出。现实经济在两者之间，所以财政政策"有效但打折"。</div>
+<div class="dp-trap"><b>最容易写错：</b>①先分清“货币需求对利率的敏感度 h”和“投资对利率的敏感度 d”，二者影响方向不同；②说明机制，再在其他条件不变时分别分析各因素；③可用流动性陷阱和古典区域核对结论。机制链为“G↑→Y↑→交易性货币需求↑→r↑→私人投资 I↓”，前提是实际货币供给不变。此处为答题建议，不代表官方评分细则。</div>
+</div>
+</div><div class="entry" id="ma-short-4">
+  <div class="entry-head"><span class="badge b-blue">高频</span><h3>12. 凯恩斯货币需求理论</h3><span class="freq">2015/2019</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>货币理论 · 凯恩斯货币需求</b></span><span class="why">· 流动性偏好三大动机，货币政策的前提</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①公式：L=<mark>L₁(Y)+L₂(r)</mark>。②<mark>交易动机、预防动机</mark>：L₁是收入的<mark>增函数</mark>。③<mark>投机动机</mark>：L₂是利率的<mark>减函数</mark>。④财富在货币与债券间选择：利率高持<mark>债券</mark>、利率低持<mark>货币</mark>。⑤利率极低时陷入<mark>流动性陷阱</mark>，货币需求无限大，<mark>货币政策失效</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>凯恩斯货币需求理论认为，人们持有货币是出于三种动机，公式为<mark>L=L₁(Y)+L₂(r)</mark>。先说<mark>交易动机和预防动机</mark>：由此产生的货币需求L₁取决于收入，是收入的<mark>增函数</mark>，收入越高，日常交易和防急用而持有的货币就越多。再说<mark>投机动机</mark>：由此产生的货币需求L₂取决于利率，是利率的<mark>减函数</mark>。人们会在货币和债券之间做选择——利率高时，预期利率会回落、债券价格会上升，于是持有<mark>债券</mark>；利率低时就持有<mark>货币</mark>。当利率低到极点，大家认定利率必升、债券必跌，就只愿意攥着货币，这就陷入了<mark>流动性陷阱</mark>：货币需求变得无限大，<mark>货币政策失效</mark>。可见，利率是通过投机需求来影响货币需求的，宏观调控必须把这个因素考虑进去。<div class="qwc"><span class="wcr">篇幅参考 250—400 字</span><span class="wcn">本篇 285 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>公式2分＋三种动机各2分（交易/预防合称L₁）＋流动性陷阱2分；利率与货币需求反向关系必写</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">凯恩斯说人之所以攥着钱，有三个理由：日常花销（交易）、防急用（预防）、等机会抄底债券（投机）。前两个看你收入多少，钱多就多留点；第三个看利率——利率高时债券划算就买债券，利率低时债券没意思就攥现金。利率低到尘埃里时，大家都认定它要涨、债券要跌，就死攥现金不放，央行发再多钱也没用（流动性陷阱）。</p>
+      <p class="memory"><b>记忆钩子：</b>"交易预防看收入，投机看利率；利率到底就陷阱"</p>
+      <div class="newbie"><b>零基础扫盲：</b>“流动性偏好”就是人天生爱攥着能随时花的现金，不太愿意换成一时变不了现的资产。利率低到尘埃里时，大家都认定它要涨、债券要跌，就死攥现金不放，这就掉进了“流动性陷阱”。</div>
+      <div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div>
+    
+    
+    </div>
+  </div>
+<div class="deep">
+<div class="dp-hd"><b>拆开讲 · 先看懂，再背</b><span>这一段不背，只帮你把上面那份答案看明白</span></div>
+<div class="dp-q"><b>这题在问什么：</b>人们为什么愿意把钱攥在手里不生息？攥多少由什么决定？</div>
+<div class="dp-term">
+<p><b>货币需求</b>　人们愿意以货币形式（现金＋活期存款）持有的数量。注意是"愿意持有多少"，不是"需要多少钱买东西"，它有一部分是主动选择。</p>
+<p><b>交易动机</b>　发工资和花钱的时间对不上，手里得备着零钱。收入越高，日常开销越大，备的钱越多——所以这部分随收入增加。</p>
+<p><b>预防动机</b>　留一笔应急的钱（看病、修车、突然的份子钱）。同样随收入增加，所以和交易动机合在一起写成 L₁＝kY。</p>
+<p><b>投机动机</b>　手里攥着钱，是在等机会：债券价格跌了、利率高了，再拿钱去买债券。利率越高，攥现金越亏（放弃的利息多），所以这部分随利率上升而减少，写成 L₂＝−hr。</p>
+<p><b>流动性陷阱</b>　利率低到极低时，大家认定债券价格只会跌，谁都不肯买，增发的货币全被攥住，利率再也降不下去。</p>
+</div>
+<div class="dp-chain"><b>两条相反的链，就是这题的全部：</b>收入↑ → 交易和预防要备的钱↑ → L₁↑；利率↑ → 持币的机会成本↑（少赚利息）→ 投机性持币↓ → L₂↓。合起来 L＝kY−hr。</div>
+<div class="dp-sec"><b>为什么利率是"持币的价格"：</b>钱不生息，债券生息。你把钱留在口袋，等于放弃了本可以买债券赚到的利息，这个放弃的利息就是持币的成本。利率越高，成本越贵，攥的钱自然越少。这句话是理解整章的钥匙。</div>
+<div class="dp-trap"><b>最容易写错：</b>①L₁ 与 L₂ 的自变量写反（L₁ 跟收入、L₂ 跟利率）；②只说三种动机，不写"L₁ 是收入增函数、L₂ 是利率减函数"，公式那 2 分就没了；③流动性陷阱要写出"货币需求无限大／利率不再下降／货币政策失效"三层，只写一个词不够。</div>
+</div>
+</div></section><section id="ma-sup"><h2 class="sec">宏观查漏补缺 · 12 个高频真空点</h2><p class="sec-desc">通胀、GDP 核算、货币政策工具、开放经济等。</p><div class="entry" id="sup-a1">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>补6. 通货膨胀：成因、类型与影响</h3><span class="freq">7次（2007·2008·2010·2012·2013·2014·2018）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>宏观经济现象 · 通货膨胀</b></span><span class="why">· 向上连接菲利普斯曲线（通胀与失业的权衡），向下联动货币政策与总需求管理，也是区分名义利率与实际利率的前提</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">通货膨胀＝物价总水平<mark>持续、普遍上涨</mark>（非个别商品涨价）。按成因分<mark>需求拉动型</mark>（过多货币追逐过少商品）、<mark>成本推动型</mark>（工资原材料上涨）、<mark>结构性</mark>通胀；按程度分温和、奔腾、<mark>恶性通胀</mark>。影响：收入再分配（<mark>债务人受益、债权人受损</mark>）、价格信号紊乱、短期与失业权衡（<mark>菲利普斯曲线</mark>）。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>通货膨胀指物价总水平<mark>持续、普遍上涨</mark>（不是个别商品一次性涨价），通常用<mark>CPI</mark>、PPI、GDP平减指数衡量。按成因分三类：①<mark>需求拉动型</mark>——总需求超过总供给，"过多货币追逐过少商品"，AD曲线右移；②<mark>成本推动型</mark>——工资、原材料等成本上升使AS曲线左移，形成"工资—物价螺旋"；③<mark>结构性</mark>通胀——部门发展不平衡、瓶颈制约所致。按严重程度分为温和（爬行）、奔腾、<mark>恶性（超级）通胀</mark>。影响：①收入再分配效应——<mark>债务人受益、债权人受损</mark>，实际利率下降；②价格信号失真、资源配置扭曲；③短期与失业存在替代关系（<mark>菲利普斯曲线</mark>），长期无替代；④增加不确定性，抑制投资。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 271 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>定义1分＋三种成因各1分（共3分）＋类型与衡量1分＋影响2分（再分配、资源配置、菲利普斯曲线）</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">钱变毛了：同样100块，去年能买一车菜，今年只能买半车。原因要么大家手里钱太多抢着买（需求拉动），要么生产的东西成本高了被迫涨价（成本推动）。借你钱的人赚了（还的钱实际贬值），存钱的人亏了；想让物价稳，失业就可能多一点。</p>
+      <p class="memory"><b>记忆钩子：</b>"需求拉、成本推、结构挤"三种成因；"债主亏、欠债赚"是再分配；短期的通胀失业权衡看菲利普斯曲线</p>
+      <div class="newbie"><b>零基础扫盲：</b>通货膨胀——物价总水平持续普遍上涨、货币购买力下降。大白话：钱不值钱了，同样多的钱能买到的东西变少。</div>
+      <div class="newbie"><b>CPI：</b>居民消费价格指数，按一篮子消费品价格变动计算，衡量通胀最常用的指标。大白话：看老百姓日常买的东西贵了多少。</div>
+      <div class="newbie"><b>需求拉动型通胀：</b>总需求过旺、超过总供给而拉动物价上涨。大白话：钱太多、货太少，大家抢着买就涨价。</div>
+      <div class="newbie"><b>成本推动型通胀：</b>工资、原材料等生产成本上升推动物价上涨。大白话：面粉贵了，面包自然跟着贵。</div>
+      <div class="newbie"><b>菲利普斯曲线：</b>描述短期内通胀率与失业率反向关系的曲线。大白话：想物价稳，失业就可能高些；想就业多，物价就可能涨些。</div>
+      <div class="newbie"><b>恶性通胀：</b>物价以极高速度持续飞涨、货币几近作废。大白话：钱一天一个价，上午能买房的下午只够买根葱。</div>
+      <div class="newbie"><b>GDP平减指数：</b>名义GDP除以实际GDP，反映全社会物价的总水平。</div><div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>实际利率：</b>名义利率减掉通胀率，才是你真正增加的购买力。</div><div class="newbie"><b>名义利率：</b>没扣物价因素的利率，就是合同白纸黑字写明的那个数字。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="sup-a2">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>补7. GDP核算与国民收入衡量</h3><span class="freq">7次（2009·2013·2014·2016·2017·2020·2021）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>国民收入核算 · GDP与国民收入衡量</b></span><span class="why">· 是国民收入决定理论（消费、投资、政府支出）的起点，也是衡量财政货币政策效果与经济增长的基础</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">GDP＝一国境内一定时期内生产的<mark>最终产品和服务的市场价值总和</mark>。核算三法：<mark>生产法</mark>（各部门增加值之和）、<mark>收入法</mark>（工资＋利息＋租金＋利润＋折旧＋间接税）、<mark>支出法</mark>（<mark>GDP＝C＋I＋G＋(X−M)</mark>）。名义GDP按当期价、实际GDP按基期价，<mark>GDP平减指数＝名义/实际</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>国内生产总值（GDP）指一国（地区）一定时期内在其境内生产的<mark>最终产品和服务的市场价值总和</mark>，衡量经济总规模。核算三法：①<mark>生产法</mark>——各部门<mark>增加值</mark>之和（增加值＝总产出－中间投入）；②<mark>收入法</mark>——工资＋利息＋租金＋利润＋折旧＋间接税；③<mark>支出法</mark>——<mark>GDP＝C＋I＋G＋(X−M)</mark>，C为消费、I为投资、G为政府购买、(X−M)为净出口，最常用。名义GDP按<mark>当期价格</mark>计、实际GDP按<mark>基期价格</mark>计（剔除价格变动），<mark>GDP平减指数＝名义GDP÷实际GDP×100%</mark>。相关指标：GNP按国民原则（含境外本国居民）；NDP＝GDP－折旧；NI＝NDP－间接税；个人可支配收入DPI＝PI－个人所得税。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 287 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>GDP定义1分＋支出法公式C＋I＋G＋(X−M) 2分＋生产法与收入法各0.5分＋名义/实际GDP与平减指数1分＋GNP/NDP等概念0.5分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">GDP就是一国一年内在自己地盘上"新造"的东西总共值多少钱。只算最终的（不重复算面粉又算面包）、只算境内的（外国人在中国开的厂算中国的）。同一笔账可以从三面算：从生产算、从收入算、从花钱算，三个数应当相等。</p>
+      <p class="memory"><b>记忆钩子：</b>"生产加值、收入分钱、支出花钱"三面看同一个GDP；支出法口诀"消费投资加政府，再加净出口"</p>
+      <div class="newbie"><b>零基础扫盲：</b>GDP（国内生产总值）——一国境内一年内生产的最终产品与服务的市场价值总和。大白话：自己家里一年新挣的家底，按地盘算。</div>
+      <div class="newbie"><b>支出法：</b>从"钱最终花到哪去了"核算GDP，即C＋I＋G＋(X−M)。大白话：消费＋投资＋政府买＋外国人净买我们的。</div>
+      <div class="newbie"><b>最终产品：</b>不再被加工、直接卖给最终使用者的产品，与"中间产品"相对。大白话：你买来吃的面包，不是磨坊卖给面包房的面粉。</div>
+      <div class="newbie"><b>GDP平减指数：</b>名义GDP与实际GDP之比，反映整体物价水平。大白话：把"看着变多"里的涨价水分挤掉，看真实产量涨了多少。</div>
+      <div class="newbie"><b>GNP：</b>国民生产总值，教材常称“国民原则”。核算时看常住单位的要素收入归属，不能简单按国籍判断；GNP＝GDP＋来自国外的要素收入−支付给国外的要素收入。</div>
+      <div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>经济增长：</b>一国产出和收入长期持续增长的能力。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="sup-a3">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><h3>补8. 货币政策三大工具</h3><span class="freq">8次（2008·2011·2012·2014·2015·2016·2019·2020）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>宏观经济政策 · 货币政策工具</b></span><span class="why">· 与货币乘数、货币供给、IS—LM模型和总需求管理联动，是治理通货膨胀与失业的核心手段</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">央行调节货币供给的三大一般性工具：①<mark>法定存款准备金率</mark>——提高则货币收缩，威力最猛；②<mark>再贴现率</mark>——提高则借款成本升、货币收紧，有<mark>宣示效应</mark>；③<mark>公开市场业务</mark>——央行<mark>买入债券投放货币</mark>、卖出回笼，最灵活常用、可<mark>微调</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>货币政策三大工具（一般性政策工具）是中央银行调节货币供应量、进而影响利率与总需求的手段。①<mark>法定存款准备金率</mark>：央行规定商业银行存款中必须缴存的比例，提高→可贷资金减少→<mark>货币乘数变小、货币供给收缩</mark>（紧缩），降低则相反；效果猛烈、缺乏弹性，不轻易使用。②<mark>再贴现率</mark>：商业银行持票据向央行贴现（借款）时的利率，提高→借款成本上升→信贷收缩→货币减少，降低则扩张；还具有<mark>宣示效应</mark>与最后贷款人作用。③<mark>公开市场业务</mark>：央行在金融市场买卖政府债券，<mark>买入债券＝投放货币</mark>（扩张），卖出＝回笼货币（紧缩）；主动性最强、<mark>最灵活、可微调、可逆转</mark>，是最常用工具。此外还有消费者信用控制等选择性工具。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 283 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>三大工具名称各0.5分（共1.5分）＋每工具作用方向与机制各1分（共3分）＋公开市场业务优点0.5分＋宣示效应0.5分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">央行调节市场上钱多少的三个开关：①准备金率——银行每收100块必须上交多少，交得多市面上钱就少；②再贴现率——银行找央行借钱的利息，贵了就少借；③公开市场——央行直接下场买卖债券，买就是往市场撒钱，卖就是把钱收回来。第三个最灵活，天天都能用。</p>
+      <p class="memory"><b>记忆钩子：</b>"准备金率是猛药、再贴现率是信号、公开市场是日常"——猛、示、活</p>
+      <div class="newbie"><b>零基础扫盲：</b>货币政策工具——央行用来调节货币供应量、影响利率和经济的手段。大白话：央行手里调节市面上钱多少的开关。</div>
+      <div class="newbie"><b>法定存款准备金率：</b>商业银行必须缴存央行的准备金占存款的比例。大白话：银行收100块要上交一部分，上交的比例就是它。</div>
+      <div class="newbie"><b>再贴现率：</b>商业银行拿未到期票据向央行贴现（借款）时的利率。大白话：银行缺钱拿票据找央行换现金，付的利息就是它。</div>
+      <div class="newbie"><b>公开市场业务：</b>央行在金融市场上买卖政府债券以调节货币。大白话：央行上街买债券就是撒钱，卖债券就是收钱。</div>
+      <div class="newbie"><b>宣示效应：</b>央行通过调整政策工具向市场传递政策意图的信号作用。大白话：动一下利率就是给大家"递个话"，表明要松还是要紧。</div>
+      <div class="newbie"><b>扩张性与紧缩性货币政策：</b>增加／减少货币供给的政策。大白话：松＝多放钱给经济加热，紧＝少放钱给经济降温。</div>
+      <div class="newbie"><b>通货膨胀：</b>物价普遍持续上涨，同样100元能买到的东西变少了。</div><div class="newbie"><b>货币乘数：</b>1元基础货币能放大成几元货币，主要取决于准备金率。</div><div class="newbie"><b>总需求：</b>全社会想买的东西总量，包括消费、投资、政府支出和净出口。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="sup-a4">
+  <div class="entry-head"><span class="badge b-blue">A级重点</span><h3>补9. 货币乘数与存款创造</h3><span class="freq">1次（2010）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>货币供给 · 存款创造与货币乘数</b></span><span class="why">· 承接货币政策三大工具（准备金率是乘数的分母），向下决定货币供给量，联动通货膨胀与利率决定</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">存款创造：银行将<mark>原始存款</mark>的一部分放贷，贷款又转为新存款，循环派生出数倍<mark>派生存款</mark>。<mark>简单存款乘数＝1/法定准备金率(r)</mark>；<mark>货币乘数m＝货币供给Ms/基础货币B</mark>，完整式<mark>m＝(1＋c)/(r＋e＋c)</mark>（c现金漏损率、e超额准备金率）。准备金率越高，乘数越小。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>存款创造指商业银行通过<mark>吸收存款—发放贷款—形成新存款</mark>的循环，使货币供给成倍扩张的过程。客户最初存入的现金叫<mark>原始存款</mark>，由此派生出的存款叫<mark>派生存款</mark>。设法定准备金率为r，则<mark>简单存款乘数＝1/r</mark>。例如r＝10%，原始存款1000元：银行留100元准备金、贷出900元；900元被存入另一银行，再留90元、贷出810元……如此循环，存款总额＝1000×(1＋0.9＋0.9²＋…)＝1000÷0.1＝<mark>10000元</mark>，其中派生存款9000元。<mark>货币乘数m＝货币供给Ms÷基础货币B</mark>：简单情形<mark>m＝1/r</mark>，考虑现金漏损率c与超额准备金率e时<mark>m＝(1＋c)/(r＋e＋c)</mark>。可见法定准备金率、现金漏损率、超额准备金率越高，货币乘数越小，存款创造能力越弱。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 316 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>存款创造过程描述2分＋简单乘数1/r 1分＋货币乘数m＝Ms/B及完整公式1分＋三大制约因素（反向关系）1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">你存100块进银行，银行留10块准备金、把90块借给老王；老王拿这90块去买东西，卖家又把90块存进银行，银行再留9块、贷出81块……转几圈下来，100块变成了1000块的存款。这个"放大倍数"就是货币乘数，准备金额留得越多，能放出去的钱越少，放大得就越少。</p>
+      <p class="memory"><b>记忆钩子：</b>"存钱—放贷—再存—再贷，一圈圈放大"；乘数是1除以准备金率，留得多、放得少、乘数小</p>
+      <div class="newbie"><b>零基础扫盲：</b>存款创造——银行通过"放贷又变存款"的循环，凭空造出数倍存款的过程。大白话：一笔钱在银行间转几圈，就"变"出了好几笔钱。</div>
+      <div class="newbie"><b>原始存款：</b>客户以现金形式存入的第一笔钱。大白话：故事的开头，你存进去的那100块。</div>
+      <div class="newbie"><b>派生存款：</b>银行发放贷款后新创造出来的存款。大白话：那100块转几圈后凭空多出来的900块。</div>
+      <div class="newbie"><b>法定存款准备金率：</b>银行必须留存、不能放贷的比例。大白话：收100块至少得留10块在家，其余才能借出去。</div>
+      <div class="newbie"><b>基础货币：</b>流通中现金＋银行准备金，是央行直接控制的"种子钱"。大白话：央行放出来的、能用来放大出一大堆钱的那笔老本。</div>
+      <div class="newbie"><b>货币乘数：</b>货币供给相对基础货币放大的倍数。大白话：一颗种子能长成多大的树，这个"倍数"就是它。</div>
+      <div class="newbie"><b>图形怎么画：</b>画存款创造瀑布图——横轴为"创造轮次"（第1、2、3…轮），纵轴为存款金额；每轮一根柱子，高度依次为1000、900、810、729…逐轮递减（公比0.9），用箭头标出"留准备金→贷出→再存入"的循环，下方标注存款总额＝1000×1/0.1＝10000元。再画乘数与准备金率关系图：横轴为法定准备金率r、纵轴为货币乘数m，曲线向右下方倾斜（m＝1/r），标出r越高m越低。</div>
+      <div class="newbie"><b>通货膨胀：</b>物价普遍持续上涨，同样100元能买到的东西变少了。</div><div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div>
+    
+          <div class="mini-fig"><div class="mf-t">存款创造与货币乘数：一笔原始存款放大成数倍货币</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><rect x="66" y="52" width="86" height="46" rx="6" fill="#dbeafe" stroke="#185FA5"/><text x="109" y="72" font-size="11" fill="#185FA5" text-anchor="middle" font-weight="bold" font-style="normal">原始存款</text><text x="109" y="88" font-size="11" fill="#185FA5" text-anchor="middle" font-weight="normal" font-style="normal">100 万</text><text x="168" y="82" font-size="10.5" fill="#2a3441" text-anchor="start" font-weight="normal" font-style="normal">→ 留准备金 r</text><rect x="264" y="52" width="108" height="46" rx="6" fill="#fee2e2" stroke="#b3261e"/><text x="318" y="72" font-size="11" fill="#b3261e" text-anchor="middle" font-weight="bold" font-style="normal">贷出 90 万</text><text x="318" y="88" font-size="10" fill="#b3261e" text-anchor="middle" font-weight="normal" font-style="normal">变成下一笔存款</text><text x="168" y="128" font-size="11" fill="#2a3441" text-anchor="start" font-weight="normal" font-style="normal">→ 再留 r，再贷出……如此循环</text><text x="86" y="164" font-size="12" fill="#2a3441" text-anchor="start" font-weight="bold" font-style="normal">最终存款总额 = 原始存款 × 1/r</text><text x="330" y="164" font-size="10.5" fill="#6b7280" text-anchor="start" font-weight="normal" font-style="normal">r＝法定准备金率</text></svg><div class="mf-cap"><b>图上展示存款创造的链条：</b>银行收到存款后按比例留准备金，其余贷出去；贷款又变成别人的存款，继续留准备金、继续贷出，如此循环。<b>货币乘数＝1／法定准备金率 r</b>，准备金率越低，创造的货币越多。这就是央行调准备金率能强力影响货币供给的原因。</div></div></div>
+  </div>
+</div><div class="entry" id="sup-a5">
+  <div class="entry-head"><span class="badge b-red">S级必背</span><span class="badge" style="background:#FCEBEB;color:#A32D2D">887 后仍在考</span><h3>补10. AD—AS模型与总需求曲线</h3><span class="freq">10次（2007·2008·2012·2013·2014·2015·2018·2019·2020·2024）· <b style='color:#b3261e'>887 后 1 次</b></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>宏观经济模型 · AD—AS模型</b></span><span class="why">· 把总需求（财政、货币政策）与总供给（成本、技术）放进同一框架，联动经济周期、通货膨胀与滞胀分析</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">AD—AS模型用<mark>总需求曲线</mark>与<mark>总供给曲线</mark>的交点决定<mark>均衡物价与产出</mark>。AD曲线<mark>向右下方倾斜</mark>（<mark>利率效应、财富效应、税收效应、汇率效应</mark>）；<mark>短期AS向右上倾斜</mark>，<mark>长期AS垂直</mark>于潜在产出。扩张性政策使<mark>AD右移</mark>（价涨量增），<mark>AS左移</mark>（成本冲击）导致<mark>滞胀</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>总需求（AD）是全社会对最终产品和服务的需求总量。<mark>总需求曲线</mark>表示物价水平P与总需求量Y的反向关系，<mark>向右下方倾斜</mark>，原因有四：①<mark>利率效应</mark>——价格上升使实际货币供给减少、利率上升、投资下降；②<mark>财富效应</mark>——价格上升使实际财富缩水、消费减少；③<mark>税收效应</mark>——价格上升抬高名义收入与税率档次、可支配收入下降；④<mark>汇率效应</mark>——价格上升引起利率上升、本币升值、净出口减少。<mark>总供给曲线AS</mark>：<mark>短期向右上方倾斜</mark>（价格粘性），<mark>长期垂直</mark>于潜在产出（产出由劳动、资本、技术决定）。AD与AS交点决定均衡物价与产出：<mark>扩张性财政、货币政策使AD右移</mark>，短期价涨量增；<mark>AS左移</mark>（如石油涨价的<mark>成本冲击</mark>）造成物价上涨、产出下降的<mark>滞胀</mark>，需求管理陷入两难。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 304 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>AD曲线向右下倾斜及四大效应2分＋AS短期右上、长期垂直1.5分＋交点决定均衡1分＋政策移动方向与滞胀1.5分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">AD是大家想买多少，AS是厂家愿意造多少，两条线的交点就是实际成交的物价和产量。价格贵了大家少买，所以AD往右下斜。想刺激经济就把AD往右推（政府多花钱、央行多放钱），但光推需求可能只把价格推高；要是原料涨价（比如石油）厂家造得少了（AS往左），就会又涨价又减产——这就是滞胀。</p>
+      <p class="memory"><b>记忆钩子：</b>"AD右下四效应（利率、财富、税收、汇率），AS短期斜、长期直"；推AD治萧条，AS左移最头疼（滞胀）</p>
+      <div class="newbie"><b>零基础扫盲：</b>总需求曲线（AD）——物价水平与全社会总需求量的关系，向右下倾斜。大白话：价格越贵，大家买得越少。</div>
+      <div class="newbie"><b>总供给曲线（AS）：</b>物价水平与总供给量的关系。大白话：短期价格高厂家愿意多产，长期产量跟价格没关系。</div>
+      <div class="newbie"><b>利率效应：</b>价格涨→实际货币少→利率升→投资减→需求减。大白话：东西贵了手里的钱相对变少，借钱又贵，就不投资了。</div>
+      <div class="newbie"><b>财富效应：</b>价格涨使实际财富缩水、消费减少。大白话：物价涨了，存款"看着没变、其实变毛"，就舍不得花了。</div>
+      <div class="newbie"><b>潜在产出：</b>资源充分就业时经济能生产的产出水平。大白话：所有人和机器都正常开工时的满格产能。</div>
+      <div class="newbie"><b>滞胀：</b>经济停滞（产出降、失业高）与通货膨胀并存。大白话：又不景气又涨价，最难受的组合。</div>
+      <div class="newbie"><b>挤出效应：</b>政府增支抬高利率，抑制私人投资。大白话：政府把钱借走、利率抬高，老板就不贷款投资了。</div>
+      <div class="newbie"><b>图形怎么画：</b>横轴为产出／实际GDP（Y）、纵轴为物价水平（P）。画一条<mark>向右下方倾斜</mark>的AD曲线；一条<mark>向右上方倾斜</mark>的短期AS曲线（SRAS）和一条<mark>垂直</mark>于潜在产出Y*的长期AS曲线（LRAS）；三线交点标为均衡点E（P₀、Y₀）。用箭头表示移动：扩张性政策使AD<mark>右移</mark>（AD→AD′），新交点价格与产出都上升；成本冲击使SRAS<mark>左移</mark>（SRAS→SRAS′），价格上升、产出下降（滞胀）。</div>
+      <div class="newbie"><b>货币政策：</b>央行通过调节货币多少和利率高低来管理经济。</div><div class="newbie"><b>货币供给：</b>一个经济体里流通的钱有多少，由央行和银行共同决定。</div><div class="newbie"><b>经济周期：</b>经济经历繁荣、衰退、萧条、复苏的循环起伏。</div>
+    
+          <div class="mini-fig"><div class="mf-t">AD—AS 模型：总需求曲线与总供给曲线的交点决定价格与产出</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="90" y1="44" x2="370" y2="160" stroke="#185FA5" stroke-width="2.4"/><text x="374" y="164" font-size="12" fill="#185FA5" font-style="italic">AD</text><path d="M118,170 Q250,150 344,42" fill="none" stroke="#0F6E56" stroke-width="2.4"/><text x="348" y="38" font-size="12" fill="#0F6E56" font-style="italic">AS</text><line x1="262" y1="115" x2="46" y2="115" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="262" y1="115" x2="262" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="262" cy="115" r="4" fill="#b3261e"/><text x="268" y="98" font-size="11" fill="#2a3441" font-weight="bold">E</text><text x="40" y="119" font-size="11" fill="#2a3441" text-anchor="end">P*</text><text x="262" y="196" font-size="11" fill="#2a3441" text-anchor="middle">Y*</text><text x="200" y="40" font-size="10" fill="#185FA5" font-weight="bold">AD 右移 → P↑ Y↑（短期）</text><text x="200" y="60" font-size="10" fill="#0F6E56" font-weight="bold">AS 右移 → P↓ Y↑</text><text x="424" y="196" font-size="11" fill="#2a3441" text-anchor="end">总产出 Y</text><text x="38" y="14" font-size="11" fill="#2a3441" font-style="italic">价格 P</text></svg><div class="mf-cap"><b>图上 AD 向右下方倾斜、AS 向右上方倾斜，交点 E 决定均衡价格水平 P* 和均衡产出 Y*。</b>扩张财政/货币使 AD 右移，短期会同时推高物价和产出；技术进步等使 AS 右移，则物价下降、产出增加。AD—AS 是把 IS—LM 推出的总需求放到价格—产出框架里分析。</div></div></div>
+  </div>
+</div><div class="entry" id="sup-a6">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补11. 财政政策与自动稳定器</h3><span class="freq">6次（2011·2013·2015·2019·2020·2021）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>宏观经济政策 · 财政政策</b></span><span class="why">· 与挤出效应、AD—AS模型中的需求管理、财政赤字及经济周期的稳定机制联动</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">财政政策＝政府通过<mark>变动税收与支出</mark>影响总需求：<mark>扩张性</mark>（增支减税）刺激需求，<mark>紧缩性</mark>（减支增税）抑制需求。<mark>自动稳定器</mark>是制度内<mark>自动</mark>平抑波动的机制，主要是<mark>累进所得税</mark>和<mark>转移支付</mark>：繁荣时多收少付、衰退时少收多付。只能减缓不能消除波动，扩张性政策可能产生<mark>挤出效应</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>财政政策是政府通过改变<mark>税收与支出</mark>来影响总需求、实现充分就业和物价稳定的政策，工具包括<mark>政府购买、税收、转移支付和公债</mark>。按方向分：①<mark>扩张性（积极）财政政策</mark>——经济萧条时<mark>增加政府支出、减税</mark>以刺激总需求；②<mark>紧缩性（稳健）财政政策</mark>——经济过热时<mark>减少支出、增税</mark>以抑制总需求。<mark>自动稳定器（内在稳定器）</mark>指财政制度本身具有的、<mark>无需政府决策就能自动减轻经济波动</mark>的机制，主要有：①<mark>累进所得税</mark>——繁荣时收入增加自动适用更高税率、抑制过热，衰退时税率自动下降、缓解萎缩；②<mark>转移支付</mark>（失业救济、福利）——衰退时失业增多、救济金自动增加以维持需求，繁荣时自动减少；③农产品价格支持。局限：自动稳定器<mark>只能减缓、不能消除</mark>波动，仍需配合<mark>相机抉择</mark>的财政政策；扩张性财政政策可能抬高利率、产生<mark>挤出效应</mark>，削弱效果。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 336 字</span><span class="wcs more">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>财政政策定义与工具1分＋扩张／紧缩方向1分＋自动稳定器概念1分＋累进税与转移支付两例各1分＋局限与挤出效应1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">国家调节经济有两个钱袋子：多花钱少收税（经济冷时加热）、少花钱多收税（经济热时降温）。有些制度不用政府临时开会就能自动帮忙稳经济：收入高了自动多交税（给过热降温），失业多了自动多领救济（给衰退托底）——这就是自动稳定器，像汽车减震器，能减小颠簸但不能让路完全平。</p>
+      <p class="memory"><b>记忆钩子：</b>"冷时多花少收、热时少花多收"；自动稳定器＝累进税＋转移支付，繁荣多收少付、衰退少收多付</p>
+      <div class="newbie"><b>零基础扫盲：</b>财政政策——政府用收税和花钱来调节经济的政策。大白话：国家钱袋子的松紧。</div>
+      <div class="newbie"><b>自动稳定器：</b>财政制度里自动减震的机制，无需临时决策。大白话：像汽车减震器，经济一颠簸它就自动工作。</div>
+      <div class="newbie"><b>累进所得税：</b>收入越高、适用税率越高的税制。大白话：挣得越多，交税的比例也越高。</div>
+      <div class="newbie"><b>转移支付：</b>政府无偿发给个人的钱（救济、补贴）。大白话：政府发救济金，不要求你干活，用来托底。</div>
+      <div class="newbie"><b>相机抉择：</b>政府根据经济形势主动出台或调整政策。大白话：临时开会、临时决定怎么应对。</div>
+      <div class="newbie"><b>挤出效应：</b>政府增加支出抬升利率、挤掉私人投资。大白话：政府多借钱把利率抬高，老板就不愿贷款投资了。</div>
+      <div class="newbie"><b>扩张性政策：</b>往经济里加钱来刺激，政府多花钱、央行多放水。</div><div class="newbie"><b>财政赤字：</b>政府支出大于收入的差额，得靠借钱来补上。</div><div class="newbie"><b>经济周期：</b>经济经历繁荣、衰退、萧条、复苏的循环起伏。</div><div class="newbie"><b>充分就业：</b>除自然失业外人人有活干的状态，并不等于零失业。</div>
+    
+          <div class="mini-fig"><div class="mf-t">AD—AS 模型：总需求曲线与总供给曲线的交点决定价格与产出</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="90" y1="44" x2="370" y2="160" stroke="#185FA5" stroke-width="2.4"/><text x="374" y="164" font-size="12" fill="#185FA5" font-style="italic">AD</text><path d="M118,170 Q250,150 344,42" fill="none" stroke="#0F6E56" stroke-width="2.4"/><text x="348" y="38" font-size="12" fill="#0F6E56" font-style="italic">AS</text><line x1="262" y1="115" x2="46" y2="115" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="262" y1="115" x2="262" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="262" cy="115" r="4" fill="#b3261e"/><text x="268" y="98" font-size="11" fill="#2a3441" font-weight="bold">E</text><text x="40" y="119" font-size="11" fill="#2a3441" text-anchor="end">P*</text><text x="262" y="196" font-size="11" fill="#2a3441" text-anchor="middle">Y*</text><text x="200" y="40" font-size="10" fill="#185FA5" font-weight="bold">AD 右移 → P↑ Y↑（短期）</text><text x="200" y="60" font-size="10" fill="#0F6E56" font-weight="bold">AS 右移 → P↓ Y↑</text><text x="424" y="196" font-size="11" fill="#2a3441" text-anchor="end">总产出 Y</text><text x="38" y="14" font-size="11" fill="#2a3441" font-style="italic">价格 P</text></svg><div class="mf-cap"><b>图上 AD 向右下方倾斜、AS 向右上方倾斜，交点 E 决定均衡价格水平 P* 和均衡产出 Y*。</b>扩张财政/货币使 AD 右移，短期会同时推高物价和产出；技术进步等使 AS 右移，则物价下降、产出增加。AD—AS 是把 IS—LM 推出的总需求放到价格—产出框架里分析。</div></div></div>
+  </div>
+</div><div class="entry" id="sup-b1">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补12. 托宾 q 理论</h3><span class="freq">3次（2011·2018·2023）· <b style='color:#b3261e'>887 后 1 次</b></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>投资理论 · 货币政策传导机制</b></span><span class="why">· 联系股市与实体投资，货币政策的传导渠道</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">托宾 q＝<mark>企业股票市值／资本重置成本</mark>。<mark>q＞1</mark> 时新建投资有利可图，<mark>投资增加</mark>；<mark>q＜1</mark> 时投资萎缩、倾向并购。它是<mark>货币政策传导</mark>的重要渠道。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>托宾 q 理论由詹姆斯·托宾提出，核心是 q＝<mark>企业的股票市场价值／资本的重置成本</mark>。当 <mark>q＞1</mark>，即公司市值高于重新购置全部资本设备的成本时，企业只要发行少量股票就能筹钱购买大量新设备，因此<mark>愿意扩大投资</mark>；反之 <mark>q＜1</mark> 时，企业直接在市场上低价收购旧公司更划算，不会新建，<mark>投资支出下降</mark>。由此得出：股价上涨会刺激投资。它揭示了<mark>货币政策影响实体经济的传导机制</mark>——央行放松银根→股价上升→q 上升→投资增加→产出增长。了解其核心逻辑即可，不必死背推导。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 213 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>q 的定义2分＋q＞1／q＜1 各1分＋货币政策传导1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">把公司想成一个蛋糕。股票市值是“大家在股市上给这个蛋糕出的价”，重置成本是“从零重做一个同样蛋糕要花的钱”。若别人愿出 120 万买你的蛋糕、重做只要 100 万，你就拼命做新蛋糕（投资）；若只值 80 万、重做要 100 万，你就不做了，干脆去低价收购。所以股市一涨，企业就爱投资。</p>
+      <p class="memory"><b>记忆钩子：</b>q 大于 1 投资猛如虎，q 小于 1 投资歇着去——“股价贵过成本就多造，便宜过成本就不造”</p>
+      <div class="newbie"><b>零基础扫盲（托宾 q）：</b>由经济学家詹姆斯·托宾提出的比值，衡量“公司值多少钱”与“重建一个要花多少钱”的关系。大白话：股市给公司的定价 ÷ 从头再建一个同样公司的花费。</div>
+      <div class="newbie"><b>零基础扫盲（重置成本）：</b>现在重新购置或建造同样资产所需的成本。大白话：不是当年买它花的钱，而是“今天重新买一套得花多少钱”。</div>
+      <div class="newbie"><b>零基础扫盲（货币政策传导机制）：</b>央行的政策如何一步步传到实体经济。大白话：央行放水→股价涨→企业投资→经济升温，托宾 q 就是其中一环。</div>
+    </div>
+  </div>
+</div><div class="entry" id="sup-b2">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补13. 内生增长理论与 AK 模型</h3><span class="freq">3次（2010·2014·2018）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>经济增长理论 · 内生增长</b></span><span class="why">· 索洛模型的对立面，为增长政策提供依据</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">内生增长理论把<mark>技术进步</mark>当作经济体系<mark>内部变量</mark>而非外生给定。最简单的 AK 模型生产函数 <mark>Y＝AK</mark>，资本边际产出 <mark>A 为常数、不递减</mark>，故储蓄率上升能<mark>永久提高增长率</mark>。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>新古典（索洛）模型把技术进步看作外生，认为储蓄率只能暂时提高人均产出、不能永久提高增长率。内生增长理论则把技术进步、知识、人力资本等看作<mark>经济系统内部决策的结果</mark>。最简单的形式是 AK 模型，生产函数 <mark>Y＝AK</mark>（A 为常数），资本边际产出 MPK＝A 不随资本积累而递减，打破了索洛模型的边际报酬递减假设。因此储蓄和投资率的提高能<mark>持续、永久地提高经济增长率</mark>，政府可通过鼓励储蓄、教育、研发等政策影响长期增长，为增长政策提供了理论基础。属冷门考点，记牢结论与公式即可。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 225 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>“内生”含义2分＋AK 生产函数形式1分＋边际报酬不递减1分＋政策含义1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">索洛模型说“经济能不能一直变富，得靠天上掉下来的技术进步，跟你自己攒钱没关系”。内生增长理论不服：“你多存钱、多搞教育研发，技术进步就自己长出来了，经济能一直快跑。”AK 模型是最简版：产出 Y 跟资本 K 成正比（Y＝AK），攒得越多长得越快，而且不会因为越攒越富就越不划算。</p>
+      <p class="memory"><b>记忆钩子：</b>索洛“技术天上掉”，内生“技术自己造”；AK 一条直线不打折，多存多长没个头</p>
+      <div class="newbie"><b>零基础扫盲（内生增长理论）：</b>把技术进步等增长动力看成经济内部产生的理论，而非外部凭空给定。大白话：富起来靠自己努力（存钱、读书、搞研发），不靠运气。</div>
+      <div class="newbie"><b>零基础扫盲（AK 模型）：</b>最简单的内生增长模型，产出 Y＝A×K，A 是常数。大白话：钱（资本）越多，产出按比例越多，而且效率不下降。</div>
+      <div class="newbie"><b>零基础扫盲（边际报酬递减）：</b>每多投入一单位资本，带来的额外产出越来越少。索洛模型有，AK 模型把它去掉了。大白话：第一个馒头最香，第七个就没那么香了——AK 模型假设每个馒头一样香。</div>
+      <div class="newbie"><b>资本积累：</b>把剩余价值再转化成资本，用来扩大生产规模。</div><div class="newbie"><b>经济增长：</b>一国产出和收入长期持续增长的能力。</div><div class="newbie"><b>生产函数：</b>投入和产出的关系，多少工人配多少机器能产出多少产品。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="sup-b3">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补14. 李嘉图等价</h3><span class="freq">3次（2013·2018·2019）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>财政政策 · 财政政策有效性</b></span><span class="why">· 直接挑战减税刺激，与理性预期、巴罗相连</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">李嘉图等价指在<mark>政府支出路径不变</mark>及严格前提下，征税与发债融资的转换不改变私人部门的终身预算约束。债务融资减税使消费者预期未来税负现值相应增加，因而<mark>增加私人储蓄而不增加消费</mark>，抵消公共储蓄下降。这是<mark>融资方式与税收时点的中性</mark>，不是全部财政政策无效。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>李嘉图等价（又称李嘉图—巴罗等价）认为：在政府支出路径不变、税收为非扭曲性总额税等严格前提下，政府采用<mark>征税还是发行公债</mark>融资，不改变私人消费和总需求；债务融资减税会增加私人储蓄，抵消公共储蓄下降，国民储蓄不变。逻辑是：政府今天减税（发债弥补赤字），理性消费者明白这些债务迟早要用<mark>未来的增税</mark>来偿还，于是把当期减税省下的钱<mark>存起来</mark>留给未来交税，而不会拿去消费，因此该种债务融资减税不增加总需求，但不能据此推断<mark>政府购买等全部财政政策均无效</mark>。成立需要严格前提：<mark>理性预期、消费者有远见、代际利他（关心子孙）、无流动性约束、资本市场完善</mark>。现实中人们往往短视、面临借债限制、寿命有限，减税通常仍能刺激消费，等价难以完全成立。属冷门，记核心逻辑即可。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 315 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>等价含义2分＋理性预期／未来增税逻辑1分＋支出路径不变下的融资中性1分＋前提条件1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">政府说“今年给大家减税 1000 块”，你高兴吗？李嘉图说别高兴——政府少了税收，欠的债迟早要还，还钱得靠将来加税。你是个明白人，就会把这 1000 块存起来将来交税用，而不是拿去买买买，结果大家都不花，经济没被刺激。当然这是理想情况，现实中很多人顾不了那么远，拿到钱就花了，所以减税一般还是有用的。</p>
+      <p class="memory"><b>记忆钩子：</b>今天减税明天补，聪明人把它存起来——“政府欠的债，终究是百姓的税”</p>
+      <div class="newbie"><b>零基础扫盲（李嘉图等价）：</b>一个命题，说政府“收税”和“借债”效果一样。大白话：羊毛出在羊身上，今天不收你的，将来加倍收。</div>
+      <div class="newbie"><b>零基础扫盲（理性预期）：</b>人们形成预期时会充分利用所有可得信息，不会系统性地犯错误。大白话：大家都明白政府的套路，不会轻易被“减税”忽悠。</div>
+      <div class="newbie"><b>零基础扫盲（流动性约束）：</b>想借钱却借不到、手头现金不够的处境。大白话：明明想花明天的钱，可银行不借，只能花今天的。</div>
+      <div class="newbie"><b>财政政策：</b>政府靠税收和支出调节经济，减税增支就是在刺激。</div><div class="newbie"><b>总需求：</b>全社会想买的东西总量，包括消费、投资、政府支出和净出口。</div>
+    
+    </div>
+  </div>
+</div><div class="entry" id="sup-b4">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补15. 蒙代尔—弗莱明模型与开放经济政策</h3><span class="freq">1次（2014）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>开放经济宏观 · 政策搭配</b></span><span class="why">· IS—LM 的开放版，引出“不可能三角”</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">蒙代尔—弗莱明模型是<mark>IS—LM 的开放经济版本</mark>。在小型开放经济、资本完全流动和价格固定等标准假设下，国内利率受世界利率约束。<mark>浮动汇率下</mark>货币政策有效、财政政策被挤出而无效；<mark>固定汇率下</mark>财政政策有效、货币政策无效。即<mark>“不可能三角”</mark>：汇率稳定、资本自由流动、政策独立三者不可兼得。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>蒙代尔—弗莱明模型把 IS—LM 模型扩展到开放经济，加入了<mark>净出口与汇率</mark>因素，用来分析不同汇率制度下政策的效果。以下结论以小型开放经济、资本完全流动、国内外价格固定，以及本币贬值能够促进净出口等标准假设为前提；国内利率等于给定的世界利率。核心结论：<mark>浮动汇率制</mark>下，扩张性货币政策使本币贬值、净出口增加，<mark>货币政策十分有效</mark>；而扩张性财政政策会抬高利率、吸引资本流入、本币升值，<mark>挤出净出口</mark>，财政政策对均衡收入的影响被净出口下降完全抵消。这里“抬高利率”指资本流动前的上升压力，而非最终均衡利率高于世界利率。<mark>固定汇率制</mark>下结论正好相反：<mark>财政政策有效，货币政策无效</mark>（央行必须干预外汇以维持汇率，货币供给被动调整）。由此引出<mark>“不可能三角”（蒙代尔三角）</mark>：<mark>固定汇率、资本自由流动、独立货币政策</mark>三者最多同时实现两个，必须放弃一个。属冷门，掌握结论即可。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 364 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>答题要点：</b>模型定位与标准假设；浮动汇率下汇率调整对净出口的作用；固定汇率下央行干预对货币供给的作用；不可能三角。上述“有效／无效”指标准模型中对均衡收入的效果，不是对现实政策的无条件判断。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">一个国家想同时要三样好东西——汇率稳、钱能自由进出、自己能定利率，但老天只允许挑两样。要汇率稳又让钱自由进出，央行就没法自己说了算；要汇率稳又能自己定利率，就得管住钱不许乱跑。模型就是帮你算清楚：在“汇率交给市场”和“政府死守汇率”两种情况下，财政、货币政策哪个管用——浮动时货币管用，固定时财政管用。</p>
+      <p class="memory"><b>记忆钩子：</b>浮动汇率货币称王，固定汇率财政称王；汇率、资本、货币独立，三者只能要俩</p>
+      <div class="newbie"><b>零基础扫盲（蒙代尔—弗莱明模型）：</b>开放经济版的 IS—LM，研究汇率制度与政策效果。大白话：把“国外”也加进来的分析框架，告诉你不同汇率政策下什么招管用。</div>
+      <div class="newbie"><b>零基础扫盲（汇率）：</b>一国货币兑换另一国货币的比率。本条统一采用直接标价法：e 表示一单位外币可兑换的本币数量，e 上升表示本币贬值，e 下降表示本币升值。</div>
+      <div class="newbie"><b>零基础扫盲（浮动／固定汇率）：</b>前者由市场供求决定，后者由政府钉住某个水平。大白话：让市场定价，还是政府定价。</div>
+      <div class="newbie"><b>零基础扫盲（不可能三角）：</b>固定汇率、资本自由流动、独立货币政策三者最多取其二。大白话：三样好东西只能挑两样，必定舍一样。</div>
+      <div class="newbie"><b>图形怎么画：</b>标准模型假设资本完全流动、国内外价格固定、小型开放经济，国内利率等于世界利率。纵轴是直接标价汇率 e（本币／外币），横轴为收入 Y。通常假定本币贬值促进净出口，故 <mark>IS* 向右上方倾斜</mark>：e 上升引起沿同一 IS* 的移动，不是曲线本身右移。<mark>LM* 为竖直线</mark>，收入位置由 M/P＝L(r*，Y) 决定。浮动汇率下货币扩张使 LM* 右移，收入增加、本币贬值；固定汇率下财政扩张使 IS* 右移，维持汇率的干预使货币供给相应增加。</div>
+      <div class="newbie"><b>浮动汇率制：</b>汇率由市场供求自由决定、央行不硬干预的制度。</div><div class="newbie"><b>固定汇率制：</b>央行把汇率钉在某水平并出面干预维持的制度。</div><div class="newbie"><b>货币供给：</b>一个经济体里流通的钱有多少，由央行和银行共同决定。</div><div class="newbie"><b>财政政策：</b>政府靠税收和支出调节经济，减税增支就是在刺激。</div>
+    
+          <div class="mini-fig"><div class="mf-t">蒙代尔—弗莱明模型：不同汇率制度下政策效果不同</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><line x1="46" y1="180" x2="424" y2="180" stroke="#2a3441" stroke-width="1.5"/><polygon points="424,180 415,175 415,185" fill="#2a3441"/><line x1="46" y1="180" x2="46" y2="18" stroke="#2a3441" stroke-width="1.5"/><polygon points="46,18 41,28 51,28" fill="#2a3441"/><line x1="89" y1="170" x2="369" y2="50" stroke="#185FA5" stroke-width="2.4"/><text x="374" y="50" font-size="12" fill="#185FA5" font-style="italic">IS*</text><line x1="229" y1="168" x2="229" y2="46" stroke="#0F6E56" stroke-width="2.4"/><text x="235" y="44" font-size="12" fill="#0F6E56" font-style="italic">LM*</text><line x1="229" y1="110" x2="46" y2="110" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><line x1="229" y1="110" x2="229" y2="180" stroke="#98a4b4" stroke-width="1.1" stroke-dasharray="4 4"/><circle cx="229" cy="110" r="4" fill="#b3261e"/><text x="235" y="103" font-size="11" fill="#2a3441" font-weight="bold">E</text><text x="40" y="114" font-size="11" fill="#2a3441" text-anchor="end">e*</text><text x="229" y="196" font-size="11" fill="#2a3441" text-anchor="middle">Y*</text><text x="58" y="32" font-size="10" fill="#185FA5" font-weight="bold">浮动汇率：财政扩张效果弱</text><text x="120" y="52" font-size="10" fill="#0F6E56" font-weight="bold">固定汇率：结论正好相反</text><text x="424" y="196" font-size="11" fill="#2a3441" text-anchor="end">收入 Y</text><text x="38" y="14" font-size="11" fill="#2a3441" font-style="italic">汇率 e</text></svg><div class="mf-cap"><b>图上 IS*—LM* 是开放经济下的 IS—LM，纵轴换成汇率。</b>核心结论：<b>浮动汇率下货币政策有效、财政政策被汇率升值抵消；固定汇率下财政政策有效、货币政策被资本流动抵消。</b>这就叫"三元悖论"：汇率稳定、资本自由流动、货币政策独立三者只能同时要两个。</div></div></div>
+  </div>
+</div><div class="entry" id="sup-b5">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补16. 购买力平价理论与汇率决定</h3><span class="freq">3次（2010·2013·2019）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>国际金融 · 汇率决定理论</b></span><span class="why">· 汇率长期决定基础，联系通胀与一价定律</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">购买力平价认为<mark>汇率由两国物价水平之比决定</mark>。绝对 PPP：<mark>e＝P／P*</mark>（直接标价法）；相对 PPP：<mark>汇率变动率≈两国通胀率之差</mark>。依据是<mark>一价定律</mark>，长期汇率趋向购买力相等。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>购买力平价（PPP）理论认为，两国货币的汇率主要取决于两国<mark>物价水平（购买力）之比</mark>。其基础是<mark>一价定律</mark>：在没有贸易障碍时，同一种商品在不同国家用同一货币表示的价格应当相同。绝对购买力平价写作 <mark>e＝P／P*</mark>（直接标价法下，e 为本币汇率，P、P* 分别是本国与外国物价水平）；相对购买力平价则表述为<mark>汇率的变动率约等于两国通货膨胀率之差</mark>，通胀高的国家货币趋于贬值。它说明了<mark>汇率的长期决定因素</mark>：长期看汇率会趋向使各国购买力相等的水平，但短期受利率、预期与资本流动影响会明显偏离。属冷门，记公式与结论即可。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 244 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>核心观点2分＋绝对 PPP 公式1分＋相对 PPP／通胀差1分＋长期短期说明1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">同样一个汉堡，在美国卖 5 美元、在中国卖 30 元，那 1 美元大概就值 6 元人民币——不然就有人跨国倒卖赚差价。购买力平价就是说，钱在不同国家“能买到的东西”应该差不多，汇率就是把两边物价拉平的那个换算比例。哪国物价涨得快（通胀高），哪国货币就相对不值钱、要贬值。</p>
+      <p class="memory"><b>记忆钩子：</b>一个汉堡走天下，价差就是汇率差——“哪边贵哪边货币贬，物价一比汇率现”</p>
+      <div class="newbie"><b>零基础扫盲（购买力平价）：</b>用两国物价水平之比来决定和解释汇率的理论。大白话：钱值不值钱看它能买多少东西，两国货币按“购买力”对比来定价。</div>
+      <div class="newbie"><b>零基础扫盲（汇率）：</b>一国货币兑换另一国货币的比价。大白话：人民币换美元的比例，直接标价法下就是 1 美元换多少人民币。</div>
+      <div class="newbie"><b>零基础扫盲（一价定律）：</b>同一种商品在各地按同一货币计价应价格一致。大白话：同一个汉堡，全世界换算成同一种钱应该一个价，否则就有人搬运赚差价。</div>
+      <div class="newbie"><b>零基础扫盲（直接标价法）：</b>以本币表示单位外币的价格（1 美元＝X 元人民币）。大白话：看 1 单位外国钱能换多少本国钱。</div>
+      <div class="newbie"><b>图形怎么画：</b>纵轴为汇率 e（直接标价法下单位外币折合的本币数），横轴为本国相对价格水平 P／P*。绝对购买力平价 e＝P／P* 表现为一条<mark>过原点、斜率为 1 的 45 度直线</mark>：本国物价相对外国越高，汇率 e 越大（本币贬值）。相对购买力平价可画成“通胀差—汇率变动率”的正相关关系图。</div>
+      <div class="newbie"><b>通货膨胀：</b>物价普遍持续上涨，同样100元能买到的东西变少了。</div><div class="newbie"><b>通胀率：</b>物价上涨的速度，比如CPI涨2%就是一年贵了约2%。</div>
+    
+          <div class="mini-fig"><div class="mf-t">购买力平价：汇率由两国价格水平之比决定</div><svg viewBox="0 0 440 205" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC,Microsoft YaHei,sans-serif"><text x="60" y="34" font-size="10.5" fill="#185FA5">本国物价涨 → 本币贬值（e 上升）</text><text x="60" y="52" font-size="10.5" fill="#6b7280">一价定律：同样的商品各国价格应相等</text><text x="235" y="100" font-size="13" fill="#2a3441" text-anchor="middle" font-weight="bold">e ＝ P（本国）／P*（外国）</text><rect x="96" y="122" width="110" height="40" rx="5" fill="#dbeafe" stroke="#185FA5"/><text x="151" y="147" font-size="11" fill="#2a3441" text-anchor="middle">本国物价 P</text><rect x="270" y="122" width="110" height="40" rx="5" fill="#fee2e2" stroke="#b3261e"/><text x="325" y="147" font-size="11" fill="#2a3441" text-anchor="middle">外国物价 P*</text><text x="238" y="148" font-size="18" fill="#2a3441" text-anchor="middle">÷</text><text x="235" y="190" font-size="11" fill="#2a3441" text-anchor="middle">汇率 e ＝ 两国物价水平之比</text></svg><div class="mf-cap"><b>购买力平价的核心公式：e＝本国价格水平 P／外国价格水平 P*。</b>它基于<b>一价定律</b>——同样的商品在不同国家用同一货币表示时价格应相等。所以本国通货膨胀率高于外国，本国货币就趋于贬值。这是解释汇率长期走势的基础理论。</div></div></div>
+  </div>
+</div><div class="entry" id="sup-b6">
+  <div class="entry-head"><span class="badge b-teal">B级了解</span><h3>补17. 世界经济危机与资本主义经济危机</h3><span class="freq">2次（2007·2009）· <span style='color:#888780'>887 后 0 次</span></span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>政治经济学 · 资本主义再生产</b></span><span class="why">· 基本矛盾与周期性，联系 2008 国际金融危机</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">资本主义经济危机的实质是<mark>生产相对过剩</mark>，根源是<mark>资本主义基本矛盾</mark>（生产社会化与生产资料私人占有之间的矛盾）。危机呈<mark>周期性</mark>爆发，再生产周期含<mark>危机、萧条、复苏、高涨</mark>四阶段。世界危机是基本矛盾在全球的集中爆发。</p>
+            <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>资本主义经济危机的实质是<mark>生产相对过剩</mark>——不是绝对过剩，而是相对于劳动人民有支付能力的需求而言过剩。其<mark>根源是资本主义基本矛盾</mark>，即生产社会化与生产资料资本主义私人占有之间的矛盾；它表现为个别企业生产的有组织性与整个社会生产无政府状态的对立、生产无限扩大趋势与劳动人民有支付能力需求相对缩小的对立，矛盾激化到一定程度就爆发危机。资本主义再生产具有<mark>周期性</mark>，一个周期包括<mark>危机、萧条、复苏、高涨</mark>四个阶段，其中<mark>危机是决定性阶段</mark>。当基本矛盾在全球范围积累并同步爆发，就形成<mark>世界性经济危机</mark>（如 2008 年国际金融危机），表现为生产骤降、失业剧增、金融动荡，暴露出资本主义制度的历史局限性。记牢实质、根源、周期即可。<div class="qwc"><span class="wcr">篇幅参考 200—350 字</span><span class="wcn">本篇 297 字</span><span class="wcs ok">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>实质2分＋基本矛盾根源2分＋四阶段1分＋世界危机／局限性1分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">工厂拼命生产，可老百姓工资没涨、买不起，东西卖不出去堆成山——这就是“生产相对过剩”。为什么会这样？资本主义下生产是全社会大协作，但赚的钱和工厂却归少数老板私人所有，老板为赚钱拼命扩产、压工资，最后大家买不起，危机就来了。危机过去慢慢恢复，接着又繁荣，然后再危机，循环往复。全世界一起这样，就是世界经济危机。</p>
+      <p class="memory"><b>记忆钩子：</b>生产过剩是“相对”的——不是太多，是穷人买不起；基本矛盾是病根，危机周期是症状</p>
+      <div class="newbie"><b>零基础扫盲（生产相对过剩）：</b>生产出来的东西相对于人们购买能力来说太多了。大白话：不是东西真多到用不完，而是大家没钱买，所以“显得”过剩。</div>
+      <div class="newbie"><b>零基础扫盲（资本主义基本矛盾）：</b>生产社会化与生产资料私人占有之间的矛盾，是资本主义不可调和的根本矛盾，也是经济危机的根源。大白话：大家一起生产，果实却进少数人腰包，这个矛盾永远解不开。</div>
+      <div class="newbie"><b>零基础扫盲（经济危机周期）：</b>危机→萧条→复苏→高涨的循环。大白话：经济也会“生病—养病—恢复—兴奋—再生病”，周而复始。</div>
+      <div class="newbie"><b>零基础扫盲（世界经济危机）：</b>基本矛盾在全球范围同步激化、多国同时陷入的严重危机。大白话：一国生病传染全球，2008 年金融危机就是典型。</div>
+    </div>
+  </div>
+</div></section><section id="ma-essay"><h2 class="sec">宏观论述题 · 思路搭建</h2><p class="sec-desc">通用三段式＋宏观相关模板；计算与图形见计算册。</p><div class="bank-intro"><p><b>宏观论述=搭思路：</b>常考增长理论、IS—LM/AD—AS 模型应用、政策工具与挤出。按模板挂考点、配图形推导即可写满。</p></div><div class="entry" id="ma-essay-1">
+  <div class="entry-head"><span class="badge b-blue">万能模板</span><h3>0. 论述题通用三段式模板（所有论述题都能套）</h3><span class="freq">通用·所有论述题</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-cross">跨/时政</span><span class="path">框架定位：<b>通用 · 答题结构</b></span><span class="why">· 所有论述题都能套的三段式框架</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>是什么</mark>：破题下定义，说明概念内涵与外延，把题目关键词逐个解释清楚（2—3句）。②<mark>为什么</mark>：摆理论讲原因，用名词解释和简答要点做论据，分①②③列点，能画图就画（IS-LM、AD-AS、供求、菲利普斯）。③<mark>怎么做/怎么看</mark>：联系实际（我国政策、现实案例）给对策或辩证评价，最后一句升华收尾。④<mark>字数</mark>：写满600—800字，分点清晰、段落分明，<mark>不会也要写满</mark>，切忌空题。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>论述题一般按“是什么—为什么—怎么做”三段式来写。“是什么”部分：先用一句话点明题目所考概念或战略的内涵，说明它的外延和表现，把题目里的关键词逐个解释清楚。比如问“中国式现代化”，就先列出它的五大特征；问“新发展格局”，就写清“以国内大循环为主体、国内国际双循环相互促进”。这部分写2—3句。“为什么”部分：从理论依据、现实依据、经济学原理三个角度展开，把平时背的名词解释和简答要点当作论据，分①②③列点写出；能用图形说明的尽量画图，比如IS—LM、AD—AS、供求、菲利普斯曲线。“怎么做／怎么看”部分：紧密联系我国实际提出对策，或作辩证评价，最后用一句升华的话收尾，比如“坚持党的领导、以人民为中心”。字数要写满600—800字，分点清晰、段落分明；就算遇到没见过的题目，也要按这个框架写满，千万别空题，因为阅卷是按点给分，写满就有基础分。<div class="qwc"><span class="wcr">篇幅参考 550—800 字</span><span class="wcn">本篇 372 字</span><span class="wcs less">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>三段结构各6—8分＋字数与卷面；"是什么—为什么—怎么做"三段缺一不可，绝不空题</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">拿到任何论述题都按这个套路填：第一段先把题目里的大词一个个解释一遍（比如"中国式现代化"先列五大特征）；第二段从理论、现实、经济学三个角度讲"为什么"，把平时背的名词解释和简答往上码，会画的图一定画；第三段联系中国实际提对策，最后用一句"坚持党的领导、以人民为中心"之类的话升华。哪怕题目没见过，也硬套三段写满，阅卷老师按点给分，写满就有基础分。</p>
+      <p class="memory"><b>记忆钩子：</b>"是—为—做，三段走；字数够、分点清、不空题"</p>
+      <div class="newbie"><b>菲利普斯曲线：</b>通胀和失业此消彼长的关系，通胀高时失业往往低。</div><div class="newbie"><b>中国式现代化：</b>人口规模巨大、共同富裕等特征的中国现代化道路。</div><div class="newbie"><b>新发展格局：</b>以国内大循环为主体、国内国际双循环相互促进。</div><div class="newbie"><b>双循环：</b>国内循环和国际循环相互促进的发展格局。</div>
+    
+    </div>
+  </div>
+<div class="deep">
+<div class="dp-hd"><b>骨架展开 · 怎么从 400 字写到 700 字</b><span>模板怎么落地成一篇能拿分的文章</span></div>
+<div class="dp-q"><b>模板的正确用法：</b>三段式不是让你写三段废话，而是让阅卷人在三十秒内看到"你知道这题该怎么答"。第一段给判断，第二段给理由，第三段给对策，段首句就是你的小标题。</div>
+<div class="dp-chain"><b>字数怎么分配（25 分题按 700 字算）：</b>破题 80 字（关键词解释＋你的判断）→ 分析 300 字（3—4 点，每点"小标题＋解释＋一句例子"）→ 对策 250 字（3—4 条，每条一句干什么＋一句为什么）→ 收尾 60 字（一句升华，不开新话题）。比例大致 1:4:3:1，写的时候心里有数就不会前松后紧。</div>
+<div class="dp-sec"><b>三个能让分数上一个档次的细节：</b>①段首句用"第一/第二"显性标号，阅卷人找点方便；②每段里至少出现一次专业术语（外部性、边际、弹性、乘数、帕累托改进），显示你在用经济学说话；③对策部分点一句我国实际（共同富裕、高质量发展、双碳、双循环），站位就有了。</div>
+<div class="dp-trap"><b>最容易翻车：</b>①三段式写成"是什么—是什么—是什么"，没有分析和判断；②对策写成万能清单，跟题目无关；③最后一段突然开始新话题，收不住。记住：阅卷人给分看"点到没到"，不是看"文采好不好"，宁可句子平实、点写全。</div>
+</div>
+</div><div class="entry" id="ma-essay-2">
+  <div class="entry-head"><span class="badge b-red">50分大题</span><h3>3. 新古典增长理论的稳态及其政策含义</h3><span class="freq">2015/2018/2020/2021</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>经济增长 · 新古典增长模型</b></span><span class="why">· 索洛模型的稳态分析，宏观论述核心</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>是什么</mark>：<mark>索洛模型</mark>，<mark>无技术进步时</mark>，人均生产函数y=f(k)，<mark>稳态</mark>=人均资本k不变，投资恰好补偿折旧与人口增长：<mark>sf(k)=(n+δ)k</mark>；含劳动增进型技术进步时，改用<mark>每有效劳动者</mark>口径，稳态条件为<mark>sf(k)=(n+g+δ)k</mark>（g为技术进步率），每有效劳动者资本和产出不变，人均资本和产出按g增长。②<mark>为什么</mark>：储蓄率提高只<mark>暂时</mark>提高增长率，稳态后仅提高人均产出、不影响长期增长；人口增长提高稳态门槛、降低人均消费；<mark>技术进步是长期人均增长的唯一源泉</mark>；存在<mark>条件收敛</mark>：储蓄率、人口增长率、折旧率及技术等决定稳态的条件相同时，<mark>初始资本低于共同稳态且更低</mark>的经济体通常增长更快，而非穷国必然快于富国。③<mark>怎么做</mark>：不能只靠提高储蓄投资，须靠<mark>技术进步、人力资本、创新驱动</mark>，转变增长方式、提高全要素生产率。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>本题论述新古典增长理论的稳态及其政策含义，以<mark>索洛模型</mark>为核心，按三段式展开。第一，“是什么”：<mark>无技术进步时</mark>，索洛模型用<mark>人均生产函数y=f(k)</mark>来描述增长。<mark>稳态</mark>，指的是人均资本k不再变化的状态；这时人均投资恰好补偿了折旧和人口增长带来的资本广化，也就是<mark>sf(k)=(n+δ)k</mark>，人均产出和人均消费也不再变化。若引入增长率为g的劳动增进型技术进步，则k、y应改为<mark>每有效劳动者资本和产出</mark>，稳态条件相应为<mark>sf(k)=(n+g+δ)k</mark>；稳态时每有效劳动者资本和产出不变，而人均资本、产出和消费按技术进步率g增长，两种口径不能混用。第二，“为什么”：其一，提高储蓄率只能在<mark>短期</mark>抬高增长率；经济达到新稳态后，储蓄率再提高，也只是抬高了人均产出水平，<mark>不能提高长期人均增长率</mark>。其二，人口增长率提高，会抬高稳态的资本门槛、降低人均消费水平。其三，由于资本边际报酬递减，光靠资本积累维持不了长期增长，<mark>技术进步是长期人均增长的唯一源泉</mark>。其四，索洛模型预言的是<mark>条件收敛</mark>：只有储蓄率、人口增长率、折旧率、技术水平及技术进步路径等决定稳态的条件相同，经济体才趋向共同稳态。在低于这一共同稳态时，初始资本更低、距稳态更远的经济体通常具有更高的资本边际产出和过渡增长率，逐步追赶；条件不同则稳态可能不同，不能断言穷国必然比富国增长快。含技术进步时，这里的资本与稳态比较应采用每有效劳动者口径。第三，“怎么做”：对我国来说，不能只靠提高储蓄率和投资率来拉动增长，必须转向依靠<mark>技术进步、人力资本积累和创新驱动</mark>，转变经济增长方式，提高全要素生产率，实现高质量、可持续的发展。可见，稳态理论告诉我们：长期增长的根本动力是技术进步，而不是要素投入。<div class="qwc"><span class="wcr">篇幅参考 550—800 字</span><span class="wcn">本篇 701 字</span><span class="wcs less">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点（非官方赋分）：</b>稳态定义与无技术进步时的 sf(k)=(n+δ)k；储蓄率的水平效应与过渡增长；人口增长与技术进步；条件收敛须明确相同储蓄率、人口增长率、折旧率和技术等稳态条件，以及低于共同稳态时的追赶；含技术进步时用每有效劳动者口径，不作无条件贫富国比较。</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">索洛模型说，经济最终会停在一个"稳态"：每人摊到的机器（人均资本k）不再变，因为新投资刚好抵消机器磨损和新增人口（sf(k)=(n+δ)k）。这时候光靠多存钱、多投资只能让经济"暂时"快一阵，长期还是回到原来的增长率。真正能让人均收入一直涨的只有技术进步。追赶有前提：储蓄率、人口增长率、折旧率和技术等条件相同、面对同一稳态时，初始资本低于共同稳态且更低的一方通常增长更快，越接近稳态越慢；条件不同，就不能只凭贫富判断增长快慢（条件收敛）。对中国启示：别再拼储蓄和投资了，要靠创新、教育、技术进步提高全要素生产率。</p>
+      <p class="memory"><b>记忆钩子：</b>"储蓄改水平，技术管长远；条件同、稳态同，低于稳态才追赶"</p>
+      <div class="newbie"><b>边际报酬递减：</b>其他不变时不断增加某种投入，新增产量最终会越来越少。</div><div class="newbie"><b>资本积累：</b>把剩余价值再转化成资本，用来扩大生产规模。</div><div class="newbie"><b>经济增长：</b>一国产出和收入长期持续增长的能力。</div><div class="newbie"><b>索洛模型：</b>用资本积累、人口和技术进步解释长期增长的模型。</div>
+    
+    </div>
+  </div>
+<div class="deep">
+<div class="dp-hd"><b>骨架展开 · 怎么从 400 字写到 700 字</b><span>按段给句子，照着填就能写满</span></div>
+<div class="dp-q"><b>这题在考什么：</b>索洛模型的稳态是怎么来的、稳态时经济长什么样、为什么长期增长率不由储蓄率决定。这是宏观里最"像数学"的一道论述，必须带公式和图。</div>
+<div class="dp-sec"><b>第一段（约 150 字，模型设定）：</b>写清三个式子：生产函数 Y＝F(K,L) 规模报酬不变，人均形式 y＝f(k)；资本积累 Δk＝sf(k)−(n+δ)k；稳态条件 sf(k)＝(n+δ)k。一句话解释每个符号：s 储蓄率、n 人口增长率、δ 折旧率、k 人均资本。符号写对了，这一段就稳了。</div>
+<div class="dp-chain"><b>第二段（约 200 字，稳态怎么形成）：</b>人均资本低于稳态时，储蓄形成的投资大于资本折旧与人口增长需要的投资，k 上升；高于稳态时反过来，k 下降；两者相等时 k 不再变，人均产出也不变——这就是稳态。配一句话："稳态不是不增长，而是人均量不再增长，总量按人口增长率增长。"这句是加分句。</div>
+<div class="dp-sec"><b>第三段（约 200 字，政策含义）：</b>①储蓄率提高只能提高稳态的人均产出水平，不能提高长期增长率（水平效应，不是增长效应）；②人口增长快会摊薄人均资本，压低人均产出；③技术进步才是长期增长的唯一源泉，所以政策要落在研发、教育、产权保护上；④资本边际报酬递减带来的是条件收敛：储蓄率、人口增长率、折旧率、技术等决定稳态的条件相同，且初始资本低于共同稳态时，资本更低的一方通常具有更高的过渡增长率；越接近稳态，增长越慢。条件不同的经济体可能走向不同稳态，不存在穷国必然追上富国的结论。</div>
+<div class="dp-sec"><b>第四段（约 80 字，联系我国）：</b>我国从高速增长转向高质量发展，本质就是从"靠资本积累"转向"靠技术进步与全要素生产率"，与索洛的结论一致。</div>
+<div class="dp-trap"><b>最容易写错：</b>把"稳态"说成"经济停止增长"；把储蓄率提高说成"能提高长期增长率"（这是最典型的失分点，索洛模型里只有技术进步能带来长期增长）。画一张 sf(k) 与 (n+δ)k 相交的图，比写三百字都管用。</div>
+</div>
+</div><div class="entry" id="ma-essay-3">
+  <div class="entry-head"><span class="badge b-red">50分大题</span><h3>6. 模型应用类：IS—LM / AD—AS / 一般均衡（含画图推导）</h3><span class="freq">2010/2014/2015/2019/2020/2021高频</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>IS—LM · AD—AS · 一般均衡</b></span><span class="why">· 排除法：题干出现"模型""推导""画图""均衡""政策效果"就用它</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer"><mark>是什么</mark>：IS—LM 是产品市场与货币市场<mark>同时均衡</mark>的模型，交点决定均衡利率与收入。②<mark>怎么来的</mark>：IS 由 I＝S 推出——利率降→投资增→收入增，故<mark>向右下倾斜</mark>；LM 由货币供求相等推出——收入增→交易性货币需求增→既定货币供给下利率被推高，故<mark>向右上倾斜</mark>。③<mark>政策怎么动</mark>：财政扩张使 <mark>IS 右移</mark>（收入增、利率升，产生挤出）；货币扩张使 <mark>LM 右移</mark>（收入增、利率降）。④<mark>区域有效性</mark>：凯恩斯区域（LM 水平）<mark>财政有效、货币无效</mark>；古典区域（LM 垂直）<mark>货币有效、财政完全挤出</mark>；中间区域两者都部分有效。⑤<mark>AD—AS 与一般均衡</mark>：AD 由 IS—LM 推出（价格变→实际货币供给变→LM 移→收入变），AS 短期向上倾斜、长期<mark>垂直（潜在产出）</mark>；一般均衡指<mark>所有市场同时出清</mark>，局部均衡只看单个市场。⑥<mark>收尾</mark>：模型是政策分析的骨架，<mark>画图＋传导链＋区域结论</mark>三段齐全就够分。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>这类题问的是"模型怎么用"，所以答案要按"图形—推导—政策—区域"四步走，而不是背结论。第一段画图定框架：IS—LM 模型描述产品市场与货币市场的同时均衡，横轴是收入 Y、纵轴是利率 r；IS 曲线向右下方倾斜，LM 曲线向右上方倾斜，两条线的交点同时决定均衡利率与均衡收入。AD—AS 模型则是总需求与总供给共同决定价格水平与产出，横轴 Y、纵轴 P，AD 向右下方倾斜，AS 短期向右上方倾斜、长期垂直。第二段讲推导：IS 曲线由产品市场均衡条件 I＝S 推出——利率下降使投资增加，通过乘数使收入增加，所以利率与收入反向，曲线向右下；LM 曲线由货币市场均衡 L＝M/P 推出——收入增加使交易性货币需求上升，在货币供给既定时只有利率上升才能压缩投机性需求、恢复均衡，所以曲线向右上。第三段讲政策：政府支出增加或减税使 IS 右移，均衡收入增加、利率上升，利率上升会挤掉一部分私人投资，这就是挤出效应；货币供给增加使 LM 右移，收入增加、利率下降。效果取决于斜率：IS 越陡、LM 越平，财政政策越有效；IS 越平、LM 越陡，货币政策越有效；在凯恩斯区域（LM 水平、流动性陷阱）财政政策完全有效而货币政策无效，在古典区域（LM 垂直）财政被完全挤出、货币完全有效，中间区域两者都部分有效。第四段扩展到 AD—AS 与一般均衡：AD 曲线可由 IS—LM 推导出来，价格下降使实际货币供给增加、LM 右移、收入增加，所以 AD 向右下；长期 AS 垂直，产出回到潜在水平，扩张需求只推高价格。一般均衡考察相互联系的所有市场同时均衡，局部均衡只分析单个市场。在价格接受、市场完备、偏好局部非饱和等条件下，竞争性一般均衡具有帕累托效率；不能把一般均衡无条件等同于帕累托最优。收尾一句：模型题的关键不是背结论，而是把图、推导链和政策区域说清楚。<div class="qwc"><span class="wcr">篇幅参考 550—800 字</span><span class="wcn">本篇 738 字</span><span class="wcs ok">范文·完整篇</span></div></div>
+      <p class="score"><b>得分点：</b>画出 IS 与 LM（含坐标轴与斜率说明）4 分＋IS 推导（I＝S，利率—投资—收入）4 分＋LM 推导（L＝M/P，收入—货币需求—利率）4 分＋IS 右移与挤出效应 4 分＋LM 右移 3 分＋三区域有效性（凯恩斯/古典/中间）6 分＋AD—AS 或一般均衡扩展 4 分＋收尾；图必须画，不画直接掉一档</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">这类题的套路是"先画图、再讲曲线是怎么来的、最后说政策怎么把线推走"。IS 就是"利率低→投资多→收入多"，所以向右下；LM 就是"收入多→花钱多→钱紧→利率被推高"，所以向右上。两条线的交点就是答案。政策效果看两条线谁更陡：财政怕 LM 陡（挤得多），货币怕 IS 陡（拉不动）。区域结论记三个极端：LM 躺平（流动性陷阱）财政独大；LM 立起来（古典）货币独大。</p>
+      <p class="memory"><b>记忆钩子：</b>"先画两条线，再说线怎么来，最后看谁推得动"——区域三极端：LM 躺平财政赢、LM 立起货币赢</p>
+      <div class="newbie"><b>IS 曲线：</b>利率和收入在产品市场均衡时的组合，向右下。大白话：利率降、投资起、收入涨。</div><div class="newbie"><b>LM 曲线：</b>利率和收入在货币市场均衡时的组合，向右上。大白话：收入涨、要用钱、利率被抬高。</div><div class="newbie"><b>挤出效应：</b>政府花钱推高利率，把私人投资挤掉一块。大白话：政府抢了钱，企业借不起了。</div><div class="newbie"><b>一般均衡：</b>所有市场同时供求相等。大白话：全场的账都算平了。</div>
+    </div>
+  </div>
+</div><div class="entry" id="ma-essay-4">
+  <div class="entry-head"><span class="badge b-red">50分大题</span><h3>7. 政策工具类：货币政策传导链 / 三大工具 / 财政政策与挤出</h3><span class="freq">2009/2016/2019/2021/2023高频</span><label class="chk-done"><input type="checkbox"> 已背会</label></div><div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>宏观经济政策 · 需求管理</b></span><span class="why">· 题干出现"工具""传导机制""政策效果""要不要调控"就用它</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer"><mark>是什么</mark>：需求管理有两大工具——货币政策与财政政策。②<mark>货币三大工具</mark>：<mark>公开市场业务</mark>（买卖国债，最灵活、最常用）、<mark>再贴现率</mark>（调整央行对商行放款利率）、<mark>法定存款准备金率</mark>（威力最大、最不常用）；另有选择性工具（消费者信用控制、证券保证金比率、道义劝告）。③<mark>传导链</mark>：央行买债→<mark>基础货币增</mark>→经<mark>货币乘数</mark>派生存款→货币供给增→利率降→投资与消费增→收入增（乘数放大）。④<mark>财政工具与挤出</mark>：政府购买、转移支付、税收；扩张使 <mark>IS 右移</mark>，收入增但利率升，<mark>挤出</mark>部分私人投资。⑤<mark>效果条件</mark>：货币——IS 越平、LM 越陡越有效，<mark>流动性陷阱中完全无效</mark>；财政——IS 越陡、LM 越平越有效，<mark>古典区域被完全挤出</mark>。⑥<mark>局限</mark>：认识时滞、决策时滞、执行时滞；货币还有<mark>流通速度不稳</mark>。⑦<mark>收尾</mark>：萧条期<mark>财政为主、货币配合</mark>，通胀期<mark>货币为主、财政从紧</mark>。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>这类题要把"工具有哪些、怎么传到实体、什么时候不管用"三段说全。第一段定框架：宏观经济政策是政府与央行调节总需求的两套工具，目标是充分就业、物价稳定、经济增长与国际收支平衡。第二段讲货币政策：三大工具各有分工——公开市场业务通过买卖政府债券吞吐基础货币，最灵活、可微调，是日常主力；再贴现率调整商业银行向央行借款的成本；法定存款准备金率通过改变货币乘数放大或收缩信用，威力最猛所以最少动用。传导链条是：央行买进债券→基础货币增加→商业银行准备金增加→经货币乘数派生存款→货币供给增加→利率下降→投资与消费增加→总需求与收入增加，再经乘数进一步放大。第三段讲财政政策：政府购买增加或减税使 IS 右移，收入增加但利率上升，利率上升挤掉一部分私人投资，这就是挤出效应；挤出大小取决于 IS 与 LM 的斜率，IS 越陡、LM 越平，挤出越小、财政越有效。第四段讲效果条件与局限：货币政策在 IS 平、LM 陡时最有效，遇到流动性陷阱（LM 水平）完全失效，因为利率已到底、增发货币都被窖藏；财政政策在古典区域（LM 垂直）被完全挤出，只推高利率不增产出。此外两类政策都有认识、决策、执行三重时滞，货币政策还受货币流通速度不稳定影响。收尾一句：两大政策不能单打独斗，要按经济形势搭配——衰退时财政发力、货币配合压低利率；通胀时货币收紧、财政从紧防过热。<div class="qwc"><span class="wcr">篇幅参考 550—800 字</span><span class="wcn">本篇 560 字</span><span class="wcs ok">范文·完整篇</span></div></div>
+      <p class="score"><b>得分点：</b>货币三大工具各 2 分（含操作方向与特点）6 分＋传导链条完整（基础货币—乘数—货币供给—利率—投资—收入）6 分＋财政工具与 IS 右移 4 分＋挤出效应机制 3 分＋两类政策效果条件（斜率与区域）6 分＋时滞与局限 3 分＋政策搭配结论 2 分</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">大白话解析 · 看懂就行，不用背</div>
+      <p class="explain">货币政策的链条就五步：央行放钱→银行能贷→钱变多→利率降→有人借有人花。三大工具记"公开市场最灵活、准备金最猛、再贴现居中"。财政就是政府直接花钱，但有个副作用：抢钱把利率推高，把企业挤出去。什么时候失效？利率到底了（流动性陷阱）货币政策白搭；利率被抬到顶（古典区域）财政白搭。</p>
+      <p class="memory"><b>记忆钩子：</b>"放钱五步：基础货币→乘数→货币供给→利率→投资消费"；"财政怕 LM 陡，货币怕 IS 陡"</p>
+      <div class="newbie"><b>基础货币：</b>央行发行的现金加商行准备金，是派生存款的本钱。大白话：钱的总闸门。</div><div class="newbie"><b>货币乘数：</b>一单位基础货币能派生出多少货币。大白话：一块钱变几块钱。</div><div class="newbie"><b>流动性陷阱：</b>利率低到不能再低，增发货币都被攥着不花。大白话：钱撒出去也没人用。</div>
+    </div>
+  </div>
+</div><div class="entry" id="ma-short-5">
+  <div class="entry-head"><span class="badge b-red">887 简答</span><h3>5. 简述凯恩斯三大心理规律</h3><span class="freq">2022 简答</span><label class="chk-done"><input type="checkbox"> 已背会</label></div>
+  <div class="frame-loc"><span class="sub-tag s-macro">宏观</span><span class="path">框架定位：<b>有效需求不足 · 就业理论</b></span><span class="why">· 三条心理规律共同说明非自愿失业与政府干预的必要性</span></div>
+  <div class="dual">
+    <div class="col-left">
+      <div class="col-label">必背答案 · 只记高亮关键词</div>
+      <p class="answer">①<mark>消费倾向递减</mark>→消费不足。②<mark>资本边际效率递减</mark>→投资不足。③<mark>流动性偏好</mark>→利率下界与陷阱。④合起来→<mark>有效需求不足</mark>→<mark>非自愿失业</mark>→政府干预。</p>
+      <div class="full-ans"><b>卷面完整答案（可直接誊写）：</b>凯恩斯用三大心理规律解释有效需求不足。第一，<mark class="kw-key">边际消费倾向递减</mark>：收入增加时消费随之增加，但消费增量占收入增量的比例越来越小，消费需求因此不足。第二，<mark class="kw-key">资本边际效率递减</mark>：投资规模扩大后资本的预期收益率下降，投资者又容易受悲观预期支配，投资需求不足。第三，<mark class="kw-key">流动性偏好</mark>：人们出于交易、预防和投机动机愿意持有货币，<mark class="kw-formula">L＝L₁(y)＋L₂(r)</mark>，只有利率足够高才肯放弃；利率极低时陷入<mark class="kw-result">流动性陷阱</mark>，货币政策失效。三条规律共同造成<mark class="kw-cause">消费与投资需求不足</mark>，总需求小于总供给，企业减产裁员，出现<mark class="kw-result">非自愿失业</mark>。因此单靠市场不能自动实现充分就业，政府须以扩张性财政政策扩大需求、以公共投资弥补私人投资不足，并通过政策稳定预期，才能实现充分就业。<div class="qwc"><span class="wcr">篇幅参考 300—400 字</span><span class="wcn">本篇 305 字</span><span class="wcs less">内容优先·不作硬性字数要求</span></div></div>
+      <p class="score"><b>得分点：</b>三条规律各 2 分（名称＋一句话机制）＋有效需求不足 2 分＋非自愿失业 1 分＋政府干预 1 分；必须落到政策结论</p>
+    </div>
+    <div class="col-right">
+      <div class="col-label">提示栏 · 只放记忆顺序、大白话、换问法、易错点</div>
+      <p class="memory"><b>记忆顺序：</b>消费倾向—资本效率—流动性偏好—有效需求不足—非自愿失业—政府干预</p>
+      <p class="explain"><b>大白话：</b>钱多了舍不得花（消费不足），投资越做越不划算（投资不足），钱捏在手里不愿借出去（利率降不动），三件事一起把需求压下去，企业减产就有人失业，只能政府出手。</p>
+      <p class="explain"><b>换问法①：</b>如果问“凯恩斯为什么否定萨伊定律”，答三条规律导致有效需求不足，供给不能自动创造需求。</p>
+      <p class="explain"><b>换问法②：</b>如果问“为何要政府干预经济”，答私人消费与投资不足造成非自愿失业，市场无法自动出清，需要扩张性财政政策补缺口。</p>
+      <p class="explain"><b>易错点：</b>写成论述篇幅或只列三条规律不接“有效需求不足—非自愿失业—政府干预”；流动性陷阱要写清是利率极低时增发货币失效。</p>
+    </div>
+  </div>
+</div></section><section id="ma-zhenti"><h2 class="sec">887 宏观真题逐条对照</h2><p class="sec-desc">按年份倒序，列出宏观题（计算详见计算册）。</p><div class="table-wrap"><table><thead><tr><th>年份</th><th>题型</th><th>真题题干（节选）</th><th>考点</th></tr></thead><tbody><tr><td>2026-887</td><td>名词解释</td><td>实际汇率</td><td>汇率与标价法</td></tr><tr><td>2026-887</td><td>名词解释</td><td>卢卡斯批判</td><td>理性预期与新古典宏观经济学</td></tr><tr><td>2026-887</td><td>简答</td><td>什么是菲利普斯曲线，短期菲利普斯曲线和长期菲利普斯曲线有什么区别？</td><td>菲利普斯曲线</td></tr><tr><td>2026-887</td><td>计算</td><td>假定实际货币供给量M，实际货币需求用L=kY-hr表示</td><td>货币需求理论（凯恩斯/流动性偏好）</td></tr><tr><td>2026-887</td><td>计算</td><td>（1）求LM曲线的代数表达式，找出LM曲线的斜率。</td><td>IS-LM模型</td></tr><tr><td>2026-887</td><td>计算</td><td>（2）当k变小，LM斜率如何变？</td><td>IS-LM模型</td></tr><tr><td>2026-887</td><td>计算</td><td>（3）当k=0，h=0，LM曲线形状如何？</td><td>IS-LM模型</td></tr><tr><td>2024-887</td><td>名词解释</td><td>边际消费倾向</td><td>边际消费倾向</td></tr><tr><td>2024-887</td><td>名词解释</td><td>挤出效应</td><td>挤出效应</td></tr><tr><td>2024-887</td><td>简答</td><td>为什么说菲利普斯曲线曲线与总供给曲线是看待同一宏观经济现象的两种不同方式 答：（1）菲利普斯曲线、总供给曲线推导 （2）奥肯定律</td><td>菲利普斯曲线</td></tr><tr><td>2024-887</td><td>计算</td><td>名义货币供给 =345；货币需求函数 Md=25+0.4Y - 4000r。试求：</td><td>货币需求理论（凯恩斯/流动性偏好）</td></tr><tr><td>2024-887</td><td>计算</td><td>假设有一经济社会是由三部门构成的。其消费函数为 C = 20 + 0.8(Y -T)，其中Y 为收入， T 为政府税收；投资函数为 I = </td><td>IS-LM模型</td></tr><tr><td>2024-887</td><td>计算</td><td>（1）IS 曲线方程式；（2 分） 答案：Y=2400-10000r</td><td>IS-LM模型</td></tr><tr><td>2023-887</td><td>名词解释</td><td>托宾 q</td><td>托宾q理论</td></tr><tr><td>2023-887</td><td>名词解释</td><td>边际消费倾向递减</td><td>边际消费倾向</td></tr><tr><td>2023-887</td><td>简答</td><td>简述 IS—LM 模型的基本含义。</td><td>IS-LM模型</td></tr><tr><td>2023-887</td><td>论述</td><td>根据宏观政策目标，你觉得政府要不要稳定经济</td><td>宏观经济政策目标与政府稳定经济</td></tr><tr><td>2023-887</td><td>计算</td><td>（1）求人均生产函数</td><td>新古典经济增长模型（稳态与黄金律）</td></tr><tr><td>2023-887</td><td>计算</td><td>（2）处于稳态时，人均资本存量、人均产出、人均消费分别是多少？</td><td>新古典经济增长模型（稳态与黄金律）</td></tr><tr><td>2022-887</td><td>名词解释</td><td>潜在产出</td><td>经济增长的决定因素</td></tr><tr><td>2022-887</td><td>名词解释</td><td>基础货币</td><td>基础货币</td></tr><tr><td>2022-887</td><td>简答</td><td>凯恩斯三大心理规律。</td><td>凯恩斯三大心理规律与资本边际效率</td></tr><tr><td>2022-887</td><td>计算</td><td>新古典经济模型，稳态人均产出量。</td><td>新古典经济增长模型（稳态与黄金律）</td></tr></tbody></table></div></section></main></div><script>
+(function(){
+  // 表格独立横向滚动，避免小屏整页被撑宽；保留原表格语义。
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.parentElement.classList.contains('table-scroll'))return;
+    var wrap=document.createElement('div');wrap.className='table-scroll';
+    wrap.setAttribute('role','region');wrap.setAttribute('aria-label','可横向滚动的知识表格');wrap.tabIndex=0;
+    table.parentNode.insertBefore(wrap,table);wrap.appendChild(table);
+  });
+  // 搜索过滤
+  var box=document.getElementById('search');
+  if(box) box.addEventListener('input',function(){
+    var q=this.value.trim().toLowerCase();
+    document.querySelectorAll('.entry,.q,.wordcard').forEach(function(el){
+      el.classList.toggle('hidden', q!=='' && el.textContent.toLowerCase().indexOf(q)<0);
+    });
+  });
+  // 勾选进度
+  var KEY='887-perfect-progress';
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={}}catch(e){saved={}}
+  var boxes=document.querySelectorAll('.chk-done input');
+  function upd(){
+    var n=0;boxes.forEach(function(b){if(b.checked)n++});
+    var bar=document.getElementById('progbar'), lbl=document.getElementById('proglbl');
+    if(bar)bar.style.width=(boxes.length?n/boxes.length*100:0)+'%';
+    if(lbl)lbl.textContent=n+' / '+boxes.length+' 已背会';
+  }
+  boxes.forEach(function(b,i){
+    if(saved[i])b.checked=true;
+    b.addEventListener('change',function(){
+      var s={};boxes.forEach(function(x,j){if(x.checked)s[j]=1});
+      try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}
+      var e=b.closest('.entry');if(e)e.classList.toggle('done',b.checked);
+      upd();
+    });
+    if(b.checked){var e=b.closest('.entry');if(e)e.classList.add('done')}
+  });
+  upd();
+  // 目录高亮
+  var links=[].slice.call(document.querySelectorAll('aside a[href^="#"]'));
+  if(typeof IntersectionObserver==='function'){
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(en.isIntersecting){
+        links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id)});
+      }
+    });
+  },{rootMargin:'-8% 0px -85% 0px'});
+  var observed=new Set();
+  links.forEach(function(a){var el=document.getElementById(a.getAttribute('href').slice(1));if(el&&!observed.has(el)){observed.add(el);obs.observe(el)}});
+  }
+  // 回到顶部
+  // 名词词典搜索+学科筛选
+  var gq=document.getElementById('gsearch');
+  var curCat='全部';
+  function glossFilter(){
+    var q=(gq&&gq.value||'').trim().toLowerCase();
+    document.querySelectorAll('.g-item').forEach(function(el){
+      var okCat=curCat==='全部'||el.getAttribute('data-cat')===curCat;
+      var okQ=q===''||el.textContent.toLowerCase().indexOf(q)>=0;
+      el.classList.toggle('hide',!(okCat&&okQ));
+    });
+  }
+  if(gq)gq.addEventListener('input',glossFilter);
+  document.querySelectorAll('.gfilter').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.gfilter').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');curCat=b.getAttribute('data-cat');glossFilter();
+    });
+  });
+  var t=document.getElementById('totop');
+  if(t)t.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+})();
+</script><script>document.querySelectorAll('.chk-done input').forEach(x=>x.addEventListener('change',()=>{let n=document.querySelectorAll('.chk-done input:checked').length,t=document.querySelectorAll('.chk-done input').length;document.querySelector('.bar i').style.width=(t?n/t*100:0)+'%';x.closest('.entry').classList.toggle('done',x.checked)}));</script></body></html>
